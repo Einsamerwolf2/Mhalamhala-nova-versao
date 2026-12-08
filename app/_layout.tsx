@@ -1,0 +1,48 @@
+import { DefaultTheme, Stack, ThemeProvider } from 'expo-router'
+import { StatusBar } from 'expo-status-bar'
+import { SafeAreaProvider } from 'react-native-safe-area-context'
+import { StoreProvider, useStore } from '../src/lib/store'
+
+function Shell() {
+  const { colors } = useStore()
+  // Navigation theme must follow the app palette, otherwise screens keep the default light background
+  const theme = {
+    ...DefaultTheme,
+    dark: colors.dark,
+    colors: {
+      ...DefaultTheme.colors,
+      primary: colors.primary,
+      background: colors.background,
+      card: colors.surface,
+      text: colors.text,
+      border: colors.border,
+    },
+  }
+  return (
+    <ThemeProvider value={theme}>
+      <StatusBar style={colors.dark ? 'light' : 'dark'} />
+      <Stack
+        screenOptions={{
+          headerStyle: { backgroundColor: colors.surface },
+          headerTintColor: colors.primary,
+          headerTitleStyle: { color: colors.text },
+          contentStyle: { backgroundColor: colors.background },
+        }}
+      >
+        <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
+        <Stack.Screen name="hymn/[id]" options={{ title: '' }} />
+        <Stack.Screen name="about" options={{ title: 'Sobre nós' }} />
+      </Stack>
+    </ThemeProvider>
+  )
+}
+
+export default function RootLayout() {
+  return (
+    <SafeAreaProvider>
+      <StoreProvider>
+        <Shell />
+      </StoreProvider>
+    </SafeAreaProvider>
+  )
+}

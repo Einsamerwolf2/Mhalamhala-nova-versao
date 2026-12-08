@@ -1,0 +1,47 @@
+import { describe, expect, it } from 'vitest'
+import { parseChord, parseChordLine, stripChords, transposeChord } from './chords'
+import { guitarShape } from './guitar'
+import { chordNotes } from './keyboard'
+
+describe('transposeChord', () => {
+  it('keeps quality and extensions', () => {
+    expect(transposeChord('Am7', 2)).toBe('Bm7')
+    expect(transposeChord('Gsus4', 2)).toBe('Asus4')
+    expect(transposeChord('Cmaj7', -1)).toBe('Bmaj7')
+  })
+  it('handles slash chords and accidentals', () => {
+    expect(transposeChord('G/B', 2)).toBe('A/C#')
+    expect(transposeChord('Bb', 2)).toBe('C')
+    expect(transposeChord('D', 1, true)).toBe('Eb')
+  })
+  it('cycles back after 12 semitones and ignores non-chords', () => {
+    expect(transposeChord('F#m', 12)).toBe('F#m')
+    expect(transposeChord('Amen', 3)).toBe('Amen')
+    expect(parseChord('xyz')).toBeNull()
+  })
+})
+
+describe('parseChordLine', () => {
+  it('places chords before the following text', () => {
+    expect(parseChordLine('[G]Ha [D]nkhensa')).toEqual([
+      { chord: 'G', text: 'Ha ' },
+      { chord: 'D', text: 'nkhensa' },
+    ])
+    expect(parseChordLine('Plain')).toEqual([{ text: 'Plain' }])
+    expect(stripChords('[G]Ha [D]nkhensa')).toBe('Ha nkhensa')
+  })
+})
+
+describe('instrument data', () => {
+  it('uses open G shape', () => {
+    expect(guitarShape('G')?.frets).toEqual([3, 2, 0, 0, 0, 3])
+  })
+  it('builds a barre shape for transposed chords', () => {
+    expect(guitarShape('F')?.frets).toEqual([1, 3, 3, 2, 1, 1])
+    expect(guitarShape('Bm')?.frets).toEqual([-1, 2, 4, 4, 3, 2])
+  })
+  it('lists chord tones for keyboard', () => {
+    expect(chordNotes('Am')).toEqual([9, 0, 4])
+    expect(chordNotes('G7')).toEqual([7, 11, 2, 5])
+  })
+})

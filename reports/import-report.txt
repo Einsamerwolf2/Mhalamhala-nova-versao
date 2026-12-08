@@ -1,0 +1,76 @@
+Hymns parsed: 235 (numbers 1-230)
+Missing numbers in range: none
+Issues: 73
+- p.155: size-11 line not recognised: "ya Hosi"
+- p.7: duplicate number 1 ("Saudai Jesus" vs "Bayete! Hosi ya Tilo")
+- p.24: hymn 20 stanza numbers [1,2,3,3,4]
+- p.75: duplicate number 72 ("Ndzi Tinyiketa" vs "Ndzi Tinyiketa")
+- p.76: duplicate number 73 ("Ndzi tsinelela, Yosi ya nga" vs "Ndzi tsinelela, Hosi ya nga")
+- p.145: hymn 148 has no printed title; first line used
+- p.145: hymn 149 has no printed title; first line used
+- p.146: hymn 150 has no printed title; first line used
+- p.146: hymn 151 has no printed title; first line used
+- p.146: hymn 152 has no printed title; first line used
+- p.146: hymn 153 has no printed title; first line used
+- p.146: hymn 154 has no printed title; first line used
+- p.147: hymn 155 has no printed title; first line used
+- p.147: hymn 156 has no printed title; first line used
+- p.147: hymn 157 has no printed title; first line used
+- p.148: hymn 158 has no printed title; first line used
+- p.148: hymn 159 has no printed title; first line used
+- p.148: hymn 160 has no printed title; first line used
+- p.148: hymn 161 has no printed title; first line used
+- p.148: hymn 162 has no printed title; first line used
+- p.149: hymn 163 has no printed title; first line used
+- p.149: hymn 164 has no printed title; first line used
+- p.149: hymn 165 has no printed title; first line used
+- p.150: hymn 166 has no printed title; first line used
+- p.150: hymn 167 has no printed title; first line used
+- p.150: hymn 168 has no printed title; first line used
+- p.151: hymn 169 has no printed title; first line used
+- p.151: hymn 170 has no printed title; first line used
+- p.151: hymn 171 has no printed title; first line used
+- p.151: hymn 172 has no printed title; first line used
+- p.152: hymn 173 has no printed title; first line used
+- p.152: hymn 174 has no printed title; first line used
+- p.152: hymn 175 has no printed title; first line used
+- p.153: hymn 176 has no printed title; first line used
+- p.153: hymn 177 has no printed title; first line used
+- p.153: hymn 178 has no printed title; first line used
+- p.153: hymn 179 has no printed title; first line used
+- p.154: hymn 180 has no printed title; first line used
+- p.156: duplicate number 190 ("Na Afrika ri ta pona" vs "If you Believe and I Believe")
+- p.157: duplicate number 190 ("Ponisa na Moçambique" vs "If you Believe and I Believe")
+- p.158: hymn 192 has no printed title; first line used
+- p.158: hymn 193 has no printed title; first line used
+- p.158: hymn 194 has no printed title; first line used
+- p.158: hymn 195 has no printed title; first line used
+- p.159: hymn 196 has no printed title; first line used
+- p.159: hymn 197 has no printed title; first line used
+- p.159: hymn 198 has no printed title; first line used
+- p.159: hymn 199 has no printed title; first line used
+- p.159: hymn 200 has no printed title; first line used
+- p.160: hymn 201 has no printed title; first line used
+- p.160: hymn 202 has no printed title; first line used
+- p.160: hymn 203 has no printed title; first line used
+- p.161: hymn 204 has no printed title; first line used
+- p.161: hymn 205 has no printed title; first line used
+- p.161: hymn 206 has no printed title; first line used
+- p.161: hymn 207 has no printed title; first line used
+- p.162: hymn 208 has no printed title; first line used
+- p.162: hymn 209 has no printed title; first line used
+- p.162: hymn 210 has no printed title; first line used
+- p.162: hymn 211 has no printed title; first line used
+- p.162: hymn 212 has no printed title; first line used
+- p.167: hymn 218 has no printed title; first line used
+- p.167: hymn 219 has no printed title; first line used
+- p.167: hymn 220 has no printed title; first line used
+- p.167: hymn 221 has no printed title; first line used
+- p.167: hymn 222 has no printed title; first line used
+- p.168: hymn 223 has no printed title; first line used
+- p.168: hymn 224 has no printed title; first line used
+- p.168: hymn 225 has no printed title; first line used
+- p.168: hymn 226 has no printed title; first line used
+- p.168: hymn 227 has no printed title; first line used
+- p.169: hymn 228 has no printed title; first line used
+- p.169: hymn 229 has no printed title; first line used
