@@ -1,6 +1,6 @@
 import Constants from 'expo-constants'
 import { Image, Linking, Pressable, ScrollView, Text, View } from 'react-native'
-import { CONTACT } from '../src/config'
+import { APP, CONTACT } from '../src/config'
 import { catalogue } from '../src/lib/catalogue'
 import { useStore } from '../src/lib/store'
 
@@ -11,6 +11,8 @@ export default function About() {
     ['WhatsApp', CONTACT.whatsapp],
     ['Facebook', CONTACT.facebook],
     ['Instagram', CONTACT.instagram],
+    ['Código-fonte no GitHub', APP.repoUrl],
+    ['Reportar um erro (GitHub)', APP.issuesUrl],
   ] as const
 
   return (
@@ -25,6 +27,15 @@ export default function About() {
       <Text style={{ color: colors.muted, textAlign: 'center', lineHeight: 20 }}>
         Funciona sem internet e não recolhe dados pessoais. O conteúdo ainda está em revisão; se encontrares algum
         erro, ajuda-nos a corrigi-lo.
+      </Text>
+      <Text style={{ color: colors.muted, textAlign: 'center', lineHeight: 20 }}>
+        Origem do conteúdo: as letras foram copiadas do hinário «Tinsimu ta Mhalamhala ya Evangeli» (Assembleia de
+        Deus em Moçambique, IEADM), a partir de um PDF do hinário, e ainda estão em revisão. Os direitos das letras
+        pertencem aos seus autores e à igreja; esta app é gratuita e sem fins lucrativos.
+      </Text>
+      <Text style={{ color: colors.muted, textAlign: 'center', lineHeight: 20 }}>
+        Projeto de código aberto (licença MIT) criado por Edilson Enoque, estudante de Ciência da Computação,
+        apaixonado por Cristo e pelos hinários de Mhalamhala.
       </Text>
       <View style={{ width: '100%', gap: 8, marginTop: 12 }}>
         {links.map(([label, url]) => (

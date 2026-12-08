@@ -1,6 +1,7 @@
 import { Stack, useLocalSearchParams, useRouter } from 'expo-router'
 import { useRef, useState } from 'react'
 import { Alert, Pressable, ScrollView, Text, TextInput, View } from 'react-native'
+import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { stripChords } from '../../src/lib/chords'
 import { hymnById } from '../../src/lib/catalogue'
 import { useStore } from '../../src/lib/store'
@@ -12,6 +13,7 @@ export default function ChordEditor() {
   const hymn = hymnById(String(id))
   const { colors, userChords, saveChords } = useStore()
   const router = useRouter()
+  const insets = useSafeAreaInsets()
   const [texts, setTexts] = useState<Record<string, string>>(() =>
     Object.fromEntries(
       (hymn?.stanzas ?? []).map((s) => [String(s.number), userChords[hymn!.id]?.[String(s.number)] ?? s.chorded ?? s.lyrics]),
@@ -63,7 +65,7 @@ export default function ChordEditor() {
   return (
     <View style={{ flex: 1 }}>
       <Stack.Screen options={{ title: `Cifras · ${hymn.number}` }} />
-      <ScrollView contentContainerStyle={{ padding: 16, gap: 12 }} keyboardShouldPersistTaps="handled">
+      <ScrollView contentContainerStyle={{ padding: 16, gap: 12, maxWidth: 800, width: '100%', alignSelf: 'center' }} keyboardShouldPersistTaps="handled">
         <Text style={{ color: colors.muted }}>
           Escreve o acorde entre colchetes antes da sílaba onde muda, por exemplo [G]Ha [D]nkhensa. A letra não pode ser alterada.
         </Text>
@@ -93,7 +95,7 @@ export default function ChordEditor() {
           )
         })}
       </ScrollView>
-      <View style={{ backgroundColor: colors.surface, borderTopWidth: 1, borderTopColor: colors.border, padding: 8, gap: 8 }}>
+      <View style={{ backgroundColor: colors.surface, borderTopWidth: 1, borderTopColor: colors.border, padding: 8, paddingBottom: 8 + insets.bottom, gap: 8 }}>
         <ScrollView horizontal keyboardShouldPersistTaps="handled" showsHorizontalScrollIndicator={false} contentContainerStyle={{ gap: 6 }}>
           {QUICK.map((c) => (
             <Pressable key={c} onPress={() => insert(c)} style={[box, { minWidth: 48, minHeight: 44, paddingHorizontal: 10 }]}>

@@ -1,5 +1,6 @@
 import Constants from 'expo-constants'
 import { useRouter } from 'expo-router'
+import * as Updates from 'expo-updates'
 import { Alert, Linking, Pressable, ScrollView, Share, StyleSheet, Switch, Text, View } from 'react-native'
 import { APP, CONTACT } from '../../src/config'
 import { catalogue } from '../../src/lib/catalogue'
@@ -35,9 +36,25 @@ export default function SettingsScreen() {
   const share = () =>
     void Share.share({ message: `${APP.shareMessage}${APP.storeUrl ? `\n${APP.storeUrl}` : ''}` }).catch(() => undefined)
 
-  const update = () => {
-    if (APP.storeUrl) open(APP.storeUrl)
-    else Alert.alert('Atualizações', `Está a usar a versão ${version}. As atualizações serão disponibilizadas na loja.`)
+  const update = async () => {
+    if (Updates.isEnabled) {
+      try {
+        const r = await Updates.checkForUpdateAsync()
+        if (r.isAvailable) {
+          await Updates.fetchUpdateAsync()
+          Alert.alert('Atualização pronta', 'A reiniciar para aplicar a atualização.', [
+            { text: 'OK', onPress: () => void Updates.reloadAsync() },
+          ])
+          return
+        }
+      } catch {
+        // offline or no update channel: fall through to the releases page
+      }
+    }
+    Alert.alert('Atualizações', `Está a usar a versão ${version}. Para ver se há uma versão nova da app, abre a página de lançamentos.`, [
+      { text: 'Fechar', style: 'cancel' },
+      { text: 'Abrir página', onPress: () => open(APP.storeUrl) },
+    ])
   }
 
   const resetAll = () =>
@@ -53,7 +70,7 @@ export default function SettingsScreen() {
     ])
 
   return (
-    <ScrollView contentContainerStyle={{ padding: 16, gap: 8, paddingBottom: 48 }}>
+    <ScrollView contentContainerStyle={{ padding: 16, gap: 8, paddingBottom: 48, maxWidth: 800, width: '100%', alignSelf: 'center' }}>
       <Text style={[styles.section, { color: colors.primary }]}>Aparência</Text>
       <Text style={[styles.label, { color: colors.text }]}>Tema</Text>
       <Choice<Settings['theme']>

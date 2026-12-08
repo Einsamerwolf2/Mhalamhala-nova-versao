@@ -2,7 +2,7 @@
   "expo": {
     "name": "MHALAMHALA",
     "slug": "mhalamhala",
-    "version": "0.2.0",
+    "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "automatic",
@@ -46,6 +46,12 @@
         "projectId": "d5bdaf09-a886-457b-9e15-2d40d20e46ea"
       }
     },
-    "owner": "eje98"
+    "owner": "eje98",
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/d5bdaf09-a886-457b-9e15-2d40d20e46ea"
+    }
   }
 }

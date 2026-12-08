@@ -53,14 +53,24 @@ npm run validate     # valida o catálogo de cânticos
 npm run import:pdf   # regera o catálogo a partir do PDF em MHALAMHALA_documentacao_v1
 ```
 
-### Android (APK)
+### Android (APK) e lançamentos
 ```bash
 npx eas-cli login
 npx eas-cli build -p android --profile preview
 ```
-Guarda sempre a *keystore* e aumenta `version` em `app.json` antes de cada versão.
+Guarda sempre a *keystore* (fica na nuvem do EAS) e aumenta `version` em `app.json` antes de cada versão.
 
-### Windows (PWA instalável, sem .exe)
+**Publicar uma versão (ex.: 1.0.0):**
+1. Descarrega o APK da página do build no EAS e renomeia-o para `MHALAMHALA-1.0.0.apk`.
+2. No GitHub: *Releases → Draft a new release*, tag `v1.0.0`, anexa o APK e publica. A app abre `releases/latest` em *Definições → Atualizações*.
+
+**Atualizações da app já instalada:**
+- Alterações só de código/interface: `npm run publish:update` (OTA via `expo-updates`). A app descarrega-as ao abrir, ou em *Definições → Atualizações*. Chegam apenas a APKs com a mesma `version`.
+- Alterações nativas (bibliotecas, ícone, `app.json`): novo build com `version` mais alta, instalado por cima do anterior (mesma keystore, os dados mantêm-se).
+
+> A versão para Windows (PWA) ainda está em desenvolvimento e **não está disponível para distribuição**.
+
+### Windows (PWA instalável, sem .exe), em desenvolvimento
 O Windows (Smart App Control) bloqueia `.exe` não assinados, por isso a versão para computador é uma **PWA**: abre no Edge/Chrome e instala-se como aplicação, com ícone próprio, janela própria e **funcionamento offline**.
 ```bash
 npm run win:serve    # gera a build web + PWA e serve em http://localhost:5055
@@ -69,7 +79,7 @@ Abre `http://localhost:5055` no Edge ou Chrome e clica em **Instalar** (ícone n
 
 ## Configuração
 
-Contactos e link de atualizações editam-se só em [`src/config.ts`](src/config.ts): `WHATSAPP_NUMBER`, `FACEBOOK_USER`, `INSTAGRAM_USER` e `STORE_URL` (por exemplo, a página de *Releases* do GitHub).
+Contactos e link de atualizações editam-se só em [`src/config.ts`](src/config.ts): `WHATSAPP_NUMBER`, `FACEBOOK_USER`, `INSTAGRAM_USER` e `REPO` (o link de atualizações é `REPO/releases/latest`).
 
 ## Estrutura
 
@@ -83,7 +93,7 @@ scripts/      importação do catálogo, validação e build da PWA
 
 ## Conteúdo e contribuições
 
-O catálogo foi copiado fielmente do PDF e **ainda será revisto**: alguns títulos são provisórios e pode haver pequenos erros de importação. Encontrou um erro? Abra uma *issue* ou use *Reportar um bug* na app. Os acordes não são inventados: só existem os que forem escritos no editor.
+O catálogo foi copiado fielmente do hinário «Tinsimu ta Mhalamhala ya Evangeli» (IEADM, Assembleia de Deus em Moçambique), a partir de um PDF, e **ainda será revisto**: alguns títulos são provisórios e pode haver pequenos erros de importação. Os direitos das letras pertencem aos seus autores e à igreja; a app é gratuita e sem fins lucrativos. Encontrou um erro? Abra uma [issue](https://github.com/Einsamerwolf2/Mhalamhala-nova-versao/issues) ou use *Reportar um bug* na app. Os acordes não são inventados: só existem os que forem escritos no editor. O ecrã nunca bloqueia enquanto a app está aberta.
 
 ## Licença
 

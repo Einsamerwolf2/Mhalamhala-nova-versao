@@ -107,7 +107,7 @@ export default function Reader() {
   }
 
   return (
-    <ScrollView contentContainerStyle={{ padding: 16, gap: 12 }}>
+    <ScrollView contentContainerStyle={{ padding: 16, gap: 12, maxWidth: 800, width: '100%', alignSelf: 'center' }}>
       <Stack.Screen options={{ title: 'Leitor com rolagem' }} />
       <Text style={{ color: colors.muted }}>
         Cola ou escreve um texto (sermão, leitura, letra). Depois toca em “Ler” e a rolagem automática começa ao iniciar.

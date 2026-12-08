@@ -1,9 +1,11 @@
 import { DefaultTheme, Stack, ThemeProvider } from 'expo-router'
+import { useKeepAwake } from 'expo-keep-awake'
 import { StatusBar } from 'expo-status-bar'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
 import { StoreProvider, useStore } from '../src/lib/store'
 
 function Shell() {
+  useKeepAwake() // screen never locks while the app is open
   const { colors } = useStore()
   // Navigation theme must follow the app palette, otherwise screens keep the default light background
   const theme = {

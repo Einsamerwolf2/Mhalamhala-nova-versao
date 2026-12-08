@@ -4,10 +4,13 @@ const FACEBOOK_USER = 'einsamer.wolf.7564' // facebook.com/<this>
 const INSTAGRAM_USER = 'edilson.enoque' // instagram.com/<this>
 // Page where users get new versions. For now: your GitHub Releases page, e.g.
 // 'https://github.com/<utilizador>/<repositorio>/releases/latest'. Leave empty until it exists.
-const STORE_URL = ''
+const REPO = 'https://github.com/Einsamerwolf2/Mhalamhala-nova-versao'
+const STORE_URL = `${REPO}/releases/latest`
 
 export const APP = {
   storeUrl: STORE_URL,
+  repoUrl: REPO,
+  issuesUrl: `${REPO}/issues`,
   shareMessage: 'MHALAMHALA – Tinsimu ta Mhalamhala ya Evangeli, o hinário no teu telemóvel, sem internet.',
 }
 

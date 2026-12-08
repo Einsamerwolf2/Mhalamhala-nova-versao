@@ -71,7 +71,7 @@ export default function HymnScreen() {
   const meta = [hymn.language && LANGUAGE_LABEL[hymn.language], hymn.section].filter(Boolean).join(' · ')
 
   return (
-    <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 48 }}>
+    <ScrollView contentContainerStyle={{ padding: 16, paddingBottom: 48, maxWidth: 800, width: '100%', alignSelf: 'center' }}>
       <Stack.Screen
         options={{
           title: `${hymn.number}`,

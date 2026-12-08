@@ -67,7 +67,7 @@ export default function Projector() {
   )
 
   return (
-    <ScrollView contentContainerStyle={{ padding: 16, gap: 12 }}>
+    <ScrollView contentContainerStyle={{ padding: 16, gap: 12, maxWidth: 800, width: '100%', alignSelf: 'center' }}>
       <Stack.Screen options={{ title: 'Projetar' }} />
       <Text style={{ color: colors.text, fontSize: 18, fontWeight: '700' }}>
         {hymn.number}. {hymn.title}

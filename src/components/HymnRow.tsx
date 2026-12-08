@@ -34,6 +34,29 @@ export function HymnRow({ hymn, query = '' }: { hymn: Hymn; query?: string }) {
   )
 }
 
+export function HymnTile({ hymn, columns }: { hymn: Hymn; columns: number }) {
+  const { colors } = useStore()
+  return (
+    <View style={{ width: `${100 / columns}%`, padding: 5 }}>
+      <Link href={{ pathname: '/hymn/[id]', params: { id: hymn.id } }} asChild>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel={`${hymn.number}. ${hymn.title}`}
+          style={StyleSheet.flatten([styles.tile, { backgroundColor: colors.surface, borderColor: colors.border }])}
+        >
+          <Text style={{ color: colors.primary, fontSize: 26, fontWeight: '800' }}>{hymn.number}</Text>
+          <Text numberOfLines={2} style={{ color: colors.text, fontSize: 14, textAlign: 'center' }}>
+            {hymn.title}
+          </Text>
+          {hymn.language && hymn.language !== 'ts' && (
+            <Text style={{ color: colors.muted, fontSize: 11 }}>{LANGUAGE_LABEL[hymn.language]}</Text>
+          )}
+        </Pressable>
+      </Link>
+    </View>
+  )
+}
+
 export function EmptyState({ text }: { text: string }) {
   const { colors } = useStore()
   return <Text style={[styles.empty, { color: colors.muted }]}>{text}</Text>
@@ -61,6 +84,7 @@ const styles = StyleSheet.create({
   row: { flexDirection: 'row', alignItems: 'center', gap: 12, minHeight: 52, paddingHorizontal: 16, borderBottomWidth: StyleSheet.hairlineWidth },
   num: { fontWeight: '700', minWidth: 40, fontSize: 16 },
   title: { flex: 1, fontSize: 16 },
+  tile: { minHeight: 92, borderWidth: 1, borderRadius: 14, padding: 10, alignItems: 'center', justifyContent: 'center', gap: 4 },
   empty: { textAlign: 'center', padding: 32, fontSize: 16 },
   search: { minHeight: 48, borderWidth: 1, borderRadius: 12, paddingHorizontal: 14, fontSize: 18 },
 })
