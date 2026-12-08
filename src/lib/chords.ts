@@ -74,6 +74,20 @@ export function stripChords(text: string): string {
   return text.replace(/\[[^\]]+\]/g, '')
 }
 
+export type ChordMode = 'simple' | 'full'
+
+// Simplified mode keeps only root + major/minor: Am7 -> Am, C9 -> C, G/B -> G, Dsus4 -> D, Bdim -> Bm.
+export function simplifyChord(text: string): string {
+  const c = parseChord(text)
+  if (!c) return text
+  const minor = /^(m(?!aj)|min|-|dim|°|ø)/.test(c.quality)
+  return formatChord({ root: c.root, quality: minor ? 'm' : '', flat: c.flat })
+}
+
+export function displayChord(text: string, semitones: number, preferFlats: boolean | undefined, mode: ChordMode): string {
+  return transposeChord(mode === 'simple' ? simplifyChord(text) : text, semitones, preferFlats)
+}
+
 export function transposeKey(key: string, semitones: number, preferFlats?: boolean): string {
   return transposeChord(key, semitones, preferFlats)
 }

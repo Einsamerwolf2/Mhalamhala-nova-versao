@@ -3,6 +3,7 @@ import { useRouter } from 'expo-router'
 import { Alert, Linking, Pressable, ScrollView, Share, StyleSheet, Switch, Text, View } from 'react-native'
 import { APP, CONTACT } from '../../src/config'
 import { catalogue } from '../../src/lib/catalogue'
+import { isDesktop } from '../../src/lib/desktop'
 import { defaultSettings, useStore } from '../../src/lib/store'
 import type { Settings } from '../../src/lib/types'
 
@@ -70,6 +71,19 @@ export default function SettingsScreen() {
         <Text style={[styles.label, { color: colors.text }]}>Mostrar acordes por defeito</Text>
         <Switch value={settings.showChords} onValueChange={(showChords) => updateSettings({ showChords })} />
       </View>
+      <Text style={[styles.label, { color: colors.text }]}>Cifras</Text>
+      <Choice<Settings['chordMode']>
+        value={settings.chordMode}
+        onSelect={(chordMode) => updateSettings({ chordMode })}
+        options={[{ v: 'simple', label: 'Simplificado' }, { v: 'full', label: 'Completo' }]}
+      />
+
+      {isDesktop() && (
+        <>
+          <Text style={[styles.section, { color: colors.primary }]}>Ferramentas (Windows)</Text>
+          <Item label="Leitor com rolagem automática" onPress={() => router.push('/reader')} />
+        </>
+      )}
 
       <Text style={[styles.section, { color: colors.primary }]}>Aplicação</Text>
       <Item label="Verificar atualizações" hint={`Versão ${version}`} onPress={update} />

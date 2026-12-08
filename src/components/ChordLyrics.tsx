@@ -1,5 +1,5 @@
 import { StyleSheet, Text, View } from 'react-native'
-import { parseChordLine, transposeChord } from '../lib/chords'
+import { parseChordLine, displayChord, type ChordMode } from '../lib/chords'
 import { useStore } from '../lib/store'
 
 interface Props {
@@ -7,10 +7,11 @@ interface Props {
   semitones: number
   preferFlats: boolean
   showChords: boolean
+  mode: ChordMode
   fontSize: number
 }
 
-export function ChordLyrics({ text, semitones, preferFlats, showChords, fontSize }: Props) {
+export function ChordLyrics({ text, semitones, preferFlats, showChords, mode, fontSize }: Props) {
   const { colors } = useStore()
   const lh = Math.round(fontSize * 1.65)
   return (
@@ -29,7 +30,7 @@ export function ChordLyrics({ text, semitones, preferFlats, showChords, fontSize
             {segs.map((s, j) => (
               <View key={j}>
                 <Text style={{ color: colors.primary, fontWeight: '700', fontSize: fontSize - 2, lineHeight: lh }}>
-                  {s.chord ? transposeChord(s.chord, semitones, semitones === 0 ? undefined : preferFlats) : ' '}
+                  {s.chord ? displayChord(s.chord, semitones, semitones === 0 ? undefined : preferFlats, mode) : ' '}
                 </Text>
                 <Text style={{ color: colors.text, fontSize, lineHeight: lh }}>{s.text || ' '}</Text>
               </View>

@@ -6,8 +6,12 @@ import type { Settings } from './types'
 
 const FAV_KEY = 'mhalamhala.favorites.v1'
 const SET_KEY = 'mhalamhala.settings.v1'
+const CHORDS_KEY = 'mhalamhala.chords.v1'
 
-export const defaultSettings: Settings = { theme: 'system', fontSize: 18, showChords: true }
+// hymn id -> stanza number -> lyrics with [chord] markers, written by the user
+export type UserChords = Record<string, Record<string, string>>
+
+export const defaultSettings: Settings = { theme: 'system', fontSize: 18, showChords: true, chordMode: 'simple' }
 
 async function read<T>(key: string, fallback: T): Promise<T> {
   try {
@@ -36,6 +40,8 @@ interface Store {
   favorites: string[]
   toggleFavorite: (id: string) => void
   clearFavorites: () => void
+  userChords: UserChords
+  saveChords: (hymnId: string, stanzas: Record<string, string>) => void
   settings: Settings
   updateSettings: (patch: Partial<Settings>) => void
   colors: Palette
@@ -46,18 +52,26 @@ const Ctx = createContext<Store | null>(null)
 export function StoreProvider({ children }: { children: ReactNode }) {
   const [favorites, setFavorites] = useState<string[]>([])
   const [settings, setSettings] = useState<Settings>(defaultSettings)
+  const [userChords, setUserChords] = useState<UserChords>({})
   const [ready, setReady] = useState(false)
   const system = useColorScheme()
 
   useEffect(() => {
-    void Promise.all([read<string[]>(FAV_KEY, []), read<Settings>(SET_KEY, defaultSettings)]).then(
-      ([f, s]) => {
-        setFavorites(Array.isArray(f) ? [...new Set(f)] : [])
-        setSettings({ ...defaultSettings, ...s })
-        setReady(true)
-      },
-    )
+    void Promise.all([
+      read<string[]>(FAV_KEY, []),
+      read<Settings>(SET_KEY, defaultSettings),
+      read<UserChords>(CHORDS_KEY, {}),
+    ]).then(([f, s, c]) => {
+      setFavorites(Array.isArray(f) ? [...new Set(f)] : [])
+      setSettings({ ...defaultSettings, ...s })
+      setUserChords(c && typeof c === 'object' ? c : {})
+      setReady(true)
+    })
   }, [])
+
+  useEffect(() => {
+    if (ready) void AsyncStorage.setItem(CHORDS_KEY, JSON.stringify(userChords))
+  }, [userChords, ready])
 
   useEffect(() => {
     if (ready) void AsyncStorage.setItem(FAV_KEY, JSON.stringify(favorites))
@@ -71,6 +85,14 @@ export function StoreProvider({ children }: { children: ReactNode }) {
     [],
   )
   const clearFavorites = useCallback(() => setFavorites([]), [])
+  const saveChords = useCallback((hymnId: string, stanzas: Record<string, string>) => {
+    setUserChords((c) => {
+      const next = { ...c }
+      if (Object.keys(stanzas).length) next[hymnId] = stanzas
+      else delete next[hymnId]
+      return next
+    })
+  }, [])
   const updateSettings = useCallback(
     (patch: Partial<Settings>) => setSettings((s) => ({ ...s, ...patch })),
     [],
@@ -80,7 +102,7 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   const isDark = settings.theme === 'dark' || (settings.theme === 'system' && system === 'dark')
   return createElement(
     Ctx.Provider,
-    { value: { favorites, toggleFavorite, clearFavorites, settings, updateSettings, colors: isDark ? dark : light } },
+    { value: { favorites, toggleFavorite, clearFavorites, userChords, saveChords, settings, updateSettings, colors: isDark ? dark : light } },
     children,
   )
 }

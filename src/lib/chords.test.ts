@@ -1,7 +1,23 @@
 import { describe, expect, it } from 'vitest'
-import { parseChord, parseChordLine, stripChords, transposeChord } from './chords'
+import { displayChord, parseChord, parseChordLine, simplifyChord, stripChords, transposeChord } from './chords'
 import { guitarShape } from './guitar'
 import { chordNotes } from './keyboard'
+
+describe('simplifyChord', () => {
+  it('reduces to root and major/minor', () => {
+    expect(simplifyChord('Am7')).toBe('Am')
+    expect(simplifyChord('C9')).toBe('C')
+    expect(simplifyChord('G/B')).toBe('G')
+    expect(simplifyChord('Dsus4')).toBe('D')
+    expect(simplifyChord('Cmaj7')).toBe('C')
+    expect(simplifyChord('Bdim')).toBe('Bm')
+    expect(simplifyChord('F#m7b5')).toBe('F#m')
+  })
+  it('simplifies before transposing and leaves full mode untouched', () => {
+    expect(displayChord('Am7', 2, undefined, 'simple')).toBe('Bm')
+    expect(displayChord('Am7', 2, undefined, 'full')).toBe('Bm7')
+  })
+})
 
 describe('transposeChord', () => {
   it('keeps quality and extensions', () => {

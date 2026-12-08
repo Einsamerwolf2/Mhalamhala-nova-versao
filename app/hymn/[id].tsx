@@ -5,8 +5,9 @@ import { ChordLyrics } from '../../src/components/ChordLyrics'
 import { GuitarChordDiagram } from '../../src/components/GuitarChordDiagram'
 import { HymnFooter } from '../../src/components/HymnFooter'
 import { KeyboardNoteDiagram } from '../../src/components/KeyboardNoteDiagram'
-import { transposeChord, parseChordLine } from '../../src/lib/chords'
+import { displayChord, parseChordLine, type ChordMode } from '../../src/lib/chords'
 import { hymnById, neighbours } from '../../src/lib/catalogue'
+import { isDesktop } from '../../src/lib/desktop'
 import { LANGUAGE_LABEL } from '../../src/lib/language'
 import { useStore } from '../../src/lib/store'
 
@@ -29,31 +30,38 @@ export default function HymnScreen() {
   const { id } = useLocalSearchParams<{ id: string }>()
   const hymn = hymnById(String(id))
   const router = useRouter()
-  const { colors, favorites, toggleFavorite, settings } = useStore()
+  const { colors, favorites, toggleFavorite, settings, userChords } = useStore()
   const [tab, setTab] = useState<'lyrics' | 'music'>('lyrics')
   const [semitones, setSemitones] = useState(0)
   const [flats, setFlats] = useState(false)
   const [showChords, setShowChords] = useState(settings.showChords)
+  const [mode, setMode] = useState<ChordMode>(settings.chordMode)
 
   useEffect(() => {
     setTab('lyrics')
     setSemitones(0)
   }, [id])
 
+  // Catalogue chords win; otherwise use the ones the user typed in the chord editor
+  const stanzas = useMemo(
+    () => hymn?.stanzas.map((s) => ({ ...s, chorded: s.chorded ?? userChords[hymn.id]?.[String(s.number)] })) ?? [],
+    [hymn, userChords],
+  )
   const chords = useMemo(() => {
     const set = new Set<string>()
-    hymn?.stanzas.forEach((s) =>
+    stanzas.forEach((s) =>
       s.chorded?.split('\n').forEach((l) => parseChordLine(l).forEach((seg) => seg.chord && set.add(seg.chord))),
     )
     return [...set]
-  }, [hymn])
+  }, [stanzas])
 
   if (!hymn) return <Text style={{ color: colors.text, padding: 16 }}>Cântico não encontrado.</Text>
 
   const fav = favorites.includes(hymn.id)
   const hasChords = chords.length > 0
   const pref = semitones === 0 ? undefined : flats
-  const shown = (c: string) => transposeChord(c, semitones, pref)
+  const shown = (c: string) => displayChord(c, semitones, pref, mode)
+  const diagramChords = [...new Set(chords.map(shown))]
   const m = hymn.music
   const currentKey = m?.key ? shown(m.key) : undefined
   const { prev, next } = neighbours(hymn.id)
@@ -100,6 +108,11 @@ export default function HymnScreen() {
             <Btn label="Original" onPress={() => setSemitones(0)} />
             <Btn label={flats ? 'b' : '#'} a11y="Alternar bemóis e sustenidos" onPress={() => setFlats((f) => !f)} />
             <Btn label="Acordes" selected={showChords} onPress={() => setShowChords((v) => !v)} />
+            <Btn
+              label={mode === 'simple' ? 'Simplificado' : 'Completo'}
+              a11y="Alternar entre cifras simplificadas e completas"
+              onPress={() => setMode((x) => (x === 'simple' ? 'full' : 'simple'))}
+            />
           </View>
           <Text style={{ color: colors.muted, fontSize: 12 }}>
             {semitones > 0 ? `+${semitones}` : semitones} semitons
@@ -109,7 +122,7 @@ export default function HymnScreen() {
 
       {tab === 'lyrics' ? (
         <View style={{ marginTop: 12 }}>
-          {hymn.stanzas.map((s) => (
+          {stanzas.map((s) => (
             <View
               key={s.number}
               style={[styles.stanza, s.isRefrain && { borderLeftWidth: 4, borderLeftColor: colors.primary, paddingLeft: 12 }]}
@@ -120,17 +133,27 @@ export default function HymnScreen() {
                 semitones={semitones}
                 preferFlats={flats}
                 showChords={showChords}
+                mode={mode}
                 fontSize={settings.fontSize}
               />
             </View>
           ))}
+          <View style={{ alignItems: 'center', marginBottom: 12, gap: 8 }}>
+            <Btn
+              label={hasChords ? 'Editar cifras' : 'Adicionar cifras'}
+              onPress={() => router.push({ pathname: '/chords/[id]', params: { id: hymn.id } })}
+            />
+            {isDesktop() && (
+              <Btn label="Projetar letra" onPress={() => router.push({ pathname: '/projector/[id]', params: { id: hymn.id } })} />
+            )}
+          </View>
           {hymn.references.length > 0 && (
             <Text style={{ color: colors.muted, textAlign: 'center' }}>{hymn.references.join(' · ')}</Text>
           )}
         </View>
       ) : (
         <View style={{ marginTop: 12, gap: 8 }}>
-          {m ? (
+          {m && (
             <>
               {m.key ? <Text style={{ color: colors.text }}>Tonalidade: {currentKey ?? m.key}</Text> : null}
               {m.timeSignature ? <Text style={{ color: colors.text }}>Compasso: {m.timeSignature}</Text> : null}
@@ -139,21 +162,21 @@ export default function HymnScreen() {
               {!m.reviewed && (
                 <Text style={{ color: colors.muted }}>⚠ Informação musical ainda não verificada.</Text>
               )}
-              {hasChords && (
-                <>
-                  <Text style={[styles.h, { color: colors.text }]}>Guitarra</Text>
-                  <View style={styles.diagrams}>
-                    {chords.map((c) => <GuitarChordDiagram key={c} chord={shown(c)} />)}
-                  </View>
-                  <Text style={[styles.h, { color: colors.text }]}>Teclado</Text>
-                  <View style={styles.diagrams}>
-                    {chords.map((c) => <KeyboardNoteDiagram key={c} chord={shown(c)} />)}
-                  </View>
-                </>
-              )}
+            </>
+          )}
+          {hasChords ? (
+            <>
+              <Text style={[styles.h, { color: colors.text }]}>Guitarra</Text>
+              <View style={styles.diagrams}>
+                {diagramChords.map((c) => <GuitarChordDiagram key={c} chord={c} />)}
+              </View>
+              <Text style={[styles.h, { color: colors.text }]}>Teclado</Text>
+              <View style={styles.diagrams}>
+                {diagramChords.map((c) => <KeyboardNoteDiagram key={c} chord={c} />)}
+              </View>
             </>
           ) : (
-            <Text style={{ color: colors.muted }}>Informação musical ainda não disponível para este cântico.</Text>
+            !m && <Text style={{ color: colors.muted }}>Ainda não há cifras para este cântico. Usa "Adicionar cifras" na aba Letra.</Text>
           )}
         </View>
       )}

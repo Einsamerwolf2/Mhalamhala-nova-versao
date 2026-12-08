@@ -39,4 +39,5 @@ export interface Settings {
   theme: 'system' | 'light' | 'dark'
   fontSize: number
   showChords: boolean
+  chordMode: 'simple' | 'full'
 }

@@ -32,6 +32,10 @@ function Shell() {
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="hymn/[id]" options={{ title: '' }} />
         <Stack.Screen name="about" options={{ title: 'Sobre nós' }} />
+        <Stack.Screen name="chords/[id]" options={{ title: 'Cifras' }} />
+        <Stack.Screen name="projector/[id]" options={{ title: 'Projetar' }} />
+        <Stack.Screen name="projector-view" options={{ headerShown: false }} />
+        <Stack.Screen name="reader" options={{ title: 'Leitor com rolagem' }} />
       </Stack>
     </ThemeProvider>
   )
