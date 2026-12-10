@@ -1,11 +1,13 @@
 import Constants from 'expo-constants'
 import { Image, Linking, Pressable, ScrollView, Text, View } from 'react-native'
+import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { APP, CONTACT } from '../src/config'
 import { catalogue } from '../src/lib/catalogue'
 import { useStore } from '../src/lib/store'
 
 export default function About() {
   const { colors } = useStore()
+  const insets = useSafeAreaInsets()
   const open = (url: string) => void Linking.openURL(url).catch(() => undefined)
   const links = [
     ['WhatsApp', CONTACT.whatsapp],
@@ -16,7 +18,7 @@ export default function About() {
   ] as const
 
   return (
-    <ScrollView contentContainerStyle={{ padding: 24, alignItems: 'center', gap: 12 }}>
+    <ScrollView contentContainerStyle={{ padding: 24, paddingBottom: 24 + insets.bottom, alignItems: 'center', gap: 12 }}>
       <Image source={require('../assets/icon.png')} style={{ width: 96, height: 96, borderRadius: 22 }} />
       <Text style={{ color: colors.text, fontSize: 24, fontWeight: '700' }}>MHALAMHALA</Text>
       <Text style={{ color: colors.muted }}>Versão {Constants.expoConfig?.version ?? '—'}</Text>

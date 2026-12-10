@@ -36,10 +36,12 @@ export default function HymnScreen() {
   const [flats, setFlats] = useState(false)
   const [showChords, setShowChords] = useState(settings.showChords)
   const [mode, setMode] = useState<ChordMode>(settings.chordMode)
+  const [showTranslationInfo, setShowTranslationInfo] = useState(false)
 
   useEffect(() => {
     setTab('lyrics')
     setSemitones(0)
+    setShowTranslationInfo(false)
   }, [id])
 
   // Catalogue chords win; otherwise use the ones the user typed in the chord editor
@@ -122,6 +124,16 @@ export default function HymnScreen() {
 
       {tab === 'lyrics' ? (
         <View style={{ marginTop: 12 }}>
+          {(hymn.language === 'ts' || hymn.language === 'en') && (
+            <View style={{ alignItems: 'center', marginBottom: 16, gap: 8 }}>
+              <Btn label="Tradução para português" selected={showTranslationInfo} onPress={() => setShowTranslationInfo((v) => !v)} />
+              {showTranslationInfo && (
+                <Text style={{ color: colors.muted, textAlign: 'center' }}>
+                  Tradução ainda não disponível. Será adicionada numa versão futura.
+                </Text>
+              )}
+            </View>
+          )}
           {stanzas.map((s) => (
             <View
               key={s.number}

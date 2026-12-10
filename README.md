@@ -21,6 +21,7 @@ Aplicação gratuita e de **código aberto** com os cânticos em Xitsonga (Chang
 - **Letra centrada**, com estrofes e refrões bem identificados, e tamanho de letra ajustável.
 - **Tema** claro, escuro ou do sistema.
 - Cânticos sem título usam provisoriamente a primeira linha do coro/estrofe (marcado na app).
+- O separador **Bíblia** e as traduções para português estão reservados para uma versão futura; ainda não incluem conteúdo.
 
 ### Cifras (acordes)
 - **Dois modos**, à escolha em cada cântico e por defeito nas Definições:

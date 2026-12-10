@@ -23,43 +23,42 @@ export default function Home() {
   const grid = Platform.OS === 'web'
   const columns = grid ? Math.max(2, Math.min(6, Math.floor(width / 170))) : 1
   return (
-    <FlatList
-      key={columns}
-      numColumns={columns}
-      contentContainerStyle={grid ? { paddingHorizontal: 7, paddingBottom: 16 } : undefined}
-      data={data}
-      keyExtractor={(h) => h.id}
-      renderItem={({ item }) => (grid ? <HymnTile hymn={item} columns={columns} /> : <HymnRow hymn={item} />)}
-      initialNumToRender={24}
-      ListHeaderComponent={
-        <View style={{ padding: 12, gap: 8 }}>
-          <Text style={{ color: colors.muted }}>{data.length} cânticos</Text>
-          <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
-            {(['all', ...available] as Filter[]).map((f) => (
-              <Pressable
-                key={f}
-                accessibilityRole="button"
-                accessibilityState={{ selected: filter === f }}
-                onPress={() => setFilter(f)}
-                style={{
-                  minHeight: 44,
-                  paddingHorizontal: 14,
-                  justifyContent: 'center',
-                  borderRadius: 22,
-                  borderWidth: 1,
-                  borderColor: colors.border,
-                  backgroundColor: filter === f ? colors.primary : colors.surface,
-                }}
-              >
-                <Text style={{ color: filter === f ? '#fff' : colors.text }}>
-                  {f === 'all' ? 'Todos' : LANGUAGE_LABEL[f]}
-                </Text>
-              </Pressable>
-            ))}
-          </View>
+    <View style={{ flex: 1 }}>
+      <View style={{ padding: 12 }}>
+        <View style={{ flexDirection: 'row', gap: 8, flexWrap: 'wrap' }}>
+          {(['all', ...available] as Filter[]).map((f) => (
+            <Pressable
+              key={f}
+              accessibilityRole="button"
+              accessibilityState={{ selected: filter === f }}
+              onPress={() => setFilter(f)}
+              style={{
+                minHeight: 44,
+                paddingHorizontal: 14,
+                justifyContent: 'center',
+                borderRadius: 22,
+                borderWidth: 1,
+                borderColor: colors.border,
+                backgroundColor: filter === f ? colors.primary : colors.surface,
+              }}
+            >
+              <Text style={{ color: filter === f ? '#fff' : colors.text }}>
+                {f === 'all' ? 'Todos' : LANGUAGE_LABEL[f]}
+              </Text>
+            </Pressable>
+          ))}
         </View>
-      }
-      ListEmptyComponent={<EmptyState text="Catálogo vazio." />}
-    />
+      </View>
+      <FlatList
+        key={columns}
+        numColumns={columns}
+        contentContainerStyle={grid ? { paddingHorizontal: 7, paddingBottom: 16 } : undefined}
+        data={data}
+        keyExtractor={(h) => h.id}
+        renderItem={({ item }) => (grid ? <HymnTile hymn={item} columns={columns} /> : <HymnRow hymn={item} />)}
+        initialNumToRender={24}
+        ListEmptyComponent={<EmptyState text="Catálogo vazio." />}
+      />
+    </View>
   )
 }
