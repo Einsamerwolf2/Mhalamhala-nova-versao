@@ -37,7 +37,7 @@ Aplicação gratuita e de **código aberto** com os cânticos em Xitsonga (Chang
 - **Cópia de cifras (Android/iOS):** em Definições → Dados, exporta um ficheiro JSON e guarda-o fora da app. Ao restaurar, escolhe se manténs ou substituis cifras existentes quando houver conflitos. A cópia não inclui favoritos nem listas de culto.
 
 ### Definições
-Aparência, tamanho da letra, modo de cifras, verificar atualizações (GitHub), partilhar a app, Sobre nós, reportar um bug, contactos (WhatsApp, Facebook, Instagram) e repor definições/favoritos.
+Aparência, tamanho da letra, modo de cifras, verificar atualizações OTA ou abrir a página de lançamentos, partilhar a app, Sobre nós, reportar um bug, contactos (WhatsApp, Facebook, Instagram) e repor definições/favoritos.
 
 ### Só na versão para Windows
 - **Projetor:** no cântico, toca em **Projetar letra** e depois em **Abrir projetor**. Abre uma janela que, se o browser permitir, vai para o **segundo ecrã/projetor**; senão arrasta-a e clica nela para ecrã inteiro. Escolhes a estrofe, avanças/recuas, tens **ecrã vazio**, tamanho da letra e fundo (verde, preto ou branco). A janela do projetor atualiza-se em tempo real.
@@ -70,9 +70,11 @@ Guarda sempre a *keystore* (fica na nuvem do EAS) e aumenta `version` em `app.js
 2. No GitHub: *Releases → Draft a new release*, tag `v1.0.0`, anexa o APK e publica. A app abre `releases/latest` em *Definições → Atualizações*.
 
 **Atualizações da app já instalada:**
-- Alterações só de código/interface: `npm run publish:update` (OTA via `expo-updates`). A app descarrega-as ao abrir, ou em *Definições → Atualizações*, desde que a versão de execução e o canal do APK correspondam aos da atualização.
+- Alterações compatíveis de código, texto e recursos: `npm run publish:update` publica uma atualização OTA no canal **preview**, usando o ambiente EAS **preview**. Para produção, depois de testar, usa `npx eas-cli update --channel production --environment production --message "Descrição da atualização"`. Publicar é uma ação separada: guardar alterações no projeto não as envia aos utilizadores.
+- Nas builds Android/iOS de lançamento com OTA configurada, a app verifica e descarrega automaticamente atualizações compatíveis ao arrancar e, no máximo uma vez por hora, quando volta ao primeiro plano. Ao concluir o download, pergunta se deve reiniciar agora ou mais tarde. Se escolheres mais tarde, a atualização é aplicada na próxima abertura completa. O uso offline continua disponível; em *Definições → Verificar atualizações* podes também verificar manualmente. Sem internet, tenta novamente mais tarde.
 - A política `fingerprint` calcula a versão de execução a partir do projeto nativo. Alterações nativas exigem um novo build; confirma a compatibilidade num APK de teste antes de publicar uma atualização. APKs antigos com a política `appVersion` precisam de instalar o novo APK para receber atualizações da nova versão de execução.
 - Para distribuir um novo APK, aumenta `version` quando apropriado e instala-o por cima do anterior usando a mesma keystore; confirma que os dados foram mantidos.
+- Testa o fluxo OTA numa build de lançamento real: cria e instala uma build de teste com o canal e runtime pretendidos, publica nesse canal uma alteração compatível e verifica o download, o aviso, **Mais tarde**, o reinício e os dados guardados. Expo Go e a versão web não validam o comportamento nativo de OTA. O código do aviso só estará presente depois de instalar uma build que o inclua ou de receber uma atualização OTA compatível que o inclua.
 
 > A versão para Windows (PWA) ainda está em desenvolvimento e **não está disponível para distribuição**.
 

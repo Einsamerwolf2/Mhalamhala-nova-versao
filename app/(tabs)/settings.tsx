@@ -3,9 +3,9 @@ import * as DocumentPicker from 'expo-document-picker'
 import { File, Paths } from 'expo-file-system'
 import { useRouter } from 'expo-router'
 import * as Sharing from 'expo-sharing'
-import * as Updates from 'expo-updates'
 import { Alert, Linking, Platform, Pressable, ScrollView, Share, StyleSheet, Switch, Text, View } from 'react-native'
 import { APP, CONTACT } from '../../src/config'
+import { useUpdateCheck } from '../../src/components/UpdateProvider'
 import { catalogue } from '../../src/lib/catalogue'
 import { chordBackupConflicts, parseChordBackup, serializeChordBackup } from '../../src/lib/chordBackup'
 import { isDesktop } from '../../src/lib/desktop'
@@ -34,32 +34,12 @@ function Choice<T extends string | number>({ options, value, onSelect }: { optio
 export default function SettingsScreen() {
   const { settings, updateSettings, colors, favorites, clearFavorites, userChords, importChords } = useStore()
   const router = useRouter()
+  const update = useUpdateCheck()
   const version = Constants.expoConfig?.version ?? '—'
   const open = (url: string) => void Linking.openURL(url).catch(() => undefined)
 
   const share = () =>
     void Share.share({ message: `${APP.shareMessage}${APP.storeUrl ? `\n${APP.storeUrl}` : ''}` }).catch(() => undefined)
-
-  const update = async () => {
-    if (Updates.isEnabled) {
-      try {
-        const r = await Updates.checkForUpdateAsync()
-        if (r.isAvailable) {
-          await Updates.fetchUpdateAsync()
-          Alert.alert('Atualização pronta', 'A reiniciar para aplicar a atualização.', [
-            { text: 'OK', onPress: () => void Updates.reloadAsync() },
-          ])
-          return
-        }
-      } catch {
-        // offline or no update channel: fall through to the releases page
-      }
-    }
-    Alert.alert('Atualizações', `Está a usar a versão ${version}. Para ver se há uma versão nova da app, abre a página de lançamentos.`, [
-      { text: 'Fechar', style: 'cancel' },
-      { text: 'Abrir página', onPress: () => open(APP.storeUrl) },
-    ])
-  }
 
   const resetAll = () =>
     Alert.alert('Repor definições', 'Voltar às definições originais? Os favoritos não são apagados.', [
@@ -151,7 +131,8 @@ export default function SettingsScreen() {
       )}
 
       <Text style={[styles.section, { color: colors.primary }]}>Aplicação</Text>
-      <Item label="Verificar atualizações" hint={`Versão ${version}`} onPress={update} />
+      <Item label="Verificar atualizações" hint={`Versão ${version}`} onPress={() => void update()} />
+      {Platform.OS !== 'web' && <Item label="Página de lançamentos" onPress={() => void Linking.openURL(APP.storeUrl).catch(() => Alert.alert('Erro', 'Não foi possível abrir a página de lançamentos.'))} />}
       <Item label="Partilhar a aplicação" onPress={share} />
       <Item label="Sobre nós" onPress={() => router.push('/about')} />
 

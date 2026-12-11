@@ -42,7 +42,7 @@
     "test": "vitest run",
     "import:pdf": "node scripts/pdf-items.mjs ../MHALAMHALA_documentacao_v1/mhalamala.pdf .cache/items.json && node scripts/import-pdf.mjs .cache/items.json src/data/catalogue.json reports/import-report.txt",
     "validate": "node scripts/validate-catalogue.mjs",
-    "publish:update": "npx eas-cli update --branch preview --message update"
+    "publish:update": "npx eas-cli update --channel preview --environment preview --message update"
   },
   "private": true,
   "author": "Edilson Enoque",

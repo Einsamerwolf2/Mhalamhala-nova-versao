@@ -2,6 +2,7 @@ import { DefaultTheme, Stack, ThemeProvider } from 'expo-router'
 import { useKeepAwake } from 'expo-keep-awake'
 import { StatusBar } from 'expo-status-bar'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
+import { UpdateProvider } from '../src/components/UpdateProvider'
 import { StoreProvider, useStore } from '../src/lib/store'
 
 function Shell() {
@@ -49,7 +50,7 @@ export default function RootLayout() {
   return (
     <SafeAreaProvider>
       <StoreProvider>
-        <Shell />
+        <UpdateProvider><Shell /></UpdateProvider>
       </StoreProvider>
     </SafeAreaProvider>
   )

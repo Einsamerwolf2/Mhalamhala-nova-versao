@@ -1,6 +1,7 @@
 # Changelog
 
 ## 1.0.1 (em preparação)
+- Atualizações OTA compatíveis são descarregadas automaticamente; quando prontas, a app oferece reiniciar agora ou mais tarde. Também é possível verificar manualmente e abrir a página de lançamentos.
 - Nome apresentado uniformizado como Mhalamhala.
 - Filtro de idiomas fixo na página inicial e correção da área de navegação no ecrã Sobre.
 - Índice dos livros e capítulos do Antigo e do Novo Testamento; traduções dos cânticos ainda não disponíveis.
