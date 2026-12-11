@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { displayChord, parseChord, parseChordLine, simplifyChord, stripChords, transposeChord } from './chords'
+import { displayChord, parseChord, parseChordLine, preparePersonalChords, resolveStanzaChords, simplifyChord, stripChords, transposeChord } from './chords'
 import { guitarShape } from './guitar'
 import { chordNotes } from './keyboard'
 
@@ -45,6 +45,25 @@ describe('parseChordLine', () => {
     ])
     expect(parseChordLine('Plain')).toEqual([{ text: 'Plain' }])
     expect(stripChords('[G]Ha [D]nkhensa')).toBe('Ha nkhensa')
+  })
+})
+
+describe('personal chords', () => {
+  const stanza = { number: 1, lyrics: 'Example', chorded: '[C]Example', isRefrain: false }
+
+  it('prefers personal chords and falls back to the catalogue', () => {
+    expect(resolveStanzaChords(stanza, '[D]Example')).toBe('[D]Example')
+    expect(resolveStanzaChords(stanza)).toBe('[C]Example')
+  })
+
+  it('preserves a personal choice to remove catalogue chords', () => {
+    const result = preparePersonalChords([stanza], { '1': 'Example' })
+    expect(result.chords).toEqual({ '1': 'Example' })
+    expect(resolveStanzaChords(stanza, result.chords['1'])).toBe('Example')
+  })
+
+  it('rejects altered lyrics even if no chords remain', () => {
+    expect(preparePersonalChords([stanza], { '1': 'Changed' }).invalidStanza).toBe(1)
   })
 })
 

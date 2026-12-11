@@ -40,4 +40,5 @@ export interface Settings {
   fontSize: number
   showChords: boolean
   chordMode: 'simple' | 'full'
+  bibleView: 'list' | 'grid'
 }

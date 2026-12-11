@@ -11,7 +11,7 @@ export const APP = {
   storeUrl: STORE_URL,
   repoUrl: REPO,
   issuesUrl: `${REPO}/issues`,
-  shareMessage: 'MHALAMHALA – Tinsimu ta Mhalamhala ya Evangeli, o hinário no teu telemóvel, sem internet.',
+  shareMessage: 'Mhalamhala – Tinsimu ta Mhalamhala ya Evangeli, o hinário no teu telemóvel, sem internet.',
 }
 
 export const CONTACT = {

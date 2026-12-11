@@ -1,8 +1,18 @@
 # Changelog
 
 ## 1.0.1 (em preparação)
+- Nome apresentado uniformizado como Mhalamhala.
 - Filtro de idiomas fixo na página inicial e correção da área de navegação no ecrã Sobre.
-- Espaços para a Bíblia e futuras traduções dos cânticos; conteúdo ainda não disponível.
+- Índice dos livros e capítulos do Antigo e do Novo Testamento; traduções dos cânticos ainda não disponíveis.
+- Os 50 capítulos de Genesa estão disponíveis offline, com pesquisa do texto, seleção por toque, cópia, partilha e marcações locais. Texto extraído do PDF fornecido e ainda sujeito a revisão; os restantes livros não têm versículos.
+- Pesquisa de livros e capítulos nos dois testamentos, vista em lista ou grelha e ecrã de leitura com seletores de livro e capítulo.
+- As cifras pessoais têm prioridade sobre as do catálogo.
+- Listas de culto locais, cânticos recentes e exportação/importação das cifras pessoais.
+- Seleção por toque de uma ou mais estrofes ou coros, mesmo com cifras visíveis, para copiar, partilhar ou guardar marcações coloridas localmente. Também é possível selecionar parte de um bloco; a partilha pelo menu nativo pode não acrescentar o nome da app.
+- Busca rápida no hinário, etiquetas de idioma e pesquisa global de livros, capítulos e cânticos.
+- Bíblia com controlos compactos e número de capítulos; letra com estrofes numeradas e coros identificados em negrito e itálico. A marcação do cântico 7 é provisória.
+- Ícone de tradução discreto nos cânticos elegíveis.
+- A versão de execução OTA usa `fingerprint` para separar builds com código nativo diferente.
 
 ## 1.0.0
 - Hinário offline com 235 cânticos em Xitsonga, Português e English; pesquisa, favoritos, tamanho da letra e modo escuro.

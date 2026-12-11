@@ -1,4 +1,4 @@
-# MHALAMHALA
+# Mhalamhala
 
 **Tinsimu ta Mhalamhala ya Evangeli** — o hinário no telemóvel e no computador, **sem internet**.
 
@@ -15,13 +15,16 @@ Aplicação gratuita e de **código aberto** com os cânticos em Xitsonga (Chang
 ### Hinário (Android, iOS e Windows)
 - **235 cânticos** importados do PDF oficial, **100 % offline** (nada precisa de internet depois de instalado).
 - **Idiomas:** Xitsonga, Português e Inglês, com filtro por idioma na página inicial.
-- **Pesquisa** por número, título ou texto da letra, com o termo destacado nos resultados.
+- **Pesquisa rápida** por número ou início do título no hinário; pesquisa global por número, título, texto da letra, livro ou capítulo.
 - **Favoritos** guardados no aparelho.
+- **Cânticos recentes:** os três últimos ficam disponíveis no início.
+- **Listas de culto:** em Favoritos → Listas de culto, cria listas locais, adiciona, remove e reordena cânticos.
 - **Navegação** anterior/seguinte dentro do cântico.
-- **Letra centrada**, com estrofes e refrões bem identificados, e tamanho de letra ajustável.
+- **Letra centrada**, separada em estrofes, e tamanho de letra ajustável. Coros identificados são destacados em negrito e itálico; a identificação do coro do cântico 7 é provisória e os restantes ainda precisam de revisão.
+- **Selecionar letra:** toca numa ou mais estrofes ou refrões para copiar, partilhar ou guardar uma marcação colorida no aparelho. Para selecionar apenas parte de um bloco, escolhe **Selecionar parte** e mantém o texto pressionado. A partilha da app inclui o nome Mhalamhala; a partilha pelo menu nativo pode não o acrescentar. Respeita os direitos aplicáveis às letras. As marcações não estão incluídas na cópia de cifras.
 - **Tema** claro, escuro ou do sistema.
 - Cânticos sem título usam provisoriamente a primeira linha do coro/estrofe (marcado na app).
-- O separador **Bíblia** e as traduções para português estão reservados para uma versão futura; ainda não incluem conteúdo.
+- O separador **Bíblia** apresenta os livros e capítulos do Antigo e do Novo Testamento em Xitsonga, com pesquisa de livros e capítulos e visualização em lista ou grelha. Os 50 capítulos de **Genesa** estão disponíveis offline; os restantes livros ainda não têm versículos. A pesquisa global encontra palavras e frases em Genesa (até 50 resultados apresentados). Toca nos versículos para copiar, partilhar ou guardar marcações coloridas no aparelho; as marcações não estão incluídas na cópia de cifras. A extração do PDF ainda precisa de revisão humana. As traduções dos cânticos para português ainda não estão disponíveis.
 
 ### Cifras (acordes)
 - **Dois modos**, à escolha em cada cântico e por defeito nas Definições:
@@ -31,6 +34,7 @@ Aplicação gratuita e de **código aberto** com os cânticos em Xitsonga (Chang
 - **Transposição** por semitons, com escolha entre sustenidos (#) e bemóis (♭).
 - **Diagramas de guitarra** e de **teclado** para os acordes do cântico, que acompanham o modo e a transposição.
 - **Editor de cifras integrado:** escreve o acorde entre colchetes antes da sílaba, por exemplo `[G]Ha [D]nkhensa`, ou toca nos acordes rápidos para os inserir no cursor. A letra original não pode ser alterada, e as cifras ficam guardadas no aparelho, separadas do catálogo.
+- **Cópia de cifras (Android/iOS):** em Definições → Dados, exporta um ficheiro JSON e guarda-o fora da app. Ao restaurar, escolhe se manténs ou substituis cifras existentes quando houver conflitos. A cópia não inclui favoritos nem listas de culto.
 
 ### Definições
 Aparência, tamanho da letra, modo de cifras, verificar atualizações (GitHub), partilhar a app, Sobre nós, reportar um bug, contactos (WhatsApp, Facebook, Instagram) e repor definições/favoritos.
@@ -66,8 +70,9 @@ Guarda sempre a *keystore* (fica na nuvem do EAS) e aumenta `version` em `app.js
 2. No GitHub: *Releases → Draft a new release*, tag `v1.0.0`, anexa o APK e publica. A app abre `releases/latest` em *Definições → Atualizações*.
 
 **Atualizações da app já instalada:**
-- Alterações só de código/interface: `npm run publish:update` (OTA via `expo-updates`). A app descarrega-as ao abrir, ou em *Definições → Atualizações*. Chegam apenas a APKs com a mesma `version`.
-- Alterações nativas (bibliotecas, ícone, `app.json`): novo build com `version` mais alta, instalado por cima do anterior (mesma keystore, os dados mantêm-se).
+- Alterações só de código/interface: `npm run publish:update` (OTA via `expo-updates`). A app descarrega-as ao abrir, ou em *Definições → Atualizações*, desde que a versão de execução e o canal do APK correspondam aos da atualização.
+- A política `fingerprint` calcula a versão de execução a partir do projeto nativo. Alterações nativas exigem um novo build; confirma a compatibilidade num APK de teste antes de publicar uma atualização. APKs antigos com a política `appVersion` precisam de instalar o novo APK para receber atualizações da nova versão de execução.
+- Para distribuir um novo APK, aumenta `version` quando apropriado e instala-o por cima do anterior usando a mesma keystore; confirma que os dados foram mantidos.
 
 > A versão para Windows (PWA) ainda está em desenvolvimento e **não está disponível para distribuição**.
 
@@ -94,8 +99,8 @@ scripts/      importação do catálogo, validação e build da PWA
 
 ## Conteúdo e contribuições
 
-O catálogo foi copiado fielmente do hinário «Tinsimu ta Mhalamhala ya Evangeli» (IEADM, Assembleia de Deus em Moçambique), a partir de um PDF, e **ainda será revisto**: alguns títulos são provisórios e pode haver pequenos erros de importação. Os direitos das letras pertencem aos seus autores e à igreja; a app é gratuita e sem fins lucrativos. Encontrou um erro? Abra uma [issue](https://github.com/Einsamerwolf2/Mhalamhala-nova-versao/issues) ou use *Reportar um bug* na app. Os acordes não são inventados: só existem os que forem escritos no editor. O ecrã nunca bloqueia enquanto a app está aberta.
+O catálogo foi copiado fielmente do hinário «Tinsimu ta Mhalamhala ya Evangeli» (IEADM, Assembleia de Deus em Moçambique), a partir de um PDF, e **ainda será revisto**: alguns títulos são provisórios e pode haver pequenos erros de importação. Os direitos das letras pertencem aos seus autores e à igreja; a app é gratuita e sem fins lucrativos. O texto de Genesa foi extraído do PDF fornecido com autorização pelo criador da app; fonte: Mhalamhala. O aviso do PDF é «Todos os direitos reservados a Mhalamhala ni Bibele Ya Xilande»; a licença do código não se aplica automaticamente a esse texto. Encontrou um erro? Abra uma [issue](https://github.com/Einsamerwolf2/Mhalamhala-nova-versao/issues) ou use *Reportar um bug* na app. Os acordes não são inventados: só existem os que forem escritos no editor. O ecrã nunca bloqueia enquanto a app está aberta.
 
 ## Licença
 
-[MIT](LICENSE) © Edilson Enoque
+Código: [MIT](LICENSE) © Edilson Enoque. O conteúdo bíblico e as letras têm direitos próprios, conforme indicado acima.

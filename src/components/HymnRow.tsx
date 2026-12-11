@@ -5,7 +5,7 @@ import { LANGUAGE_LABEL } from '../lib/language'
 import type { Hymn } from '../lib/types'
 import { useStore } from '../lib/store'
 
-export function HymnRow({ hymn, query = '' }: { hymn: Hymn; query?: string }) {
+export function HymnRow({ hymn, query = '', showLanguageCode = false }: { hymn: Hymn; query?: string; showLanguageCode?: boolean }) {
   const { colors } = useStore()
   return (
     <Link href={{ pathname: '/hymn/[id]', params: { id: hymn.id } }} asChild>
@@ -21,8 +21,10 @@ export function HymnRow({ hymn, query = '' }: { hymn: Hymn; query?: string }) {
             </Text>
           ))}
         </Text>
-        {hymn.language && hymn.language !== 'ts' && (
-          <Text style={{ color: colors.muted, fontSize: 12 }}>{LANGUAGE_LABEL[hymn.language]}</Text>
+        {hymn.language && (showLanguageCode || hymn.language !== 'ts') && (
+          <Text accessibilityLabel={`Idioma: ${LANGUAGE_LABEL[hymn.language]}`} style={{ color: colors.muted, fontSize: 12 }}>
+            {showLanguageCode ? hymn.language.toUpperCase() : LANGUAGE_LABEL[hymn.language]}
+          </Text>
         )}
         {hymn.music && (
           <Text accessibilityLabel="Informação musical disponível" style={{ color: colors.primary }}>
@@ -34,22 +36,22 @@ export function HymnRow({ hymn, query = '' }: { hymn: Hymn; query?: string }) {
   )
 }
 
-export function HymnTile({ hymn, columns }: { hymn: Hymn; columns: number }) {
+export function HymnTile({ hymn, columns, showLanguageCode = false }: { hymn: Hymn; columns: number; showLanguageCode?: boolean }) {
   const { colors } = useStore()
   return (
     <View style={{ width: `${100 / columns}%`, padding: 5 }}>
       <Link href={{ pathname: '/hymn/[id]', params: { id: hymn.id } }} asChild>
         <Pressable
           accessibilityRole="button"
-          accessibilityLabel={`${hymn.number}. ${hymn.title}`}
+          accessibilityLabel={`${hymn.number}. ${hymn.title}${hymn.language ? `, ${LANGUAGE_LABEL[hymn.language]}` : ''}`}
           style={StyleSheet.flatten([styles.tile, { backgroundColor: colors.surface, borderColor: colors.border }])}
         >
           <Text style={{ color: colors.primary, fontSize: 26, fontWeight: '800' }}>{hymn.number}</Text>
           <Text numberOfLines={2} style={{ color: colors.text, fontSize: 14, textAlign: 'center' }}>
             {hymn.title}
           </Text>
-          {hymn.language && hymn.language !== 'ts' && (
-            <Text style={{ color: colors.muted, fontSize: 11 }}>{LANGUAGE_LABEL[hymn.language]}</Text>
+          {hymn.language && (showLanguageCode || hymn.language !== 'ts') && (
+            <Text style={{ color: colors.muted, fontSize: 11 }}>{showLanguageCode ? hymn.language.toUpperCase() : LANGUAGE_LABEL[hymn.language]}</Text>
           )}
         </Pressable>
       </Link>
@@ -62,15 +64,15 @@ export function EmptyState({ text }: { text: string }) {
   return <Text style={[styles.empty, { color: colors.muted }]}>{text}</Text>
 }
 
-export function SearchBar({ value, onChange }: { value: string; onChange: (v: string) => void }) {
+export function SearchBar({ value, onChange, placeholder = 'Número, título ou letra…', label = 'Pesquisar cânticos' }: { value: string; onChange: (v: string) => void; placeholder?: string; label?: string }) {
   const { colors } = useStore()
   return (
     <View style={{ padding: 12 }}>
       <TextInput
         style={[styles.search, { backgroundColor: colors.surface, borderColor: colors.border, color: colors.text }]}
-        placeholder="Número, título ou letra…"
+        placeholder={placeholder}
         placeholderTextColor={colors.muted}
-        accessibilityLabel="Pesquisar cânticos"
+        accessibilityLabel={label}
         value={value}
         onChangeText={onChange}
         autoCorrect={false}

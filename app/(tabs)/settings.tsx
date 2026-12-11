@@ -1,9 +1,13 @@
 import Constants from 'expo-constants'
+import * as DocumentPicker from 'expo-document-picker'
+import { File, Paths } from 'expo-file-system'
 import { useRouter } from 'expo-router'
+import * as Sharing from 'expo-sharing'
 import * as Updates from 'expo-updates'
-import { Alert, Linking, Pressable, ScrollView, Share, StyleSheet, Switch, Text, View } from 'react-native'
+import { Alert, Linking, Platform, Pressable, ScrollView, Share, StyleSheet, Switch, Text, View } from 'react-native'
 import { APP, CONTACT } from '../../src/config'
 import { catalogue } from '../../src/lib/catalogue'
+import { chordBackupConflicts, parseChordBackup, serializeChordBackup } from '../../src/lib/chordBackup'
 import { isDesktop } from '../../src/lib/desktop'
 import { defaultSettings, useStore } from '../../src/lib/store'
 import type { Settings } from '../../src/lib/types'
@@ -28,7 +32,7 @@ function Choice<T extends string | number>({ options, value, onSelect }: { optio
 }
 
 export default function SettingsScreen() {
-  const { settings, updateSettings, colors, favorites, clearFavorites } = useStore()
+  const { settings, updateSettings, colors, favorites, clearFavorites, userChords, importChords } = useStore()
   const router = useRouter()
   const version = Constants.expoConfig?.version ?? '—'
   const open = (url: string) => void Linking.openURL(url).catch(() => undefined)
@@ -68,6 +72,50 @@ export default function SettingsScreen() {
       { text: 'Cancelar', style: 'cancel' },
       { text: 'Limpar', style: 'destructive', onPress: clearFavorites },
     ])
+
+  const exportChords = async () => {
+    try {
+      if (!Object.keys(userChords).length) return Alert.alert('Cópia de cifras', 'Ainda não tens cifras pessoais para guardar.')
+      if (!(await Sharing.isAvailableAsync())) return Alert.alert('Cópia de cifras', 'A partilha de ficheiros não está disponível neste aparelho.')
+      const file = new File(Paths.cache, 'mhalamhala-cifras.json')
+      file.write(serializeChordBackup(userChords))
+      await Sharing.shareAsync(file.uri, { mimeType: 'application/json', dialogTitle: 'Guardar cópia das cifras' })
+    } catch (error) {
+      Alert.alert('Erro ao exportar', error instanceof Error ? error.message : 'Não foi possível exportar as cifras.')
+    }
+  }
+
+  const restoreChords = async () => {
+    try {
+      const result = await DocumentPicker.getDocumentAsync({ type: ['application/json', 'text/plain'], copyToCacheDirectory: true })
+      if (result.canceled) return
+      const asset = result.assets[0]
+      if (asset.size !== undefined && asset.size > 2_000_000) throw new Error('O ficheiro é demasiado grande.')
+      const text = await new File(asset.uri).text()
+      if (text.length > 2_000_000) throw new Error('O ficheiro é demasiado grande.')
+      const incoming = parseChordBackup(text)
+      const restore = async (replace: boolean) => {
+        try {
+          await importChords(incoming, replace)
+          Alert.alert('Cópia de cifras', 'As cifras foram restauradas.')
+        } catch (error) {
+          Alert.alert('Erro ao restaurar', error instanceof Error ? error.message : 'Não foi possível guardar as cifras.')
+        }
+      }
+      const conflicts = chordBackupConflicts(userChords, incoming)
+      if (conflicts.length) {
+        Alert.alert('Cifras existentes', `${conflicts.length} cânticos já têm cifras diferentes. Queres substituí-las pelas do ficheiro?`, [
+          { text: 'Cancelar', style: 'cancel' },
+          { text: 'Manter minhas', onPress: () => void restore(false) },
+          { text: 'Substituir', style: 'destructive', onPress: () => void restore(true) },
+        ])
+      } else {
+        await restore(false)
+      }
+    } catch (error) {
+      Alert.alert('Erro ao importar', error instanceof Error ? error.message : 'Não foi possível ler a cópia de segurança.')
+    }
+  }
 
   return (
     <ScrollView contentContainerStyle={{ padding: 16, gap: 8, paddingBottom: 48, maxWidth: 800, width: '100%', alignSelf: 'center' }}>
@@ -110,13 +158,19 @@ export default function SettingsScreen() {
       <Text style={[styles.section, { color: colors.primary }]}>Ajuda e contacto</Text>
       <Item
         label="Reportar um bug"
-        onPress={() => open(`${CONTACT.bugReportUrl}${encodeURIComponent('Bug no MHALAMHALA: ')}`)}
+        onPress={() => open(`${CONTACT.bugReportUrl}${encodeURIComponent('Bug no Mhalamhala: ')}`)}
       />
       <Item label="WhatsApp" onPress={() => open(CONTACT.whatsapp)} />
       <Item label="Facebook" onPress={() => open(CONTACT.facebook)} />
       <Item label="Instagram" onPress={() => open(CONTACT.instagram)} />
 
       <Text style={[styles.section, { color: colors.primary }]}>Dados</Text>
+      {Platform.OS !== 'web' && (
+        <>
+          <Item label="Guardar cópia das minhas cifras" onPress={() => void exportChords()} />
+          <Item label="Restaurar cifras" onPress={() => void restoreChords()} />
+        </>
+      )}
       <Item label="Repor definições" onPress={resetAll} />
       <Item label="Limpar favoritos" hint={`${favorites.length} guardados`} onPress={confirmClear} disabled={!favorites.length} />
 

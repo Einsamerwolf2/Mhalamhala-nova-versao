@@ -20,7 +20,7 @@ export default function About() {
   return (
     <ScrollView contentContainerStyle={{ padding: 24, paddingBottom: 24 + insets.bottom, alignItems: 'center', gap: 12 }}>
       <Image source={require('../assets/icon.png')} style={{ width: 96, height: 96, borderRadius: 22 }} />
-      <Text style={{ color: colors.text, fontSize: 24, fontWeight: '700' }}>MHALAMHALA</Text>
+      <Text style={{ color: colors.text, fontSize: 24, fontWeight: '700' }}>Mhalamhala</Text>
       <Text style={{ color: colors.muted }}>Versão {Constants.expoConfig?.version ?? '—'}</Text>
       <Text style={{ color: colors.text, fontSize: 16, lineHeight: 24, textAlign: 'center' }}>
         Tinsimu ta Mhalamhala ya Evangeli. Um hinário simples e offline, com {catalogue.hymns.length} cânticos em

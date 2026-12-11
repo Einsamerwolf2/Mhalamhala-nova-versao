@@ -43,7 +43,7 @@ export default function ProjectorView() {
             </Text>
           ) : null}
           <Text style={{ color: t.fg, fontSize: vh * (p.fontSize ?? 6), lineHeight: vh * (p.fontSize ?? 6) * 1.35, fontWeight: '600', textAlign: 'center' }}>
-            {p.text || 'MHALAMHALA'}
+            {p.text || 'Mhalamhala'}
           </Text>
         </View>
       )}

@@ -18,7 +18,7 @@ export default function TabsLayout() {
         sceneStyle: { backgroundColor: colors.background },
       }}
     >
-      <Tabs.Screen name="index" options={{ title: 'Início', headerTitle: 'MHALAMHALA', tabBarIcon: icon('♫') }} />
+      <Tabs.Screen name="index" options={{ title: 'Hinos', headerTitle: 'Mhalamhala', tabBarIcon: icon('♫') }} />
       <Tabs.Screen name="search" options={{ title: 'Pesquisar', tabBarIcon: icon('⌕') }} />
       <Tabs.Screen name="favorites" options={{ title: 'Favoritos', tabBarIcon: icon('★') }} />
       <Tabs.Screen name="bible" options={{ title: 'Bíblia', tabBarIcon: icon('▤') }} />

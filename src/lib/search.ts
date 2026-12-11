@@ -66,7 +66,16 @@ export function search(index: SearchEntry[], query: string): Hymn[] {
     else if (e.body.includes(q)) score = 30
     if (score) scored.push({ hymn: e.hymn, score })
   }
+
   return scored
     .sort((a, b) => b.score - a.score || a.hymn.number - b.hymn.number)
     .map((s) => s.hymn)
+}
+
+export function searchHymnStart(index: SearchEntry[], query: string): Hymn[] {
+  const q = normalize(query)
+  if (!q) return index.map(({ hymn }) => hymn)
+  return index
+    .filter(({ hymn, title }) => String(hymn.number).startsWith(q) || title.startsWith(q))
+    .map(({ hymn }) => hymn)
 }

@@ -48,7 +48,7 @@
     },
     "owner": "eje98",
     "runtimeVersion": {
-      "policy": "appVersion"
+      "policy": "fingerprint"
     },
     "updates": {
       "url": "https://u.expo.dev/d5bdaf09-a886-457b-9e15-2d40d20e46ea"

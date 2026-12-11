@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { buildIndex, highlight, search } from './search'
+import { buildIndex, highlight, search, searchHymnStart } from './search'
 import type { Hymn } from './types'
 
 const mk = (number: number, title: string, lyrics: string): Hymn => ({
@@ -37,5 +37,10 @@ describe('search', () => {
       { text: 'Hosi', match: true },
     ])
     expect(highlight('Mukhuva', 'x')).toEqual([{ text: 'Mukhuva', match: false }])
+  })
+  it('filters quickly by number or the beginning of a title, not lyrics', () => {
+    expect(searchHymnStart(index, '1').map((h) => h.number)).toEqual([1, 12])
+    expect(searchHymnStart(index, '  BAYETE ').map((h) => h.number)).toEqual([1])
+    expect(searchHymnStart(index, 'rhandza')).toEqual([])
   })
 })

@@ -1,3 +1,5 @@
+import type { Stanza } from './types'
+
 const SHARP = ['C', 'C#', 'D', 'D#', 'E', 'F', 'F#', 'G', 'G#', 'A', 'A#', 'B']
 const FLAT = ['C', 'Db', 'D', 'Eb', 'E', 'F', 'Gb', 'G', 'Ab', 'A', 'Bb', 'B']
 const SEMITONE: Record<string, number> = { C: 0, D: 2, E: 4, F: 5, G: 7, A: 9, B: 11 }
@@ -72,6 +74,25 @@ export function parseChordLine(line: string): LineSegment[] {
 
 export function stripChords(text: string): string {
   return text.replace(/\[[^\]]+\]/g, '')
+}
+
+export function resolveStanzaChords(stanza: Stanza, personal?: string): string | undefined {
+  return personal ?? stanza.chorded
+}
+
+export function preparePersonalChords(
+  stanzas: Stanza[],
+  texts: Record<string, string>,
+): { chords: Record<string, string>; invalidStanza?: number } {
+  const chords: Record<string, string> = {}
+  for (const stanza of stanzas) {
+    const text = texts[String(stanza.number)] ?? ''
+    if (stripChords(text) !== stanza.lyrics) return { chords: {}, invalidStanza: stanza.number }
+    if (/\[[^\]]+\]/.test(text) || (stanza.chorded !== undefined && text !== stanza.chorded)) {
+      chords[String(stanza.number)] = text
+    }
+  }
+  return { chords }
 }
 
 export type ChordMode = 'simple' | 'full'

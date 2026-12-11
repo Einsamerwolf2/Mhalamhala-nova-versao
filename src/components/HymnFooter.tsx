@@ -5,7 +5,7 @@ import { useStore } from '../lib/store'
 export function HymnFooter({ hymnNumber }: { hymnNumber: number }) {
   const { colors } = useStore()
   const open = (url: string) => void Linking.openURL(url).catch(() => undefined)
-  const report = `${CONTACT.bugReportUrl}${encodeURIComponent(`Bug no MHALAMHALA, cântico ${hymnNumber}: `)}`
+  const report = `${CONTACT.bugReportUrl}${encodeURIComponent(`Bug no Mhalamhala, cântico ${hymnNumber}: `)}`
   return (
     <View style={[styles.box, { borderColor: colors.border }]}>
       <Pressable accessibilityRole="link" onPress={() => open(report)} style={styles.link}>

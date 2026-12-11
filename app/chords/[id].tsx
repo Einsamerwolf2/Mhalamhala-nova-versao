@@ -2,7 +2,7 @@ import { Stack, useLocalSearchParams, useRouter } from 'expo-router'
 import { useRef, useState } from 'react'
 import { Alert, Pressable, ScrollView, Text, TextInput, View } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import { stripChords } from '../../src/lib/chords'
+import { preparePersonalChords } from '../../src/lib/chords'
 import { hymnById } from '../../src/lib/catalogue'
 import { useStore } from '../../src/lib/store'
 
@@ -33,17 +33,12 @@ export default function ChordEditor() {
   }
 
   const save = () => {
-    const out: Record<string, string> = {}
-    for (const s of hymn.stanzas) {
-      const t = texts[String(s.number)] ?? ''
-      if (!/\[[^\]]+\]/.test(t)) continue
-      if (stripChords(t) !== s.lyrics) {
-        Alert.alert('Texto alterado', `A estrofe ${s.number} tem a letra diferente do original. Só podes acrescentar acordes entre [ ].`)
-        return
-      }
-      out[String(s.number)] = t
+    const result = preparePersonalChords(hymn.stanzas, texts)
+    if (result.invalidStanza !== undefined) {
+      Alert.alert('Texto alterado', `A estrofe ${result.invalidStanza} tem a letra diferente do original. Só podes acrescentar acordes entre [ ].`)
+      return
     }
-    saveChords(hymn.id, out)
+    saveChords(hymn.id, result.chords)
     router.back()
   }
 
