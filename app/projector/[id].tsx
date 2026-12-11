@@ -11,6 +11,27 @@ const THEMES: { v: NonNullable<ProjectorPayload['theme']>; label: string }[] = [
   { v: 'light', label: 'Branco' },
 ]
 
+function Btn({ label, onPress, on }: { label: string; onPress: () => void; on?: boolean }) {
+  const { colors } = useStore()
+  return (
+    <Pressable
+      onPress={onPress}
+      style={{
+        minHeight: 48,
+        paddingHorizontal: 16,
+        borderRadius: 10,
+        borderWidth: 1,
+        borderColor: colors.border,
+        backgroundColor: on ? colors.primary : colors.surface,
+        alignItems: 'center',
+        justifyContent: 'center',
+      }}
+    >
+      <Text style={{ color: on ? '#fff' : colors.text, fontWeight: '600' }}>{label}</Text>
+    </Pressable>
+  )
+}
+
 export default function Projector() {
   const { id } = useLocalSearchParams<{ id: string }>()
   const hymn = hymnById(String(id))
@@ -36,7 +57,7 @@ export default function Projector() {
       fontSize,
       theme,
     })
-  }, [hymn, stanza, blank, fontSize, theme])
+  }, [desktop, hymn, stanza, blank, fontSize, theme])
 
   if (!desktop) return <Text style={{ color: colors.text, padding: 16 }}>O projetor só está disponível na versão para computador (Windows).</Text>
   if (!hymn) return <Text style={{ color: colors.text, padding: 16 }}>Cântico não encontrado.</Text>
@@ -47,24 +68,6 @@ export default function Projector() {
     closeProjectorWindow()
     router.back()
   }
-
-  const Btn = ({ label, onPress, on }: { label: string; onPress: () => void; on?: boolean }) => (
-    <Pressable
-      onPress={onPress}
-      style={{
-        minHeight: 48,
-        paddingHorizontal: 16,
-        borderRadius: 10,
-        borderWidth: 1,
-        borderColor: colors.border,
-        backgroundColor: on ? colors.primary : colors.surface,
-        alignItems: 'center',
-        justifyContent: 'center',
-      }}
-    >
-      <Text style={{ color: on ? '#fff' : colors.text, fontWeight: '600' }}>{label}</Text>
-    </Pressable>
-  )
 
   return (
     <ScrollView contentContainerStyle={{ padding: 16, gap: 12, maxWidth: 800, width: '100%', alignSelf: 'center' }}>

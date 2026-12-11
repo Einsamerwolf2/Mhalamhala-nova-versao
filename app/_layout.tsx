@@ -36,6 +36,7 @@ function Shell() {
         <Stack.Screen name="hymn/[id]" options={{ title: '' }} />
         <Stack.Screen name="bible/[book]" options={{ title: 'Bíblia' }} />
         <Stack.Screen name="about" options={{ title: 'Sobre nós' }} />
+        <Stack.Screen name="favorites" options={{ title: 'Favoritos' }} />
         <Stack.Screen name="setlists" options={{ title: 'Listas de culto' }} />
         <Stack.Screen name="chords/[id]" options={{ title: 'Cifras' }} />
         <Stack.Screen name="projector/[id]" options={{ title: 'Projetar' }} />

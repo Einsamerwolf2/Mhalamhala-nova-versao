@@ -7,6 +7,28 @@ import { useStore } from '../src/lib/store'
 const KEY = 'mhalamhala.reader.v1'
 type Saved = { id: string; title: string; text: string }
 
+function Btn({ label, onPress, on, flex }: { label: string; onPress: () => void; on?: boolean; flex?: number }) {
+  const { colors } = useStore()
+  return (
+    <Pressable
+      onPress={onPress}
+      style={{
+        minHeight: 48,
+        paddingHorizontal: 16,
+        borderRadius: 10,
+        borderWidth: 1,
+        borderColor: colors.border,
+        backgroundColor: on ? colors.primary : colors.surface,
+        alignItems: 'center',
+        justifyContent: 'center',
+        flex,
+      }}
+    >
+      <Text style={{ color: on ? '#fff' : colors.text, fontWeight: '600' }}>{label}</Text>
+    </Pressable>
+  )
+}
+
 export default function Reader() {
   const { colors } = useStore()
   const [title, setTitle] = useState('')
@@ -58,25 +80,6 @@ export default function Reader() {
     persist([{ id: String(Date.now()), title: name, text }, ...saved])
     Alert.alert('Guardado', name)
   }
-
-  const Btn = ({ label, onPress, on, flex }: { label: string; onPress: () => void; on?: boolean; flex?: number }) => (
-    <Pressable
-      onPress={onPress}
-      style={{
-        minHeight: 48,
-        paddingHorizontal: 16,
-        borderRadius: 10,
-        borderWidth: 1,
-        borderColor: colors.border,
-        backgroundColor: on ? colors.primary : colors.surface,
-        alignItems: 'center',
-        justifyContent: 'center',
-        flex,
-      }}
-    >
-      <Text style={{ color: on ? '#fff' : colors.text, fontWeight: '600' }}>{label}</Text>
-    </Pressable>
-  )
 
   if (reading) {
     return (

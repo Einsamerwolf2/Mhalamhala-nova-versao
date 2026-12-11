@@ -1,4 +1,10 @@
 import genesa from '../data/genesa.json'
+import eksoda from '../data/eksoda.json'
+import levhitika from '../data/levhitika.json'
+import tinhlayo from '../data/tinhlayo.json'
+import duteronoma from '../data/duteronoma.json'
+import otherBibleTexts from '../data/otherBibleTexts.json'
+import { newTestamentBooks, oldTestamentBooks } from '../data/bibleBooks'
 import { normalize } from './search'
 
 export interface BibleVerse {
@@ -8,9 +14,25 @@ export interface BibleVerse {
 
 export type BibleSection = { title: string } | { number: string; text: string; continuation?: boolean }
 
+type BibleChapter = { number: number; sections: BibleSection[] }
+
+const textByBook: Partial<Record<string, BibleChapter[]>> = {
+  ...otherBibleTexts,
+  Genesa: genesa,
+  Eksoda: eksoda,
+  Levhitika: levhitika,
+  Tinhlayo: tinhlayo,
+  Duteronoma: duteronoma,
+}
+
+const books = [...oldTestamentBooks, ...newTestamentBooks].map(({ name }) => ({
+  name,
+  chapters: textByBook[name] ?? [],
+}))
+
 export function bibleChapter(book: string, chapter: number): BibleSection[] | undefined {
-  if (book !== 'Genesa' || !Number.isInteger(chapter)) return undefined
-  return genesa.find((item) => item.number === chapter)?.sections
+  if (!Number.isInteger(chapter)) return undefined
+  return books.find((item) => item.name === book)?.chapters.find((item) => item.number === chapter)?.sections
 }
 
 export function chapterVerses(sections: BibleSection[]): BibleVerse[] {
@@ -24,13 +46,15 @@ export function chapterVerses(sections: BibleSection[]): BibleVerse[] {
   return verses
 }
 
-const index = genesa.flatMap((chapter) =>
-  chapterVerses(chapter.sections).map((verse) => ({
-    book: 'Genesa',
-    chapter: chapter.number,
-    ...verse,
-    normalized: normalize(verse.text),
-  })),
+const index = books.flatMap(({ name, chapters }) =>
+  chapters.filter((chapter) => chapters.find((item) => item.number === chapter.number) === chapter).flatMap((chapter) =>
+    chapterVerses(chapter.sections).map((verse) => ({
+      book: name,
+      chapter: chapter.number,
+      ...verse,
+      normalized: normalize(verse.text),
+    })),
+  ),
 )
 
 export function searchBibleText(query: string) {

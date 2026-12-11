@@ -47,15 +47,17 @@ export default function HymnScreen() {
   const [selected, setSelected] = useState<string[]>([])
   const [partial, setPartial] = useState(false)
   const [actionMessage, setActionMessage] = useState('')
+  const [screenId, setScreenId] = useState(id)
 
-  useEffect(() => {
+  if (screenId !== id) {
+    setScreenId(id)
     setTab('lyrics')
     setSemitones(0)
     setShowTranslationInfo(false)
     setSelected([])
     setPartial(false)
     setActionMessage('')
-  }, [id])
+  }
 
   useEffect(() => {
     if (hymn) recordRecent(hymn.id)
@@ -99,8 +101,7 @@ export default function HymnScreen() {
   const mark = async (color: HighlightColor | null) => {
     try {
       await markLyrics(hymn.id, chosenBlocks, color)
-      setSelected([])
-      setActionMessage('')
+      setActionMessage(color === null ? 'Marcações removidas.' : 'Marcações guardadas.')
     } catch (error) {
       setActionMessage(error instanceof Error ? `Não foi possível guardar a marcação: ${error.message}` : 'Não foi possível guardar a marcação.')
     }
@@ -263,7 +264,7 @@ export default function HymnScreen() {
               </View>
             </>
           ) : (
-            !m && <Text style={{ color: colors.muted }}>Ainda não há cifras para este cântico. Usa "Adicionar cifras" na aba Letra.</Text>
+            !m && <Text style={{ color: colors.muted }}>Ainda não há cifras para este cântico. Usa &quot;Adicionar cifras&quot; na aba Letra.</Text>
           )}
         </View>
       )}
@@ -291,7 +292,7 @@ export default function HymnScreen() {
           <Btn label="Copiar" onPress={() => void copy()} />
           <Btn label="Partilhar" onPress={() => void share()} />
           {chosenBlocks.length === 1 && <Btn label="Selecionar parte" onPress={() => setPartial(true)} />}
-          <Btn label="Fechar" onPress={() => { setSelected([]); setActionMessage('') }} />
+          <Btn label="Limpar seleção" onPress={() => { setSelected([]); setActionMessage('') }} />
         </View>
         <View style={{ flexDirection: 'row', justifyContent: 'center', flexWrap: 'wrap', gap: 6 }}>
           <Pressable accessibilityRole="button" accessibilityLabel="Remover marcação" onPress={() => void mark(null)}

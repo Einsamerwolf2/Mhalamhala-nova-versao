@@ -146,6 +146,7 @@ export default function SettingsScreen() {
       <Item label="Instagram" onPress={() => open(CONTACT.instagram)} />
 
       <Text style={[styles.section, { color: colors.primary }]}>Dados</Text>
+      <Item label="Favoritos" hint={`${favorites.length} guardados`} onPress={() => router.push('/favorites')} />
       {Platform.OS !== 'web' && (
         <>
           <Item label="Guardar cópia das minhas cifras" onPress={() => void exportChords()} />

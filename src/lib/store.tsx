@@ -183,10 +183,10 @@ export function StoreProvider({ children }: { children: ReactNode }) {
   }
   if (!ready) return null
   const isDark = settings.theme === 'dark' || (settings.theme === 'system' && system === 'dark')
-  return createElement(
-    Ctx.Provider,
-    { value: { favorites, toggleFavorite, clearFavorites, userChords, saveChords, importChords, recent, recordRecent, setlists, createSetlist, deleteSetlist, updateSetlist, lyricHighlights, markLyrics, bibleHighlights, markBible, settings, updateSettings, colors: isDark ? dark : light } },
-    children,
+  return (
+    <Ctx.Provider value={{ favorites, toggleFavorite, clearFavorites, userChords, saveChords, importChords, recent, recordRecent, setlists, createSetlist, deleteSetlist, updateSetlist, lyricHighlights, markLyrics, bibleHighlights, markBible, settings, updateSettings, colors: isDark ? dark : light }}>
+      {children}
+    </Ctx.Provider>
   )
 }
 

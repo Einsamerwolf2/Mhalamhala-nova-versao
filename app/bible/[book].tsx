@@ -1,6 +1,6 @@
 import { Stack, useLocalSearchParams, useRouter } from 'expo-router'
 import * as Clipboard from 'expo-clipboard'
-import { useEffect, useRef, useState } from 'react'
+import { useRef, useState } from 'react'
 import { Modal, Pressable, ScrollView, Share, Text, View } from 'react-native'
 import type { ScrollViewInstance } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
@@ -21,13 +21,15 @@ export default function BibleChapter() {
   const [picker, setPicker] = useState<'book' | 'chapter' | null>(null)
   const [selected, setSelected] = useState<string[]>([])
   const [actionMessage, setActionMessage] = useState('')
+  const [selectionChapter, setSelectionChapter] = useState({ bookName, chapterParam })
   const book = books.find((item) => item.name === bookName)
   const chapter = chapterParam === undefined ? 1 : /^\d+$/.test(chapterParam) ? Number(chapterParam) : NaN
 
-  useEffect(() => {
+  if (selectionChapter.bookName !== bookName || selectionChapter.chapterParam !== chapterParam) {
+    setSelectionChapter({ bookName, chapterParam })
     setSelected([])
     setActionMessage('')
-  }, [bookName, chapterParam])
+  }
 
   if (!book || !Number.isInteger(chapter) || chapter < 1 || chapter > book.chapters) {
     return <Text style={{ color: colors.text, padding: 16 }}>Livro ou capítulo não encontrado. Volta à Bíblia para escolher uma referência válida.</Text>
@@ -46,8 +48,7 @@ export default function BibleChapter() {
   const mark = async (color: HighlightColor | null) => {
     try {
       await markBible(chapterId, chosen.map((verse) => ({ key: verse.number, text: verse.text })), color)
-      setSelected([])
-      setActionMessage('')
+      setActionMessage(color === null ? 'Marcações removidas.' : 'Marcações guardadas.')
     } catch (error) {
       setActionMessage(error instanceof Error ? `Não foi possível guardar a marcação: ${error.message}` : 'Não foi possível guardar a marcação.')
     }
@@ -84,7 +85,7 @@ export default function BibleChapter() {
       </View>
       {sections ? (
         <ScrollView key={`${chapterId}:${targetVerse ?? ''}`} ref={scroll} style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: 24 }}>
-          <Text style={{ color: colors.muted, marginBottom: 12 }}>Toca nos versículos para selecionar ou marcar.</Text>
+          <Text style={{ color: colors.muted, marginBottom: 12 }}>Toca nos versículos para selecionar ou retirar da seleção.</Text>
           {sections.map((section, index) => {
             if ('title' in section) return <Text key={`title-${index}`} style={{ color: colors.primary, fontWeight: '700', fontSize: 17, marginVertical: 12 }}>{section.title}</Text>
             const fullVerse = verses.find((item) => item.number === section.number)
@@ -94,6 +95,7 @@ export default function BibleChapter() {
             return (
               <Pressable key={`${section.number}-${index}`} accessibilityRole="button"
                 accessibilityLabel={`${book.name} ${chapter}:${section.number}${section.continuation ? ', continuação' : ''}: ${section.text}`}
+                accessibilityHint="Toca para selecionar ou retirar da seleção."
                 accessibilityState={{ selected: isSelected }}
                 onLayout={(event) => {
                   if (targetVerse === section.number && !section.continuation) scroll.current?.scrollTo({ y: event.nativeEvent.layout.y, animated: false })
@@ -109,7 +111,9 @@ export default function BibleChapter() {
               </Pressable>
             )
           })}
-          <Text style={{ color: colors.muted, fontSize: 12, marginTop: 16 }}>Fonte: Mhalamhala. Todos os direitos reservados a Mhalamhala ni Bibele Ya Xilande. Texto extraído do PDF, ainda sujeito a revisão.</Text>
+          <Text style={{ color: colors.muted, fontSize: 12, marginTop: 16 }}>
+            {book.name === 'Genesa' ? 'Fonte: Mhalamhala. Todos os direitos reservados a Mhalamhala ni Bibele Ya Xilande. Texto extraído do PDF, ainda sujeito a revisão.' : 'Texto sujeito a revisão.'}
+          </Text>
         </ScrollView>
       ) : (
         <Text accessibilityLiveRegion="polite" style={{ color: colors.muted }}>
@@ -120,7 +124,7 @@ export default function BibleChapter() {
         <View style={{ paddingTop: 8, paddingBottom: insets.bottom, gap: 8, borderTopWidth: 1, borderTopColor: colors.border }}>
           <Text style={{ color: colors.text, textAlign: 'center' }}>{chosen.length} {chosen.length === 1 ? 'versículo selecionado' : 'versículos selecionados'}</Text>
           <View style={{ flexDirection: 'row', justifyContent: 'center', flexWrap: 'wrap', gap: 6 }}>
-            {[{ label: 'Copiar', action: copy }, { label: 'Partilhar', action: share }, { label: 'Fechar', action: () => { setSelected([]); setActionMessage('') } }].map(({ label, action }) => (
+            {[{ label: 'Copiar', action: copy }, { label: 'Partilhar', action: share }, { label: 'Limpar seleção', action: () => { setSelected([]); setActionMessage('') } }].map(({ label, action }) => (
               <Pressable key={label} accessibilityRole="button" onPress={() => void action()} style={[control, { minHeight: 44 }]}>
                 <Text style={{ color: colors.text }}>{label}</Text>
               </Pressable>

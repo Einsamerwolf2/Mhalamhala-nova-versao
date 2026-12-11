@@ -27,10 +27,17 @@
   },
   "devDependencies": {
     "@types/react": "~19.3.0",
+    "eslint": "^9.0.0",
+    "eslint-config-expo": "~58.0.4",
     "pdfjs-dist": "^6.5.438",
     "typescript": "~6.0.3",
     "vite": "^8.4.2",
     "vitest": "^5.1.2"
+  },
+  "overrides": {
+    "@expo/fingerprint": {
+      "minimatch": "^11.0.12"
+    }
   },
   "scripts": {
     "start": "expo start",
@@ -42,7 +49,8 @@
     "test": "vitest run",
     "import:pdf": "node scripts/pdf-items.mjs ../MHALAMHALA_documentacao_v1/mhalamala.pdf .cache/items.json && node scripts/import-pdf.mjs .cache/items.json src/data/catalogue.json reports/import-report.txt",
     "validate": "node scripts/validate-catalogue.mjs",
-    "publish:update": "npx eas-cli update --channel preview --environment preview --message update"
+    "publish:update": "npx eas-cli update --channel preview --environment preview --message update",
+    "lint": "expo lint"
   },
   "private": true,
   "author": "Edilson Enoque",

@@ -83,7 +83,7 @@ export default function SetlistsScreen() {
           })}
           {confirmDelete ? (
             <View style={{ gap: 8 }}>
-              <Text style={{ color: colors.text }}>Apagar a lista "{selected.name}"?</Text>
+              <Text style={{ color: colors.text }}>Apagar a lista &quot;{selected.name}&quot;?</Text>
               <Pressable accessibilityRole="button" onPress={removeList} style={button}><Text style={{ color: colors.text }}>Confirmar exclusão</Text></Pressable>
               <Pressable accessibilityRole="button" onPress={() => setConfirmDelete(false)} style={button}><Text style={{ color: colors.text }}>Cancelar</Text></Pressable>
             </View>

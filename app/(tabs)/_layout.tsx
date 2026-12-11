@@ -1,28 +1,35 @@
 import { Tabs } from 'expo-router'
 import type { ColorValue } from 'react-native'
 import { Text } from 'react-native'
+import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import { useStore } from '../../src/lib/store'
 
-const icon = (glyph: string) => ({ color }: { color: ColorValue }) => <Text style={{ color, fontSize: 20 }}>{glyph}</Text>
+const icon = (glyph: string) => function TabIcon({ color }: { color: ColorValue }) {
+  return <Text style={{ color, fontSize: 26 }}>{glyph}</Text>
+}
+
+const icons = { hymns: icon('♫'), search: icon('⌕'), bible: icon('▤'), settings: icon('⚙') }
 
 export default function TabsLayout() {
   const { colors } = useStore()
+  const insets = useSafeAreaInsets()
+  const bottomPadding = Math.max(insets.bottom, 8)
   return (
     <Tabs
       screenOptions={{
         tabBarActiveTintColor: colors.primary,
         tabBarInactiveTintColor: colors.muted,
-        tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.border },
+        tabBarStyle: { backgroundColor: colors.surface, borderTopColor: colors.border, height: 64 + bottomPadding, paddingTop: 4, paddingBottom: bottomPadding },
+        tabBarLabelStyle: { fontSize: 13 },
         headerStyle: { backgroundColor: colors.surface },
         headerTitleStyle: { color: colors.text },
         sceneStyle: { backgroundColor: colors.background },
       }}
     >
-      <Tabs.Screen name="index" options={{ title: 'Hinos', headerTitle: 'Mhalamhala', tabBarIcon: icon('♫') }} />
-      <Tabs.Screen name="search" options={{ title: 'Pesquisar', tabBarIcon: icon('⌕') }} />
-      <Tabs.Screen name="favorites" options={{ title: 'Favoritos', tabBarIcon: icon('★') }} />
-      <Tabs.Screen name="bible" options={{ title: 'Bíblia', tabBarIcon: icon('▤') }} />
-      <Tabs.Screen name="settings" options={{ title: 'Definições', tabBarIcon: icon('⚙') }} />
+      <Tabs.Screen name="index" options={{ title: 'Hinos', headerTitle: 'Mhalamhala', tabBarIcon: icons.hymns }} />
+      <Tabs.Screen name="search" options={{ title: 'Pesquisar', tabBarIcon: icons.search }} />
+      <Tabs.Screen name="bible" options={{ title: 'Bíblia', tabBarIcon: icons.bible }} />
+      <Tabs.Screen name="settings" options={{ title: 'Definições', tabBarIcon: icons.settings }} />
     </Tabs>
   )
 }

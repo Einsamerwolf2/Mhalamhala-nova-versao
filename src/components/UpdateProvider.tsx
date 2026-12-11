@@ -14,7 +14,7 @@ export function UpdateProvider({ children }: { children: ReactNode }) {
   const inFlight = useRef(false)
   const promptOpen = useRef(false)
   const dismissedUpdate = useRef<string | null>(null)
-  const lastForegroundCheck = useRef(Date.now())
+  const lastForegroundCheck = useRef<number | null>(null)
   const updateKey = downloadedUpdate
     ? `${downloadedUpdate.type}:${downloadedUpdate.updateId ?? downloadedUpdate.createdAt.toISOString()}`
     : 'pending'
@@ -94,11 +94,12 @@ export function UpdateProvider({ children }: { children: ReactNode }) {
 
   useEffect(() => {
     if (Platform.OS === 'web' || !Updates.isEnabled) return
+    if (lastForegroundCheck.current === null) lastForegroundCheck.current = Date.now()
     let previous = AppState.currentState
     const subscription = AppState.addEventListener('change', (next) => {
       if (next === 'active' && previous !== 'active') {
         const now = Date.now()
-        const lastCheck = Math.max(lastForegroundCheck.current, lastCheckForUpdateTimeSinceRestart?.getTime() ?? 0)
+        const lastCheck = Math.max(lastForegroundCheck.current ?? 0, lastCheckForUpdateTimeSinceRestart?.getTime() ?? 0)
         if (now - lastCheck >= FOREGROUND_CHECK_INTERVAL) {
           lastForegroundCheck.current = now
           void check(false)

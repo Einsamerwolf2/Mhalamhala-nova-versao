@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { bibleChapter, bibleSelectionText, chapterVerses, searchBibleText } from './bibleText'
 
 describe('texto bíblico', () => {
-  it('disponibiliza apenas os 50 capítulos de Genesa, com numeração contínua e intervalo preservado', () => {
+  it('disponibiliza os 50 capítulos de Genesa, com numeração contínua e intervalo preservado', () => {
     const counts = [31, 25, 24, 26, 32, 22, 24, 22, 29, 32, 32, 20, 18, 24, 21, 16, 27, 33, 38, 18, 34, 24, 20, 67, 34, 35, 46, 22, 35, 43, 55, 32, 20, 31, 29, 43, 36, 30, 23, 23, 57, 38, 34, 34, 28, 34, 31, 22, 33, 26]
     for (let chapter = 1; chapter <= 50; chapter++) {
       const sections = bibleChapter('Genesa', chapter)
@@ -16,8 +16,37 @@ describe('texto bíblico', () => {
       expect(numbers).toEqual(Array.from({ length: counts[chapter - 1] }, (_, index) => index + 1))
     }
     expect(bibleChapter('Genesa', 51)).toBeUndefined()
-    expect(bibleChapter('Eksoda', 1)).toBeUndefined()
     expect(chapterVerses(bibleChapter('Genesa', 24)!)).toContainEqual(expect.objectContaining({ number: '29-30' }))
+  })
+
+  it('disponibiliza os capítulos fornecidos para os outros livros e integra-os na pesquisa e partilha', () => {
+    for (const [book, lastChapter] of [['Eksoda', 40], ['Levhitika', 27], ['Tinhlayo', 36], ['Duteronoma', 34]] as const) {
+      const sections = bibleChapter(book, 1)
+      expect(sections).toBeDefined()
+      const verses = chapterVerses(sections!)
+      expect(verses.length).toBeGreaterThan(0)
+      expect(searchBibleText(verses[0].text)).toEqual(expect.arrayContaining([
+        expect.objectContaining({ book, chapter: 1, number: verses[0].number }),
+      ]))
+      expect(bibleSelectionText(book, 1, verses, [verses[0].number]))
+        .toContain(`${book} 1:${verses[0].number}`)
+      for (let chapter = 1; chapter <= lastChapter; chapter++) {
+        const sections = bibleChapter(book, chapter)
+        expect(sections).toBeDefined()
+        expect(chapterVerses(sections!).length).toBeGreaterThan(0)
+      }
+      expect(bibleChapter(book, lastChapter + 1)).toBeUndefined()
+    }
+  })
+
+  it('disponibiliza e pesquisa o capítulo 2 de Levhitika', () => {
+    const verses = chapterVerses(bibleChapter('Levhitika', 2)!)
+    expect(verses.map(({ number }) => number)).toEqual(
+      Array.from({ length: 16 }, (_, index) => String(index + 1)),
+    )
+    expect(searchBibleText(verses[0].text)).toEqual(expect.arrayContaining([
+      expect.objectContaining({ book: 'Levhitika', chapter: 2, number: '1' }),
+    ]))
   })
 
   it('preserva a continuação após um título e não confunde números no texto com versículos', () => {
@@ -39,5 +68,15 @@ describe('texto bíblico', () => {
     const verses = chapterVerses(bibleChapter('Genesa', 1)!)
     const text = bibleSelectionText('Genesa', 1, verses, ['2', '1'])
     expect(text.indexOf('Genesa 1:1')).toBeLessThan(text.indexOf('Genesa 1:2'))
+  })
+
+  it('inclui apenas os versículos selecionados, pela ordem do capítulo, incluindo continuações', () => {
+    const verses = chapterVerses(bibleChapter('Genesa', 2)!)
+    const four = verses.find((verse) => verse.number === '4')!
+    const six = verses.find((verse) => verse.number === '6')!
+    expect(bibleSelectionText('Genesa', 2, verses, ['6', '4']))
+      .toBe(`Genesa 2:4 — ${four.text}\n\nGenesa 2:6 — ${six.text}`)
+    expect(bibleSelectionText('Genesa', 2, verses, ['6']))
+      .toBe(`Genesa 2:6 — ${six.text}`)
   })
 })

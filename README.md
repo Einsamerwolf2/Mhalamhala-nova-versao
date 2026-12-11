@@ -16,15 +16,35 @@ Aplicação gratuita e de **código aberto** com os cânticos em Xitsonga (Chang
 - **235 cânticos** importados do PDF oficial, **100 % offline** (nada precisa de internet depois de instalado).
 - **Idiomas:** Xitsonga, Português e Inglês, com filtro por idioma na página inicial.
 - **Pesquisa rápida** por número ou início do título no hinário; pesquisa global por número, título, texto da letra, livro ou capítulo.
-- **Favoritos** guardados no aparelho.
+- **Favoritos** guardados no aparelho, disponíveis em Definições → Favoritos.
 - **Cânticos recentes:** os três últimos ficam disponíveis no início.
 - **Listas de culto:** em Favoritos → Listas de culto, cria listas locais, adiciona, remove e reordena cânticos.
 - **Navegação** anterior/seguinte dentro do cântico.
 - **Letra centrada**, separada em estrofes, e tamanho de letra ajustável. Coros identificados são destacados em negrito e itálico; a identificação do coro do cântico 7 é provisória e os restantes ainda precisam de revisão.
-- **Selecionar letra:** toca numa ou mais estrofes ou refrões para copiar, partilhar ou guardar uma marcação colorida no aparelho. Para selecionar apenas parte de um bloco, escolhe **Selecionar parte** e mantém o texto pressionado. A partilha da app inclui o nome Mhalamhala; a partilha pelo menu nativo pode não o acrescentar. Respeita os direitos aplicáveis às letras. As marcações não estão incluídas na cópia de cifras.
+- **Selecionar letra:** toca numa ou mais estrofes ou refrões para copiar, partilhar ou guardar uma marcação colorida no aparelho. Toca novamente para retirar um trecho da seleção; após marcar, a seleção mantém-se até ser alterada ou limpa. O texto é partilhado pela ordem da letra. Para selecionar apenas parte de um bloco, escolhe **Selecionar parte** e mantém o texto pressionado. A partilha da app inclui o nome Mhalamhala; a partilha pelo menu nativo pode não o acrescentar. Respeita os direitos aplicáveis às letras. As marcações não estão incluídas na cópia de cifras.
 - **Tema** claro, escuro ou do sistema.
 - Cânticos sem título usam provisoriamente a primeira linha do coro/estrofe (marcado na app).
-- O separador **Bíblia** apresenta os livros e capítulos do Antigo e do Novo Testamento em Xitsonga, com pesquisa de livros e capítulos e visualização em lista ou grelha. Os 50 capítulos de **Genesa** estão disponíveis offline; os restantes livros ainda não têm versículos. A pesquisa global encontra palavras e frases em Genesa (até 50 resultados apresentados). Toca nos versículos para copiar, partilhar ou guardar marcações coloridas no aparelho; as marcações não estão incluídas na cópia de cifras. A extração do PDF ainda precisa de revisão humana. As traduções dos cânticos para português ainda não estão disponíveis.
+- O separador **Bíblia** apresenta os 66 livros e os respetivos capítulos do Antigo e do Novo Testamento em Xitsonga, com pesquisa de livros e capítulos e visualização em lista ou grelha. **Genesa, Eksoda, Levhitika, Tinhlayo e Duteronoma** têm texto offline, sujeito a revisão. Podes adicionar manualmente os restantes textos bíblicos. A pesquisa global encontra palavras e frases nos livros que já têm texto (até 50 resultados apresentados). Toca nos versículos para selecionar ou retirar da seleção, copiar, partilhar pela ordem original ou guardar marcações coloridas no aparelho. Após marcar, a seleção mantém-se até ser alterada ou limpa; as marcações não estão incluídas na cópia de cifras. A extração do PDF ainda precisa de revisão humana. As traduções dos cânticos para português ainda não estão disponíveis.
+
+Para adicionar texto autorizado, usa o mesmo formato JSON em todos os livros. Genesa, Eksoda, Levhitika, Tinhlayo e Duteronoma têm ficheiros próprios em `src/data/`. Para os outros 61 livros, edita `src/data/otherBibleTexts.json`: cada chave é o nome do livro tal como aparece na app e o valor é a lista dos seus capítulos. As entradas desse ficheiro para livros com ficheiro próprio são ignoradas. Substitui `[]` pelo conteúdo de um dos restantes livros, por exemplo:
+
+```json
+{
+  "Yoxuwa": [
+    {
+      "number": 1,
+      "sections": [
+        { "title": "Título de exemplo" },
+        { "number": "1", "text": "Texto do primeiro versículo." },
+        { "number": "2", "text": "Texto do segundo versículo." }
+      ]
+    }
+  ],
+  "Vaavanyisi": []
+}
+```
+
+Cada capítulo usa `number` e `sections`; cada secção é um título (`{ "title": "..." }`) ou um versículo (`{ "number": "1", "text": "..." }`). `continuation: true` é opcional quando o texto de um versículo continua depois de um título ou de uma quebra. Repete a estrutura para os capítulos seguintes, mantendo os números como texto nos versículos. Os capítulos que ainda não forem adicionados continuarão indicados como indisponíveis. O texto adicionado será incluído automaticamente na leitura, partilha e pesquisa global. Confirma os capítulos, versículos e pontuação com a tua fonte.
 
 ### Cifras (acordes)
 - **Dois modos**, à escolha em cada cântico e por defeito nas Definições:
@@ -53,10 +73,17 @@ Expo (React Native) + expo-router, TypeScript, AsyncStorage, react-native-svg, V
 npm install --legacy-peer-deps
 npm start            # abre o Expo; lê o QR code com o Expo Go (Android/iOS)
 npm test             # testes
+npm run lint         # análise estática
 npx tsc --noEmit     # verificação de tipos
 npm run validate     # valida o catálogo de cânticos
 npm run import:pdf   # regera o catálogo a partir do PDF em MHALAMHALA_documentacao_v1
 ```
+
+### Dependências e segurança
+
+O `package.json` força `minimatch` 11 apenas em `@expo/fingerprint` para corrigir os avisos dessa dependência. Como é uma versão principal fora do intervalo declarado pelo Expo, testa a geração do fingerprint ao atualizar o Expo e remove a substituição quando houver uma correção compatível.
+
+O `npm audit` ainda apresenta três entradas moderadas na cadeia `react-native-svg` → `css-select` → `css-what`. A correção disponível exige alterações incompatíveis; não uses `npm audit fix --force` sem validar uma solução compatível com o Expo e a app.
 
 ### Android (APK) e lançamentos
 ```bash

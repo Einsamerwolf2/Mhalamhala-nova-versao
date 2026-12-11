@@ -1,8 +1,8 @@
 import { useRouter } from 'expo-router'
 import { FlatList, Pressable, Text } from 'react-native'
-import { EmptyState, HymnRow } from '../../src/components/HymnRow'
-import { catalogue } from '../../src/lib/catalogue'
-import { useStore } from '../../src/lib/store'
+import { EmptyState, HymnRow } from '../src/components/HymnRow'
+import { catalogue } from '../src/lib/catalogue'
+import { useStore } from '../src/lib/store'
 
 export default function Favorites() {
   const { favorites, colors } = useStore()
