@@ -46,7 +46,7 @@ export function chapterVerses(sections: BibleSection[]): BibleVerse[] {
   return verses
 }
 
-const index = books.flatMap(({ name, chapters }) =>
+const buildBibleIndex = () => books.flatMap(({ name, chapters }) =>
   chapters.filter((chapter) => chapters.find((item) => item.number === chapter.number) === chapter).flatMap((chapter) =>
     chapterVerses(chapter.sections).map((verse) => ({
       book: name,
@@ -57,10 +57,21 @@ const index = books.flatMap(({ name, chapters }) =>
   ),
 )
 
-export function searchBibleText(query: string) {
+let index: ReturnType<typeof buildBibleIndex> | undefined
+
+export function searchBibleText(query: string, limit = Infinity) {
+  if (limit !== Infinity && (!Number.isInteger(limit) || limit < 1)) throw new RangeError('O limite de resultados deve ser um inteiro positivo.')
   const q = normalize(query)
   if (!q) return []
-  return index.filter((verse) => verse.normalized.includes(q))
+  index ??= buildBibleIndex()
+  const results: typeof index = []
+  for (const verse of index) {
+    if (verse.normalized.includes(q)) {
+      results.push(verse)
+      if (results.length === limit) break
+    }
+  }
+  return results
 }
 
 export function bibleSelectionText(book: string, chapter: number, verses: BibleVerse[], selected: string[]): string {

@@ -4,10 +4,12 @@ import { StatusBar } from 'expo-status-bar'
 import { SafeAreaProvider } from 'react-native-safe-area-context'
 import { UpdateProvider } from '../src/components/UpdateProvider'
 import { StoreProvider, useStore } from '../src/lib/store'
+import { useReducedMotion } from '../src/lib/useReducedMotion'
 
 function Shell() {
   useKeepAwake() // screen never locks while the app is open
   const { colors } = useStore()
+  const reducedMotion = useReducedMotion()
   // Navigation theme must follow the app palette, otherwise screens keep the default light background
   const theme = {
     ...DefaultTheme,
@@ -30,6 +32,7 @@ function Shell() {
           headerTintColor: colors.primary,
           headerTitleStyle: { color: colors.text },
           contentStyle: { backgroundColor: colors.background },
+          animation: reducedMotion ? 'none' : 'fade',
         }}
       >
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />

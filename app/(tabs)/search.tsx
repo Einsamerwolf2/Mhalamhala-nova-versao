@@ -17,7 +17,7 @@ export default function SearchScreen() {
   const router = useRouter()
   const results = useMemo(() => search(searchIndex, q), [q])
   const bibleResults = useMemo(() => q.trim() ? searchBibleBooks(books, q) : [], [q])
-  const verseResults = useMemo(() => searchBibleText(q), [q])
+  const verseResults = useMemo(() => searchBibleText(q, 51), [q])
   return (
     <FlatList
       data={results}
@@ -27,7 +27,7 @@ export default function SearchScreen() {
       ListHeaderComponent={
         <View>
           <SearchBar value={q} onChange={setQ} placeholder="Cântico, livro ou texto bíblico…" label="Pesquisa global" />
-          <Text style={{ color: colors.muted, paddingHorizontal: 16, paddingBottom: 8 }}>Pesquisa bíblica de texto disponível apenas em Genesa.</Text>
+          <Text style={{ color: colors.muted, paddingHorizontal: 16, paddingBottom: 8 }}>Pesquisa nos livros bíblicos com texto disponível.</Text>
           {bibleResults.length > 0 && (
             <View>
               <Text style={{ color: colors.primary, fontWeight: '700', paddingHorizontal: 16, paddingVertical: 8 }}>Bíblia</Text>
@@ -44,7 +44,7 @@ export default function SearchScreen() {
             <View>
               <Text style={{ color: colors.primary, fontWeight: '700', paddingHorizontal: 16, paddingVertical: 8 }}>Versículos {verseResults.length > 50 ? '(primeiros 50)' : ''}</Text>
               {verseResults.slice(0, 50).map((verse) => (
-                <Pressable key={`${verse.chapter}:${verse.number}`} accessibilityRole="button"
+                <Pressable key={`${verse.book}:${verse.chapter}:${verse.number}`} accessibilityRole="button"
                   onPress={() => router.push({ pathname: '/bible/[book]', params: { book: verse.book, chapter: String(verse.chapter), verse: verse.number } })}
                   style={{ minHeight: 48, padding: 16, backgroundColor: colors.surface, borderBottomWidth: 1, borderBottomColor: colors.border }}>
                   <Text style={{ color: colors.primary, fontWeight: '700' }}>{verse.book} {verse.chapter}:{verse.number}</Text>

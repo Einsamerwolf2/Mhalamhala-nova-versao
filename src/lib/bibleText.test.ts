@@ -70,6 +70,14 @@ describe('texto bíblico', () => {
     expect(text.indexOf('Genesa 1:1')).toBeLessThan(text.indexOf('Genesa 1:2'))
   })
 
+  it('limita resultados de pesquisa preservando a ordem e deteta mais de 50 correspondências', () => {
+    const all = searchBibleText('a')
+    expect(all.length).toBeGreaterThan(51)
+    expect(searchBibleText('a', 51)).toEqual(all.slice(0, 51))
+    expect(searchBibleText('eku sunguleni', 51)).toEqual(searchBibleText('eku sunguleni'))
+    expect(() => searchBibleText('a', 0)).toThrow(RangeError)
+  })
+
   it('inclui apenas os versículos selecionados, pela ordem do capítulo, incluindo continuações', () => {
     const verses = chapterVerses(bibleChapter('Genesa', 2)!)
     const four = verses.find((verse) => verse.number === '4')!

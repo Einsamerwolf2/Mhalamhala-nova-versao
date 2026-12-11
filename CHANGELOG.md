@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.2 (em preparação)
+- Adiciona textos de Eksoda, Levhitika, Tinhlayo e Duteronoma, sujeitos a revisão.
+- Atualiza o painel de seleção de versículos e o favicon da aplicação web.
+- Acrescenta transições suaves respeitando a definição de movimento reduzido e limita o trabalho da pesquisa bíblica.
+- Prepara o site de apresentação e um perfil de APK para o canal de produção.
+
 ## 1.0.1 (em preparação)
 - Atualizações OTA compatíveis são descarregadas automaticamente; quando prontas, a app oferece reiniciar agora ou mais tarde. Também é possível verificar manualmente e abrir a página de lançamentos.
 - Nome apresentado uniformizado como Mhalamhala.

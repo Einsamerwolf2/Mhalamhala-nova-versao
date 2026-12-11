@@ -3,10 +3,11 @@ import { newTestamentBooks, oldTestamentBooks } from './bibleBooks'
 import otherBibleTexts from './otherBibleTexts.json'
 
 describe('dados dos restantes livros bíblicos', () => {
-  it('tem um espaço de dados para cada livro exceto Genesa e Levhitika', () => {
+  it('tem um espaço de dados para cada livro sem ficheiro próprio', () => {
+    const separateFiles = ['Genesa', 'Eksoda', 'Levhitika', 'Tinhlayo', 'Duteronoma']
     const expected = [...oldTestamentBooks, ...newTestamentBooks]
       .map(({ name }) => name)
-      .filter((name) => name !== 'Genesa' && name !== 'Levhitika')
+      .filter((name) => !separateFiles.includes(name))
       .sort()
 
     expect(Object.keys(otherBibleTexts).sort()).toEqual(expected)

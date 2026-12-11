@@ -20,13 +20,14 @@ Aplicação gratuita e de **código aberto** com os cânticos em Xitsonga (Chang
 - **Cânticos recentes:** os três últimos ficam disponíveis no início.
 - **Listas de culto:** em Favoritos → Listas de culto, cria listas locais, adiciona, remove e reordena cânticos.
 - **Navegação** anterior/seguinte dentro do cântico.
+- **Transições suaves** entre separadores e ecrãs; a preferência de movimento reduzido do sistema desativa as animações.
 - **Letra centrada**, separada em estrofes, e tamanho de letra ajustável. Coros identificados são destacados em negrito e itálico; a identificação do coro do cântico 7 é provisória e os restantes ainda precisam de revisão.
 - **Selecionar letra:** toca numa ou mais estrofes ou refrões para copiar, partilhar ou guardar uma marcação colorida no aparelho. Toca novamente para retirar um trecho da seleção; após marcar, a seleção mantém-se até ser alterada ou limpa. O texto é partilhado pela ordem da letra. Para selecionar apenas parte de um bloco, escolhe **Selecionar parte** e mantém o texto pressionado. A partilha da app inclui o nome Mhalamhala; a partilha pelo menu nativo pode não o acrescentar. Respeita os direitos aplicáveis às letras. As marcações não estão incluídas na cópia de cifras.
 - **Tema** claro, escuro ou do sistema.
 - Cânticos sem título usam provisoriamente a primeira linha do coro/estrofe (marcado na app).
-- O separador **Bíblia** apresenta os 66 livros e os respetivos capítulos do Antigo e do Novo Testamento em Xitsonga, com pesquisa de livros e capítulos e visualização em lista ou grelha. **Genesa, Eksoda, Levhitika, Tinhlayo e Duteronoma** têm texto offline, sujeito a revisão. Podes adicionar manualmente os restantes textos bíblicos. A pesquisa global encontra palavras e frases nos livros que já têm texto (até 50 resultados apresentados). Toca nos versículos para selecionar ou retirar da seleção, copiar, partilhar pela ordem original ou guardar marcações coloridas no aparelho. Após marcar, a seleção mantém-se até ser alterada ou limpa; as marcações não estão incluídas na cópia de cifras. A extração do PDF ainda precisa de revisão humana. As traduções dos cânticos para português ainda não estão disponíveis.
+- O separador **Bíblia** apresenta os 66 livros e os respetivos capítulos do Antigo e do Novo Testamento em Xitsonga, com pesquisa de livros e capítulos e visualização em lista ou grelha. **Genesa, Eksoda, Levhitika, Tinhlayo e Duteronoma** têm texto offline, sujeito a revisão. Podes adicionar manualmente os restantes textos bíblicos. A pesquisa global encontra palavras e frases nos livros que já têm texto (até 50 resultados apresentados). Toca nos versículos para selecionar ou retirar da seleção; o painel permite copiar, partilhar pela ordem original e guardar ou remover marcações coloridas no aparelho. Após marcar, a seleção mantém-se até ser alterada ou limpa no botão ×; as marcações não estão incluídas na cópia de cifras. A extração do PDF ainda precisa de revisão humana. As traduções dos cânticos para português ainda não estão disponíveis.
 
-Para adicionar texto autorizado, usa o mesmo formato JSON em todos os livros. Genesa, Eksoda, Levhitika, Tinhlayo e Duteronoma têm ficheiros próprios em `src/data/`. Para os outros 61 livros, edita `src/data/otherBibleTexts.json`: cada chave é o nome do livro tal como aparece na app e o valor é a lista dos seus capítulos. As entradas desse ficheiro para livros com ficheiro próprio são ignoradas. Substitui `[]` pelo conteúdo de um dos restantes livros, por exemplo:
+Para adicionar texto autorizado, usa o mesmo formato JSON em todos os livros. Genesa, Eksoda, Levhitika, Tinhlayo e Duteronoma têm ficheiros próprios em `src/data/`. Para os outros 61 livros, edita `src/data/otherBibleTexts.json`: cada chave é o nome do livro tal como aparece na app e o valor é a lista dos seus capítulos. Substitui `[]` pelo conteúdo de um dos restantes livros, por exemplo:
 
 ```json
 {
@@ -88,13 +89,23 @@ O `npm audit` ainda apresenta três entradas moderadas na cadeia `react-native-s
 ### Android (APK) e lançamentos
 ```bash
 npx eas-cli login
-npx eas-cli build -p android --profile preview
+npx eas-cli build -p android --profile production-apk
 ```
-Guarda sempre a *keystore* (fica na nuvem do EAS) e aumenta `version` em `app.json` antes de cada versão.
+O perfil `production-apk` gera um APK para distribuição direta, com o canal e ambiente de produção; o perfil `production` continua a gerar um AAB para a Google Play. Antes da build, confirma `version` e que `android.versionCode` é superior ao da versão instalada ou publicada. Guarda sempre a *keystore* e usa a mesma chave das versões anteriores; testa a instalação sobre a versão existente e a manutenção dos dados antes de publicar.
 
 **Publicar uma versão (ex.: 1.0.0):**
 1. Descarrega o APK da página do build no EAS e renomeia-o para `MHALAMHALA-1.0.0.apk`.
 2. No GitHub: *Releases → Draft a new release*, tag `v1.0.0`, anexa o APK e publica. A app abre `releases/latest` em *Definições → Atualizações*.
+
+### Site de apresentação
+
+O site independente está em `docs/`. Para o pré-visualizar, serve essa pasta por HTTP, por exemplo com `python -m http.server 5056 --directory docs`. Para o publicar no GitHub Pages, envia as alterações para o GitHub e, em **Settings → Pages**, escolhe *Deploy from a branch*, a branch desejada e a pasta `/docs`; guardar os ficheiros localmente não publica o site.
+
+O site consulta a API do GitHub ao abrir para mostrar a versão, data e tamanho do APK e volta a consultá-la em cada clique, iniciando diretamente o download do único APK anexado ao release público estável mais recente. Publica exatamente um APK em cada release; se faltar, houver vários, ou a API estiver indisponível ou limitada, a página informa o utilizador e oferece o link para o release. Sem JavaScript, os botões levam à secção de download, onde há um link para o release. Atualizações OTA não criam um novo APK nem um release. O botão Windows permanece desativado enquanto essa versão não estiver disponível.
+
+O mockup usa uma captura real em `docs/app-preview.jpg`. A imagem Open Graph aponta para o ícone público no GitHub; atualiza esse endereço se o repositório ou a branch mudar.
+
+O site carrega as fontes Playfair Display e Poppins do Google Fonts; sem ligação a esse serviço, usa as fontes alternativas do sistema.
 
 **Atualizações da app já instalada:**
 - Alterações compatíveis de código, texto e recursos: `npm run publish:update` publica uma atualização OTA no canal **preview**, usando o ambiente EAS **preview**. Para produção, depois de testar, usa `npx eas-cli update --channel production --environment production --message "Descrição da atualização"`. Publicar é uma ação separada: guardar alterações no projeto não as envia aos utilizadores.
