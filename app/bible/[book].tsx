@@ -6,7 +6,7 @@ import type { ScrollViewInstance } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
 import Svg, { Path, Rect } from 'react-native-svg'
 import { newTestamentBooks, oldTestamentBooks } from '../../src/data/bibleBooks'
-import { bibleChapter, bibleSelectionText, chapterVerses } from '../../src/lib/bibleText'
+import { bibleChapter, bibleSelectionText, chapterVerses, isBibleChapterPartial } from '../../src/lib/bibleText'
 import { highlightColors, type HighlightColor } from '../../src/lib/lyricHighlights'
 import { lyricShareMessage } from '../../src/lib/lyricSelection'
 import { useStore } from '../../src/lib/store'
@@ -89,6 +89,11 @@ export default function BibleChapter() {
       </View>
       {sections ? (
         <ScrollView key={`${chapterId}:${targetVerse ?? ''}`} ref={scroll} style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: 24 }}>
+          {isBibleChapterPartial(book.name, chapter) ? (
+            <Text accessibilityRole="alert" style={{ color: colors.accent, marginBottom: 12, fontWeight: '600' }}>
+              Este capítulo está incompleto e ainda em revisão.
+            </Text>
+          ) : null}
           <Text style={{ color: colors.muted, marginBottom: 12 }}>Toca nos versículos para selecionar ou retirar da seleção.</Text>
           {sections.map((section, index) => {
             if ('title' in section) return <Text key={`title-${index}`} style={{ color: colors.primary, fontWeight: '700', fontSize: 17, marginVertical: 12 }}>{section.title}</Text>

@@ -16,17 +16,21 @@ a { color: inherit; }
 button, a { font: inherit; }
 a:focus-visible, button:focus-visible, summary:focus-visible { outline: 3px solid #d59b37; outline-offset: 4px; }
 .container { width: min(1120px, calc(100% - 48px)); margin: 0 auto; }
-.site-header { background: #fff; border-bottom: 1px solid #edf2ef; }
+.site-header { background: var(--forest); border-bottom: 3px solid #d5ab61; }
 .header-inner { min-height: 84px; display: flex; align-items: center; justify-content: space-between; gap: 20px; }
 .brand, .footer-brand { display: flex; align-items: center; gap: 11px; min-width: 0; text-decoration: none; font-weight: 700; font-size: 19px; line-height: 1.1; }
+.brand { color: #fff; }
 .brand-icon { display: grid; flex: 0 0 44px; width: 44px; height: 44px; place-items: center; overflow: hidden; border-radius: 13px; background: var(--teal); box-shadow: 0 3px 10px #075e5926; }
 .brand-icon img { display: block; width: 100%; height: 100%; transform: scale(1.3); }
-.brand small, .footer-brand small { display: block; margin-top: 5px; font-size: 10px; font-weight: 500; color: var(--muted); letter-spacing: .04em; }
-nav, .desktop-nav { display: flex; align-items: center; gap: 28px; font-size: 13px; font-weight: 600; }
-nav a { text-decoration: none; }
-nav a:hover, .footer-links a:hover { color: var(--teal); }
+.brand small { display: block; margin-top: 5px; font-size: 10px; font-weight: 500; color: #d3e2dc; letter-spacing: .04em; }
+.footer-brand small { display: block; margin-top: 5px; font-size: 10px; font-weight: 500; color: var(--muted); letter-spacing: .04em; }
+nav, .desktop-nav { display: flex; align-items: center; gap: 28px; font-size: 13px; font-weight: 500; }
+nav a { color: #f5f8f6; text-decoration: none; }
+nav a:hover { color: #f3cf86; text-decoration: underline; text-decoration-color: #d5ab61; text-underline-offset: 7px; }
+.footer-links a:hover { color: var(--teal); }
 .mobile-nav { display: none; }
-.nav-download { border: 1px solid #b8d7ce; border-radius: 999px; padding: 11px 18px; color: var(--forest); }
+.nav-download { border: 1px solid #e8c77f; border-radius: 5px; padding: 11px 16px; background: #e8c77f; color: #173c36; }
+nav a.nav-download:hover { background: #f1d899; color: #173c36; text-decoration: none; }
 .nav-download span { margin-left: 6px; }
 .hero { position: relative; overflow: hidden; background: linear-gradient(135deg, #fff 42%, #f1f8f4 100%); }
 .hero-grid { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 60px; align-items: center; min-height: 600px; padding: 65px 0 80px; }
@@ -138,13 +142,13 @@ footer { background: var(--deep); color: #e0eee8; }
   nav { gap: 8px; }
   .desktop-nav { display: none; }
   .mobile-nav { position: relative; display: block; }
-  .mobile-nav summary { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 10px; border-radius: 9px; color: var(--forest); cursor: pointer; list-style: none; }
+  .mobile-nav summary { display: flex; align-items: center; justify-content: center; min-height: 44px; padding: 8px 10px; border: 1px solid #ffffff42; border-radius: 5px; color: #fff; cursor: pointer; list-style: none; }
   .mobile-nav summary::-webkit-details-marker { display: none; }
   .mobile-nav summary::after { content: "⌄"; margin-left: 4px; }
-  .mobile-nav[open] summary { background: #edf6f1; }
-  .mobile-nav-links { position: absolute; z-index: 3; top: calc(100% + 8px); right: 0; display: grid; width: 200px; padding: 7px; border: 1px solid var(--line); border-radius: 12px; background: #fff; box-shadow: 0 12px 30px #173f3026; }
-  .mobile-nav-links a { padding: 12px; border-radius: 7px; }
-  .mobile-nav-links a:hover, .mobile-nav-links a:focus-visible { background: #edf6f1; }
+  .mobile-nav[open] summary { background: #ffffff19; }
+  .mobile-nav-links { position: absolute; z-index: 3; top: calc(100% + 8px); right: 0; display: grid; width: 200px; padding: 7px; border: 1px solid #ffffff30; border-radius: 7px; background: var(--deep); box-shadow: 0 12px 30px #173f3033; }
+  .mobile-nav-links a { padding: 12px; border-radius: 4px; }
+  .mobile-nav-links a:hover, .mobile-nav-links a:focus-visible { background: #ffffff19; }
   .hero-grid { grid-template-columns: 1fr; gap: 20px; padding: 58px 0 50px; }
   .hero-art { min-height: 0; display: flex; flex-direction: column; padding: 24px 0 0; }
   .art-shape { top: 24px; width: 340px; max-width: 90%; }

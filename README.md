@@ -25,13 +25,13 @@ Aplicação gratuita e de **código aberto** com os cânticos em Xitsonga (Chang
 - **Selecionar letra:** toca numa ou mais estrofes ou refrões para copiar, partilhar ou guardar uma marcação colorida no aparelho. Toca novamente para retirar um trecho da seleção; após marcar, a seleção mantém-se até ser alterada ou limpa. O texto é partilhado pela ordem da letra. Para selecionar apenas parte de um bloco, escolhe **Selecionar parte** e mantém o texto pressionado. A partilha da app inclui o nome Mhalamhala; a partilha pelo menu nativo pode não o acrescentar. Respeita os direitos aplicáveis às letras. As marcações não estão incluídas na cópia de cifras.
 - **Tema** claro, escuro ou do sistema.
 - Cânticos sem título usam provisoriamente a primeira linha do coro/estrofe (marcado na app).
-- O separador **Bíblia** apresenta os 66 livros e os respetivos capítulos do Antigo e do Novo Testamento em Xitsonga, com pesquisa de livros e capítulos e visualização em lista ou grelha. **Genesa, Eksoda, Levhitika, Tinhlayo e Duteronoma** têm texto offline, sujeito a revisão. Podes adicionar manualmente os restantes textos bíblicos. A pesquisa global encontra palavras e frases nos livros que já têm texto (até 50 resultados apresentados). Toca nos versículos para selecionar ou retirar da seleção; o painel permite copiar, partilhar pela ordem original e guardar ou remover marcações coloridas no aparelho. Após marcar, a seleção mantém-se até ser alterada ou limpa no botão ×; as marcações não estão incluídas na cópia de cifras. A extração do PDF ainda precisa de revisão humana. As traduções dos cânticos para português ainda não estão disponíveis.
+- O separador **Bíblia** apresenta os 66 livros e os respetivos capítulos do Antigo e do Novo Testamento em Xitsonga, com pesquisa de livros e capítulos e visualização em lista ou grelha. Há texto offline em **Genesa, Eksoda, Levhitika, Tinhlayo, Duteronoma, Yoxuwa, Vaavanyisi, Rhuti, I Samiele, II Samiele, I Tihosi e II Tihosi**, sujeito a revisão. Podes adicionar manualmente os restantes textos bíblicos. A pesquisa global encontra palavras e frases nos livros que já têm texto (até 50 resultados apresentados). Toca nos versículos para selecionar ou retirar da seleção; o painel permite copiar, partilhar pela ordem original e guardar ou remover marcações coloridas no aparelho. Após marcar, a seleção mantém-se até ser alterada ou limpa no botão ×; as marcações não estão incluídas na cópia de cifras. A extração e a revisão dos textos ainda precisam de verificação humana. As traduções dos cânticos para português ainda não estão disponíveis.
 
-Para adicionar texto autorizado, usa o mesmo formato JSON em todos os livros. Genesa, Eksoda, Levhitika, Tinhlayo e Duteronoma têm ficheiros próprios em `src/data/`. Para os outros 61 livros, edita `src/data/otherBibleTexts.json`: cada chave é o nome do livro tal como aparece na app e o valor é a lista dos seus capítulos. Substitui `[]` pelo conteúdo de um dos restantes livros, por exemplo:
+Para adicionar texto autorizado, usa o mesmo formato JSON em todos os livros. Os 12 livros indicados acima têm ficheiros próprios em `src/data/`. Para os outros 54 livros, edita `src/data/otherBibleTexts.json`: cada chave é o nome do livro tal como aparece na app e o valor é a lista dos seus capítulos. Substitui `[]` pelo conteúdo de um dos restantes livros, por exemplo:
 
 ```json
 {
-  "Yoxuwa": [
+  "Ezra": [
     {
       "number": 1,
       "sections": [
@@ -41,7 +41,7 @@ Para adicionar texto autorizado, usa o mesmo formato JSON em todos os livros. Ge
       ]
     }
   ],
-  "Vaavanyisi": []
+  "Nehemiya": []
 }
 ```
 

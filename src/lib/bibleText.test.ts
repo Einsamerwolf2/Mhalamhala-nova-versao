@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { bibleChapter, bibleSelectionText, chapterVerses, searchBibleText } from './bibleText'
+import { bibleChapter, bibleSelectionText, chapterVerses, isBibleChapterPartial, searchBibleText } from './bibleText'
 
 describe('texto bíblico', () => {
   it('disponibiliza os 50 capítulos de Genesa, com numeração contínua e intervalo preservado', () => {
@@ -47,6 +47,44 @@ describe('texto bíblico', () => {
     expect(searchBibleText(verses[0].text)).toEqual(expect.arrayContaining([
       expect.objectContaining({ book: 'Levhitika', chapter: 2, number: '1' }),
     ]))
+  })
+
+  it('integra os novos textos bíblicos na leitura, pesquisa e partilha', () => {
+    const newBooks = [
+      ['Yoxuwa', 24],
+      ['Vaavanyisi', 21],
+      ['Rhuti', 4],
+      ['I Samiele', 31],
+      ['II Samiele', 24],
+      ['I Tihosi', 22],
+      ['II Tihosi', 25],
+    ] as const
+    for (const [book, lastChapter] of newBooks) {
+      const sections = bibleChapter(book, 1)
+      expect(sections, `${book} 1`).toBeDefined()
+      const verses = chapterVerses(sections!)
+      expect(verses.length, `${book} 1 verses`).toBeGreaterThan(0)
+      expect(verses.every((verse) => verse.text.trim().length > 0), `${book} 1 text`).toBe(true)
+      expect(searchBibleText(verses[0].text)).toEqual(expect.arrayContaining([
+        expect.objectContaining({ book, chapter: 1, number: verses[0].number }),
+      ]))
+      expect(bibleSelectionText(book, 1, verses, [verses[0].number]))
+        .toContain(`${book} 1:${verses[0].number}`)
+      for (let chapter = 1; chapter <= lastChapter; chapter++) {
+        const chapterSections = bibleChapter(book, chapter)
+        expect(chapterSections, `${book} ${chapter}`).toBeDefined()
+        expect(chapterVerses(chapterSections!).length, `${book} ${chapter} verses`).toBeGreaterThan(0)
+      }
+      expect(bibleChapter(book, lastChapter + 1)).toBeUndefined()
+    }
+
+    const chapter14Numbers = chapterVerses(bibleChapter('I Tihosi', 14)!).flatMap(({ number }) => {
+      const [start, end = start] = number.split('-').map(Number)
+      return Array.from({ length: end - start + 1 }, (_, index) => start + index)
+    })
+    expect(chapter14Numbers).toEqual(Array.from({ length: 31 }, (_, index) => index + 1))
+    expect(isBibleChapterPartial('I Samiele', 1)).toBe(false)
+    expect(isBibleChapterPartial('II Samiele', 1)).toBe(false)
   })
 
   it('preserva a continuação após um título e não confunde números no texto com versículos', () => {

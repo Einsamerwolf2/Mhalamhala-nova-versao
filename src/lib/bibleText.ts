@@ -3,6 +3,13 @@ import eksoda from '../data/eksoda.json'
 import levhitika from '../data/levhitika.json'
 import tinhlayo from '../data/tinhlayo.json'
 import duteronoma from '../data/duteronoma.json'
+import yoxuwa from '../data/yoxuwa.json'
+import vaavanyisi from '../data/vaavanyisi.json'
+import rhuti from '../data/rhuti.json'
+import isamiele from '../data/isamiele.json'
+import iisamiele from '../data/iisamiele.json'
+import iTihosi from '../data/iTihosi.json'
+import iiTihosi from '../data/iiTihosi.json'
 import otherBibleTexts from '../data/otherBibleTexts.json'
 import { newTestamentBooks, oldTestamentBooks } from '../data/bibleBooks'
 import { normalize } from './search'
@@ -14,10 +21,17 @@ export interface BibleVerse {
 
 export type BibleSection = { title: string } | { number: string; text: string; continuation?: boolean }
 
-type BibleChapter = { number: number; sections: BibleSection[] }
+type BibleChapter = { number: number; sections: BibleSection[]; partial?: boolean }
 
 const textByBook: Partial<Record<string, BibleChapter[]>> = {
   ...otherBibleTexts,
+  Yoxuwa: yoxuwa,
+  Vaavanyisi: vaavanyisi,
+  Rhuti: rhuti,
+  'I Samiele': isamiele,
+  'II Samiele': iisamiele,
+  'I Tihosi': iTihosi,
+  'II Tihosi': iiTihosi,
   Genesa: genesa,
   Eksoda: eksoda,
   Levhitika: levhitika,
@@ -33,6 +47,10 @@ const books = [...oldTestamentBooks, ...newTestamentBooks].map(({ name }) => ({
 export function bibleChapter(book: string, chapter: number): BibleSection[] | undefined {
   if (!Number.isInteger(chapter)) return undefined
   return books.find((item) => item.name === book)?.chapters.find((item) => item.number === chapter)?.sections
+}
+
+export function isBibleChapterPartial(book: string, chapter: number): boolean {
+  return books.find((item) => item.name === book)?.chapters.find((item) => item.number === chapter)?.partial === true
 }
 
 export function chapterVerses(sections: BibleSection[]): BibleVerse[] {
