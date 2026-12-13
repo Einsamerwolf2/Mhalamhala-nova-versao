@@ -105,7 +105,11 @@ O site consulta a API do GitHub ao abrir para mostrar a versão, data e tamanho 
 
 O mockup usa uma captura real em `docs/app-preview.jpg`. A imagem Open Graph aponta para o ícone público no GitHub; atualiza esse endereço se o repositório ou a branch mudar.
 
+O favicon e o ícone para o ecrã inicial em `docs/` são versões enquadradas do ícone da aplicação; atualiza-os também se a identidade visual mudar.
+
 O site carrega as fontes Playfair Display e Poppins do Google Fonts; sem ligação a esse serviço, usa as fontes alternativas do sistema.
+
+A secção de contribuições encaminha sugestões públicas para as issues do GitHub e assuntos privados para o WhatsApp. Se o contacto mudar em `src/config.ts`, atualiza também a ligação em `docs/index.html`.
 
 **Atualizações da app já instalada:**
 - Alterações compatíveis de código, texto e recursos: `npm run publish:update` publica uma atualização OTA no canal **preview**, usando o ambiente EAS **preview**. Para produção, depois de testar, usa `npx eas-cli update --channel production --environment production --message "Descrição da atualização"`. Publicar é uma ação separada: guardar alterações no projeto não as envia aos utilizadores.
