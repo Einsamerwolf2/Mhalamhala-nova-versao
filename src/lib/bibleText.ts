@@ -11,6 +11,8 @@ import iisamiele from '../data/iisamiele.json'
 import iTihosi from '../data/iTihosi.json'
 import iiTihosi from '../data/iiTihosi.json'
 import esaya from '../data/esaya.json'
+import ezekiele from '../data/ezekiele.json'
+import daniele from '../data/daniele.json'
 import estere from '../data/estere.json'
 import ezra from '../data/ezra.json'
 import iTikronika from '../data/i_tikronika.json'
@@ -54,6 +56,8 @@ const textByBook: Partial<Record<string, BibleChapter[]>> = {
   Tinhlayo: tinhlayo,
   Duteronoma: duteronoma,
   Esaya: esaya,
+  Ezekiele: ezekiele,
+  Daniele: daniele,
   Estere: estere,
   Ezra: ezra,
   'I Tikronika': iTikronika,
