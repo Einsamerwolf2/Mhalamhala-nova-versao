@@ -1,0 +1,3355 @@
+[
+  {
+    "number": 1,
+    "sections": [
+      {
+        "title": "Vakokwa wa Abrahama ku sukela eka Adamu"
+      },
+      {
+        "number": "1",
+        "text": "Adamu a veleka Seta, Seta a veleka Enosi,"
+      },
+      {
+        "number": "2",
+        "text": "Enosi a veleka Kenani, Kenani a veleka Mahalalele, Mahalalele a veleka Yarede,"
+      },
+      {
+        "number": "3",
+        "text": "Yarede a veleka Enoko, Enoko a veleka Metuxela, Metuxela a veleka Lameke,"
+      },
+      {
+        "number": "4",
+        "text": "Lameke a veleka Nowa, kutani Nowa a veleka Xeme, na Hamu, na Yafeta."
+      },
+      {
+        "number": "5",
+        "text": "Va ka Yafeta hi lava: Gomere, na Magogo, na Madayi, na Yavhani, na Tubala, na Mexeke, na Tirasi, va nga vatata wa matiko lama thyiweke mavito lawa."
+      },
+      {
+        "number": "6",
+        "text": "Va ka Gomere i Axikenazi, na Difata, na Togarima."
+      },
+      {
+        "number": "7",
+        "text": "Lava humaka eYavhani i va le Elixa, ni va le Tarxixi, ni va le Kipra, ni va le Rhoda."
+      },
+      {
+        "number": "8",
+        "text": "Va ka Hamu hi lava: Kuxi, na Egipta, na Putu, na Kanana, va nga vatata wa matiko lama thyiweke mavito lawa."
+      },
+      {
+        "number": "9",
+        "text": "Lava humaka eKuxi i Seba, na Havhila, na Sabita, na Rhama, na Sabiteka. Lava humaka eRhama i Xeba, na Dedani."
+      },
+      {
+        "number": "10",
+        "text": "Un'wana la humaka eKuxi i Nimrodo, loyi a nga va nhenha yo sungula laha misaveni."
+      },
+      {
+        "number": "11",
+        "text": "Lava humaka le Egipta i va le Ludu, ni va le Anamu, ni va le Lehaba, ni va le Nafetuhi,"
+      },
+      {
+        "number": "12",
+        "text": "ni va le Patroso, ni va le Kasiluhi, ni va le Kafitoro va nga vona vakokwa wa Vafilista."
+      },
+      {
+        "number": "13",
+        "text": "Lava humaka eKanana i va le Sidoni va nga varhangeri va kona, ni va le Heti,"
+      },
+      {
+        "number": "14",
+        "text": "ni Vayebusi, ni Vaamori, ni Vagirigaxi,"
+      },
+      {
+        "number": "15",
+        "text": "ni Vahivhi, ni Vaariki, ni Vasini,"
+      },
+      {
+        "number": "16",
+        "text": "ni Vaarivhada, ni Vasemari, ni Vahamata."
+      },
+      {
+        "number": "17",
+        "text": "Va ka Xeme hi lava: Elamu, na Axuru, na Aripakixada, na Ludu, na Mexeke, va nga vatata wa matiko lama thyiweke mavito lawa."
+      },
+      {
+        "number": "18",
+        "text": "Aripakixada a veleka Xeba, Xeba a veleka Ebere."
+      },
+      {
+        "number": "19",
+        "text": "Ebere a veleka vana vambirhi; lonkulu i Pelege (hileswaku “Ku avana”, hikuva enkarhini wa yena, matiko ma sungurile ku avana); makwavo wa yena i Yokotani."
+      },
+      {
+        "number": "20",
+        "text": "Lava humaka eka Yokotani i Alimodada, na Xelefi, na Hasari-Mavheti, na Yera,"
+      },
+      {
+        "number": "21",
+        "text": "na Hadorama, na Uzala, na Dikila,"
+      },
+      {
+        "number": "22",
+        "text": "na Ebala, na Abimaele, na Xeba,"
+      },
+      {
+        "number": "23",
+        "text": "na Ofira, na Havhila, na Yobabu. Vanhu lava hinkwavo i va ka Yokotani."
+      },
+      {
+        "number": "24",
+        "text": "Xeme a veleka Aripakixada, Aripakixada a veleka Xela,"
+      },
+      {
+        "number": "25",
+        "text": "Xela a veleka Ebere, Ebere a veleka Pelege, Pelege a veleka Rhewu,"
+      },
+      {
+        "number": "26",
+        "text": "Rhewu a veleka Serugi, Serugi a veleka Nahoro, Nahoro a veleka Tera,"
+      },
+      {
+        "number": "27",
+        "text": "Tera a veleka Abrama, hileswaku Abrahama."
+      },
+      {
+        "title": "Vana va Iximaele"
+      },
+      {
+        "number": "28",
+        "text": "Vana va Abrahama hi lava: Isaka na Iximaele."
+      },
+      {
+        "number": "29",
+        "text": "Vana va Iximaele hi ku tlhandlamana ka vona i Nebayoto, na Kedari, na Adibiele, na Mibisama,"
+      },
+      {
+        "number": "30",
+        "text": "na Mixima, na Duma, na Masa, na Hadada, na Tema,"
+      },
+      {
+        "number": "31",
+        "text": "na Yeturu, na Nafixi, na Kedema. Lava hi vona vana va Iximaele."
+      },
+      {
+        "title": "Vana va Abrahama na Ketura"
+      },
+      {
+        "number": "32",
+        "text": "Ketura nsati lontsongo wa Abrahama a veleka vana lava: Zimrana, na Yokixani, na Medani, na Midiyani, na Yixibaka, na Xuwaka. Vana va Yokixani i Xeba na Dedani."
+      },
+      {
+        "number": "33",
+        "text": "Vana va Midiyani i Efa, na Efere, na Hanoko, na Abida, na Elida. Lava hinkwavo, hi vona vatukulu va Ketura."
+      },
+      {
+        "title": "Va ka Esawu"
+      },
+      {
+        "number": "34",
+        "text": "Abrahama a a ri tata wa Isaka; kutani Isaka a veleka Esawu na Israele."
+      },
+      {
+        "number": "35",
+        "text": "Vana va Esawu hi lava: Elifasi, na Rhuwele, na Yewuxi, na Yalamu, na Kora."
+      },
+      {
+        "number": "36",
+        "text": "Vana va Elifasi i Temani, na Omara, na Sefo, na Gatamu, na Kenazi, na Timina, na Amaleke."
+      },
+      {
+        "number": "37",
+        "text": "Vana va Rhuwele hi lava: Nahata, na Zera, na Xama, na Miza."
+      },
+      {
+        "title": "Va ka Seyira"
+      },
+      {
+        "number": "38",
+        "text": "Va ka Seyira hi lava: Lotani, na Xobala, na Sibeyoni, na Ana, na Dixoni, na Esere, na Dixani."
+      },
+      {
+        "number": "39",
+        "text": "Vana va Lotani i Hori, na Homani. Makwavo wa Lotani wa xisati a a ri Timina."
+      },
+      {
+        "number": "40",
+        "text": "Vana va Xobala i Aliyani, na Manahate, na Ebali, na Xefo, na Onamu. Vana va Sibeyoni i Aya na Ana."
+      },
+      {
+        "number": "41",
+        "text": "N'wana Ana wa xinuna i Dixoni. Vana va Dixoni hi lava: Hamirani, na Exibani, na Yitirana, na Kerani."
+      },
+      {
+        "number": "42",
+        "text": "Vana va Esere hi lava: Bilihani, na Savhana, na Akani. Vana va Dixani i Usi na Arani."
+      },
+      {
+        "title": "Ta tihosi ta le Edomu"
+      },
+      {
+        "number": "43",
+        "text": "Tiko ra Edomu ri vile ni tihosi, tiko ra Israele ri nga si va na tona. Bela n'wana Beyori ú fumile tiko ra Edomu a ri karhi a tshama emutini wa Dinihaba."
+      },
+      {
+        "number": "44",
+        "text": "Loko Bela a fa, Yobabu n'wana Zera wa le Bosira a sala a fuma."
+      },
+      {
+        "number": "45",
+        "text": "Loko Yobabu a fa, Huxama wa le tikweni ra Vatemani a sala a fuma."
+      },
+      {
+        "number": "46",
+        "text": "Loko Huxama a fa, Hadadi n'wana Bedadi, yena loyi a hluleke Vamidiyani etikweni ra Mowabu, a sala a fuma a ri karhi a tshama emutini wa Avhiti."
+      },
+      {
+        "number": "47",
+        "text": "Loko Hadadi a fa, Samila wa le Masireka a sala a fuma."
+      },
+      {
+        "number": "48",
+        "text": "Loko Samila a fa, Xawulu wa le Rehoboto eribuweni ra Yufrata a sala a fuma."
+      },
+      {
+        "number": "49",
+        "text": "Loko Sawulu a fa, Baali-Hanani n'wana Akibora a sala a fuma."
+      },
+      {
+        "number": "50",
+        "text": "Loko Baali-Hanani a fa, Hadadi a sala a fuma a ri karhi a tshama emutini wa Payi. Nsati wa yena a a ri Mehetabele n'wana Matirede wa Mezaba."
+      },
+      {
+        "number": "51",
+        "text": "Kutani Hadadi na yena a fa. Varhangeri van'wana va le Edomu hi lava: Timina, na Aliya, na Yetete,"
+      },
+      {
+        "number": "52",
+        "text": "na Oholibama, na Ela, na Pinoni,"
+      },
+      {
+        "number": "53",
+        "text": "na Kenazi, na Temani, na Mibisara,"
+      },
+      {
+        "number": "54",
+        "text": "na Magadiele, na Iramu. Lava hi vona varhangeri va le Edomu."
+      }
+    ]
+  },
+  {
+    "number": 2,
+    "sections": [
+      {
+        "title": "Vana va Yakobo"
+      },
+      {
+        "number": "1",
+        "text": "Vana va Yakobo, yena Israele, hi lava: Rhuveni, na Simiyoni, na Levhi, na Yuda, na Isakara, na Zebuloni,"
+      },
+      {
+        "number": "2",
+        "text": "na Dani, na Yosefa, na Benjamini, na Neftali, na Gadi, na Asere."
+      },
+      {
+        "title": "Va ka Yuda"
+      },
+      {
+        "number": "3",
+        "text": "Vana va Yuda i Ere, na Onani, na Xela, mana wa vona a ri Bata-Xuwaka lowa Mukanana. Ere mativula ya Yuda a a ri munhu wo homboloka emahlweni ka HOSI Xikwembu, hikokwalaho xi n'wi tshikile a fa."
+      },
+      {
+        "number": "4",
+        "text": "Kutani Yuda a tlhela a kuma vana vambirhi, Perese na Zera, mana wa vona a ri Tamari n'wingi wa yena. Vana hinkwavo va xinuna va Yuda i ntlhanu."
+      },
+      {
+        "number": "5",
+        "text": "Vana va Perese i Hesironi na Hamula."
+      },
+      {
+        "number": "6",
+        "text": "Vana va Zera i Zimri, na Etani, na Hemani, na Kalikolo, na Dara; hinkwavo i ntlhanu."
+      },
+      {
+        "number": "7",
+        "text": "N'wana wa Karimi i Akani; hi yena loyi a nga vanga khombo exikarhi ka Vaisraele, hi ku ala ku nyiketa eka Xikwembu leswi a swi phangheke."
+      },
+      {
+        "number": "8",
+        "text": "N'wana wa Etani i Azariya."
+      },
+      {
+        "number": "9",
+        "text": "Vana va Hesironi i Yerahamiele, na Rhamu, na Kelubayi."
+      },
+      {
+        "number": "10",
+        "text": "Rhamu a veleka Aminadaba, Aminadaba a veleka Nahaxoni, murhangeri wa va ka Yuda."
+      },
+      {
+        "number": "11",
+        "text": "Kutani Nahaxoni a veleka Salma, Salma a veleka Bowazi,"
+      },
+      {
+        "number": "12",
+        "text": "Bowazi a veleka Obede, Obede a veleka Yese."
+      },
+      {
+        "number": "13",
+        "text": "Yese a veleka vana va 7 va xinuna; mavito ya vona hi ku tlhandlamana hi lawa: Eliyabu, na Abinadaba, na Ximeya,"
+      },
+      {
+        "number": "14",
+        "text": "na Netanele, na Rhadayi,"
+      },
+      {
+        "number": "15",
+        "text": "na Oseme, na Davhida."
+      },
+      {
+        "number": "16",
+        "text": "Yese a veleka ni vana vambirhi va xisati va nga lava: Seruya na Abigayili. Vana va Seruya i Abixayi, na Yowabu, na Asahele."
+      },
+      {
+        "number": "17",
+        "text": "Abigayili yena a tekiwa hi Yetere wa ka Iximaele, a veleka Amasa."
+      },
+      {
+        "number": "18",
+        "text": "Kalebe n'wana Hesironi a teka Azuba na Yeriyoti, kutani va n'wi velekela vana lava va xinuna: Yexere, na Xobabu, na Aridoni."
+      },
+      {
+        "number": "19",
+        "text": "Loko Azuba a lovile, Kalebe a teka Efrata, kutani Efrata a n'wi velekela Huru."
+      },
+      {
+        "number": "20",
+        "text": "Huru a veleka Uri, Uri a veleka Besalele."
+      },
+      {
+        "number": "21",
+        "text": "Loko Hesironi a ri ni malembe ya 60, a ya teka nsati emutini wa Makiri, tata wa va le Giliyadi, kutani N'wa-Makiri a n'wi velekela Segubu."
+      },
+      {
+        "number": "22",
+        "text": "Segubu i tata wa va le Yayiro, lava a va ri ni miti ya"
+      },
+      {
+        "number": "23",
+        "text": "etikweni ra Giliyadi. 23Kambe va le Gexuri ni va le Aramu va teka miti ni swimitana swo ringana 60 swa va le Yayiro, ni swa le Kenata; vaaki va miti ya kona a va ri va ka Makiri, tata wa va le Giliyadi hinkwavo."
+      },
+      {
+        "number": "24",
+        "text": "Loko Hesironi a fa, n'wana wa yena Kalebe a teka Efrata, nsati lontsongo wa sirha tata wa yena, kutani Efrata a n'wi velekela Axuri, yena tata wa va le Tekowa."
+      },
+      {
+        "number": "25",
+        "text": "Vana va Yerahamiele mativula ya Hesironi hi ku tlhandlamana ka vona, hi lava: Rhamu, na Buna, na Orene, na Oseme, na Ahiya."
+      },
+      {
+        "number": "26",
+        "text": "Yerahamiele a a ri ni nsati wa vumbirhi loyi a va ku i Atara, yena mana wa Onamu."
+      },
+      {
+        "number": "27",
+        "text": "Vana va Rhamu mativula ya Yerahamiele i Maasa, na Yamini, na Ekere."
+      },
+      {
+        "number": "28",
+        "text": "Vana va Onamu i Xamayi na Yada; vana va Xamayi i Nadabu na Abixuri."
+      },
+      {
+        "number": "29",
+        "text": "Nsati wa Abixuri a a ri Abihayili, mana wa Ahabana na Molidi."
+      },
+      {
+        "number": "30",
+        "text": "Vana va Nadabu i Seledi na Apayimi, kambe Seledi a fa a nga ri na n'wana."
+      },
+      {
+        "number": "31",
+        "text": "Apayimi a veleka Yixi, Yixi a veleka Xexana, Xexana a veleka Ahilayi."
+      },
+      {
+        "number": "32",
+        "text": "Yada makwavo wa Xamayi a veleka Yetere na Yonatani, kambe Yetere a fa a nga ri na n'wana."
+      },
+      {
+        "number": "33",
+        "text": "Yonatani a veleka Pelete na Zaza. Vanhu lava hinkwavo, hi vona va ka Yerahamiele."
+      },
+      {
+        "number": "34",
+        "text": "Xexani a a nga ri na n'wana wa xinuna; vana va yena a va ri va xisati ntsena; kambe Xexani a a ri ni hlonga ra Muegipta, leri a va ku i Yariha."
+      },
+      {
+        "number": "35",
+        "text": "Kutani Xexani a nyiketa un'wana wa vana va yena va xisati eka hlonga ra yena Yariha, a va nsati wa rona, kutani va n'wi velekela Atayi."
+      },
+      {
+        "number": "36",
+        "text": "Atayi a veleka Natani, Natani a veleka Zabada;"
+      },
+      {
+        "number": "37",
+        "text": "Zabada a veleka Elifale, Elifale a veleka Obede;"
+      },
+      {
+        "number": "38",
+        "text": "Obede a veleka Yehu, Yehu a veleka Azariya;"
+      },
+      {
+        "number": "39",
+        "text": "Azariya a veleka Helese, Helese a veleka Eliyasa;"
+      },
+      {
+        "number": "40",
+        "text": "Eliyasa a veleka Sisamayi, Sisamayi a veleka Xalumi;"
+      },
+      {
+        "number": "41",
+        "text": "Xalumi a veleka Yekamiya, Yekamiya a veleka Elixama."
+      },
+      {
+        "number": "42",
+        "text": "Vana va Kalebe makwavo wa Yerahamiele hi ku tlhandlamana ka vona, hi lava: Mexa, tata wa va le Zifi, na Marexa, tata wa va le Hebroni."
+      },
+      {
+        "number": "43",
+        "text": "Va le Hebroni i Kora, na Tapuwaka, na Rekemu, na Xema."
+      },
+      {
+        "number": "44",
+        "text": "Xema a veleka Rahamu, Rahamu a veleka Yorkowamu. Rekemu a veleka Xamayi;"
+      },
+      {
+        "number": "45",
+        "text": "Xamayi a veleka Mawoni, Mawoni a veleka Beta-Suru."
+      },
+      {
+        "number": "46",
+        "text": "Kalebe a a ri ni nsati un'wana loyi a va ku i Efa, mana wa Harani, na Mosa, na Gazeze; Harani a va ni n'wana, kutani na yena a thyiwa vito ra Gazeze."
+      },
+      {
+        "number": "47",
+        "text": "Vana va Yadayi i Regemu, na Yotamu, na Gexani, na Pelete, na Efa, na Xaafu."
+      },
+      {
+        "number": "48",
+        "text": "Nsati un'wana wa Kalebe, loyi a va ku i Maaka, i mana wa Xebere na Tirihana;"
+      },
+      {
+        "number": "49",
+        "text": "naswona i mana wa Xaafu na Xeva; Xaafu i tata wa Madimana, Xeva yena i tata wa Makabena ni wa Gibeya. Kalebe a a ri ni n'wana wa xisati, loyi a va ku i Akisa."
+      },
+      {
+        "number": "50",
+        "text": "Vanhu lava hinkwavo, hi vona va ka Kalebe. Vana va Huru mativula ya Efrata, hi lava: Xobala, tata wa va le Kiriyata-Yeyarimi;"
+      },
+      {
+        "number": "51",
+        "text": "na Salma, tata wa va le Betlehema; na Harefi, tata wa va le Beta-Gadere."
+      },
+      {
+        "number": "52",
+        "text": "Van'wana va ka Xobala, ehandle ka va le Kiriyata-Yeyarimi, i va le Harowa, ni hafu ya ndyangu wa va ka Menuhoto."
+      },
+      {
+        "number": "53",
+        "text": "Exikarhi ka va le Kiriyata-Yeyarimi, ku ni va le Itira, ni va le Puti, ni va le Xuma, ni va le Mixira, swin'we ni va le Sora ni va le Exitawulu. Hinkwavo i va ka Xobala."
+      },
+      {
+        "number": "54",
+        "text": "Va ka Salma hi lava: Va le Betlehema, ni va le Netofa, ni va le Atiroto-Beta-Yowabu, ni hafu ya ndyangu wa va ka Manahate, ni va le Sora."
+      },
+      {
+        "number": "55",
+        "text": "Emutini wa Yabese, a ku tshama ni mindyangu ya vatsari, va nga lava: Va ka Tiriha, ni va ka Ximeya, ni va ka Suka. Vanhu lava i Vakeni lava humaka eHamata, etikweni ra va ka Rekabi."
+      }
+    ]
+  },
+  {
+    "number": 3,
+    "sections": [
+      {
+        "title": "Vana va Davhida"
+      },
+      {
+        "number": "1",
+        "text": "Vana va Davhida lava velekiweke loko a ri le Hebroni, hi lava: Mativula i Aminoni, mana wa yena a ri Ahinowama wa le Yizriele; lowa vumbirhi i Daniele, mana wa yena a ri Abigayili wa le Karmele;"
+      },
+      {
+        "number": "2",
+        "text": "wa vunharhu i Abixalomu, mana wa yena a ri Maaka n'wana wa Talimayi hosi ya le Gexuru; wa vumune i Adoniya, mana wa yena a ri Hagiti;"
+      },
+      {
+        "number": "3",
+        "text": "wa vuntlhanu i Xefatiya, mana wa yena a ri Abitali; wa vu-6 i Yitereyamu, mana wa yena a ri Egila xirhandzwa xa Davhida."
+      },
+      {
+        "number": "4",
+        "text": "Davhida ú fumile malembe ya 7 na hafu a ri le Hebroni, kutani vana lava a va kumeke loko a ri le Hebroni i 6. Kutani Davhida ú fumile malembe ya 33 a ri le Yerusalema."
+      },
+      {
+        "number": "5",
+        "text": "Loko a ri eYerusalema, Davhida ú kumile vana lava: Ximeya, na Xobabu, na Natani, na Solomoni, mana wa vana lava va mune a ri Bata-Xuwaka n'wana Amiele."
+      },
+      {
+        "number": "6",
+        "text": "Davhida a veleka ni vana van'wana va 9, va nga lava: Yibehari, na Elixuwa, na Elipalete,"
+      },
+      {
+        "number": "7",
+        "text": "na Noga, na Nefege, na Yafiya,"
+      },
+      {
+        "number": "8",
+        "text": "na Elixama, na Eliyada, na Elifelete."
+      },
+      {
+        "number": "9",
+        "text": "Hinkwavo lava i vana va Davhida, makwavo wa vona wa xisati a ri Tamari. Ka ha ri ni vana van'wana va Davhida, lava a va kumeke hi vasati va yena lavatsongo."
+      },
+      {
+        "title": "Va ka Solomoni"
+      },
+      {
+        "number": "10",
+        "text": "Va ka Solomoni hi lava: N'wana wa yena i Rhobuwamu; n'wana Rhobuwamu i Abiya; n'wana Abiya i Asa; n'wana Asa i Yoxafati;"
+      },
+      {
+        "number": "11",
+        "text": "n'wana Yoxafati i Yoramu; n'wana Yoramu i Ahaziya; n'wana Ahaziya i Yowasi;"
+      },
+      {
+        "number": "12",
+        "text": "n'wana Yowasi i Amasiya; n'wana Amasiya i Azariya; n'wana Azariya i Yotamu;"
+      },
+      {
+        "number": "13",
+        "text": "n'wana Yotamu i Akazi; n'wana Akazi i Hezekiya; n'wana Hezekiya i Manase;"
+      },
+      {
+        "number": "14",
+        "text": "n'wana Manase i Amoni; n'wana Amoni i Yosiyasi."
+      },
+      {
+        "number": "15",
+        "text": "Vana va Yosiyasi hi ku tlhandlamana ka vona hi lava: Yohanani, na Yoyakimi, na Sedekiyasi, na Xalumi; hinkwavo i mune."
+      },
+      {
+        "number": "16",
+        "text": "Vana va Yoyakimi i Yoyakini, na Sedekiyasi."
+      },
+      {
+        "number": "17",
+        "text": "Loko Yoyakini a ri evukhumbini, ú velekile vana lava: Salatiele,"
+      },
+      {
+        "number": "18",
+        "text": "na Malikirama, na Pedaya, na Xenasara, na Yekamiya, na Hoxama, na Nedabiya."
+      },
+      {
+        "number": "19",
+        "text": "Vana va Pedaya i Zerubabele na Ximeyi. Zerubabele a veleka Mexulama na Hananiya, loko a ha ri le Babilona, a kuma ni n'wana wa xisati loyi va nge i Xelomiti."
+      },
+      {
+        "number": "20",
+        "text": "Loko a vuyile hi le Babilona a veleka Haxuba, na Ohele, na Berekiya, na Hasadiya, na Yuxabi-Hesede; hinkwavo i ntlhanu."
+      },
+      {
+        "number": "21",
+        "text": "Va ka Hananiya i vana va yena Pelatiya na Yexaya, ni va le Refaya, ni va le Arinoni, ni va le Obadiya, ni va le Xekaniya."
+      },
+      {
+        "number": "22",
+        "text": "Va ka Xekaniya i n'wana wa yena Xemaya, ni vatukulu va yena Hatuxi, na Igala, na Bariya, na Neyariya, na Xafati; hinkwavo i 6."
+      },
+      {
+        "number": "23",
+        "text": "Vana va Neyariya hi lava: Eli- Howenayi, na Hezekiya, na Azirikama; hinkwavo i vanharhu."
+      },
+      {
+        "number": "24",
+        "text": "Vana va Eli-Howenayi i Hodavhiya, na Eliyaxibi, na Pelaya, na Akubu, na Yohanani, na Delaya, na Anani; hinkwavo i 7."
+      }
+    ]
+  },
+  {
+    "number": 4,
+    "sections": [
+      {
+        "title": "Va ka Yuda"
+      },
+      {
+        "number": "1",
+        "text": "Vana va Yuda hi lava: Perese, na Hesironi, na Karimi, na Huru, na Xobala."
+      },
+      {
+        "number": "2",
+        "text": "Xobala a veleka Reyaya, Reyaya a veleka Yahata, Yahata a veleka Ahumayi na Lahada. Lava hi vona vatata wa va le Sora."
+      },
+      {
+        "number": "3",
+        "text": "Vana va Etamu i Yizriele, na Ixima, na Yidibaxa, makwavo wa vona wa xisati a ri Haseleli-Poni."
+      },
+      {
+        "number": "4",
+        "text": "Penuwele i tata wa va le Gedori; Ezere yena i tata wa va le Huxa. Lava hi vona vana va Huru mativula ya Efrata, ni tata wa va le Betlehema."
+      },
+      {
+        "number": "5",
+        "text": "Axuru tata wa va le Tekowa a a ri ni vasati vambirhi, Hela na Naara."
+      },
+      {
+        "number": "6",
+        "text": "Naara i mana wa vanhu lava: Ahuzama, na Hefere, na Temeni, na Ahaxitari; hinkwavo i vana va Naara."
+      },
+      {
+        "number": "7",
+        "text": "Hela i mana wa vanhu lava: Sereta, na Yisihara, na Etinana."
+      },
+      {
+        "number": "8",
+        "text": "Hakosi i tata wa Anuba na Sobeba, naswona i tata wa va ka Aharele wa Harumu."
+      },
+      {
+        "number": "9",
+        "text": "A ku ri ni wanuna wo fundzheka ku tlula vamakwavo, loyi a va ku i Yabese; mana wakwe a a n'wi thyile vito ra Yabese (hileswaku “maxangu”), hikuva a a ku: “Ndzi xanisekile loko ndzi n'wi veleka!”"
+      },
+      {
+        "number": "10",
+        "text": "Kutani Yabese a khongela Xikwembu xa Israele, a ku: “We Xikwembu, ndzi kombela leswaku u ndzi katekisa, u tlhengusa ni mindzilekana ya tiko ra mina, u ndzi biyelela eka leswo biha leswi swi nga ndzi xanisaka.” Kutani Xikwembu xi n'wi nyika leswi a swi kombeleke."
+      },
+      {
+        "number": "11",
+        "text": "Kelubi makwavo wa Xuwa a veleka Mehiri, Mehiri a veleka Exitoni,"
+      },
+      {
+        "number": "12",
+        "text": "Exitoni a veleka Beta- Rhafa, na Paseyaka, na Tehina tata wa Iri-Nahaxa. Lava hi vona va ka Rheka."
+      },
+      {
+        "number": "13",
+        "text": "Vanhu va Kenazi i Otiniele na Seraya. Vana va Otiniele i Hatati na Meonotayi."
+      },
+      {
+        "number": "14",
+        "text": "Meonotayi i tata wa Ofira. Seraya i tata wa Yowabu, Yowabu i tata wa va le Geharaxi (hileswaku “va-le-nkoveni-wa-vatirhi”), hikuva a va tiva mintirho ya mavoko."
+      },
+      {
+        "number": "15",
+        "text": "Vana va Kalebe wa Yefune i Iru, na Ela, na Naama; n'wana Ela i Kenazi."
+      },
+      {
+        "number": "16",
+        "text": "Vana va Yehaleleli i Zifi, na Zifa, na Tiriya, na Asarele."
+      },
+      {
+        "number": "17",
+        "text": "Vana va Ezra i Yetere, na Merede, na Efere, na Yaloni. Nsati wa Merede i Bitiya n'wana Faro. Vana va vona i Meriyamu, na Xamayi, na Yixiba tata wa va le Exitemoka."
+      },
+      {
+        "number": "18",
+        "text": "Merede a tlhela a teka nsati exikarhi ka va ka Yuda, kutani va veleka Yerede tata wa va le Gedori, na Hevere tata wa va le Soko, na Yekutiele tata wa va le Zanowaka."
+      },
+      {
+        "number": "19",
+        "text": "Nsati wa Hodiya a a ri makwavo wa Nahamu; vana va vona i vatata wa va ka Keyila va le Garimi, ni vatata wa va ka Exitemoka va le Maaka."
+      },
+      {
+        "number": "20",
+        "text": "Vana va Ximoni hi lava: Aminoni, na Rhina, na Beni-Hanani, na Tiloni. Vana va Yixi hi lava: Zohete na Beni-Zohete."
+      },
+      {
+        "number": "21",
+        "text": "Vana va Xela n'wana Yuda i Ere tata wa Leka, na Layada tata wa Marexa, ni vanhu va le Beta- Axabeya lava tivaka ku luka swa ntsembyani,"
+      },
+      {
+        "number": "22",
+        "text": "ni va le Yokimi, ni va le Kozeba, ni va le Yowaxi, ni va le Sarafu lava nga teka vasati etikweni ra Mowabu, va tlhelela eBetlehema. Matimu ya vanhu lava i ya khale swinene;"
+      },
+      {
+        "number": "23",
+        "text": "hinkwavo a va ri vavumbi va timbita, va tshama ni hosi ya vona le Netayimi ni le Gedera, va ri karhi va yi tirhela."
+      },
+      {
+        "title": "Va ka Simiyoni"
+      },
+      {
+        "number": "24",
+        "text": "Vana va Simiyoni hi lava: Nemuwele, na Yamini, na Yaribi, na Zera, na Xawulu."
+      },
+      {
+        "number": "25",
+        "text": "N'wana Xawulu i Xalumi, n'wana Xalumi i Mibisama, n'wana Mibisama i Mixima."
+      },
+      {
+        "number": "26",
+        "text": "Va ka Mixima hi lava: N'wana Mixima i Hamuwele; n'wana Hamuwele i Zakuru; n'wana Zakuru i Ximeyi."
+      },
+      {
+        "number": "27",
+        "text": "Hambileswi Ximeyi a velekeke vana va xinuna va 16 ni va xisati va 6, vamakwavo wa yena vona a va kumanga vana lavo tala; hikokwalaho vanhu va nyimba ya ka Simiyoni a va andzanga ku fana ni vanhu va nyimba ya ka Yuda. 28-31 Miti leyi va ka Simiyoni va tshameke eka yona ku kondza loko Davhida a vekiwa ku va hosi, hi leyi: Berexeba, na Molada, na Hasari-Xuwela, na Biliha, na Esemu, na Tolada, na Betuwele, na Horma, na Sikilaga, na Beta-Marikaboto, na Hasari-Susimi, na Beta-Biri, na Xaarayimi; hi yona miti ya kona leyikulu. 32Kutani miti yin'wana ya va ka Simiyoni hi leyi: Etamu, na Ayini, na Rimoni, na Tokene, na Axani; hinkwayo i ntlhanu. 33Kusuhi ni miti leyi, a ku ri ni swimitana leswo tala, ku ya fika emutini wa Baali. Hi kona laha va ka Simiyoni a va tshama kona; naswona a va hlayisa matsalwa ya xivongo xa ka vona. 34-38Lawa i mavito ya varhangeri va tindlu ta nyimba ya va ka Simiyoni: Mexobaba, na Yamileke, na Yoxa n'wana Amasiya, na Yuwele, na Yehu n'wana Yoxibiya, wa Seraya, wa Asiele; na Eli- Howenayi, na Yaakoba, na Yexohaya, na Asaya, na Adiele, na Yesimiele, na Benaya; na Ziza n'wana Xifi, wa Aloni, wa Yedaya, wa Ximri, wa Xemaya. Miti ya varhangeri lava yi kula, 39yi nava ku ya fika ni le kusuhi ni xiphandze xa Gedori hi tlhelo ra nkova leri langutaka evuxeni, vaaki va yona va ri karhi va lava madyelo ya swifuwo swa vona, 40kutani va ya kuma kona madyelo layo saseka lama noneke, etikweni leri anameke ra ku rhula, leri khale a ri tshama va ka Hamu. 41Kambe enkarhini wa ku fuma ka Hezekiya etikweni ra Yuda, va ka Simiyoni lava mavito ya vona ma ha ku vuriwaka, va ya hlasela mintsonga ya va ka Hamu, va herisa ni swivala swa vona hinkwaswo, va dlaya ni vaaki va kona ku nga sali na un'we, kutani va teka tiko ra vona, hikuva madyelo ya rona ya swifuwo a ma sasekile swinene. 42A ku ri ni ntlawa wa masocha ya 500 ya va ka Simiyoni, lowu a wu fambisiwa hi va ka Yixi, va nga lava: Peletiya, na Neyariya, na Refaya, na Uziele; masocha lawa ma kongomile entshaveni ya Seyira, 43ma fika ma herisa masalela ya Vaamaleke, ma va tekela tiko ri va ra wona; kutani ni namuntlha ra ha ri ra wona."
+      }
+    ]
+  },
+  {
+    "number": 5,
+    "sections": [
+      {
+        "title": "Va ka Rhuveni"
+      },
+      {
+        "number": "1",
+        "text": "Rhuveni hi yena mativula ya Yakobo. Eka nongonoko wa vana va Yakobo, Rhuveni a nga ha vuriwi mativula, hikuva ú dyohile hi ku etlela ni nsati lontsongo wa tata wa yena; tifanelo ta yena ta vuhosi ti nyikiwile Yosefa n'wana Israele."
+      },
+      {
+        "number": "2",
+        "text": "Kambe hambileswi tifanelo ta vuhosi ti nyikiweke Yosefa, Yuda hi yena la nga va ni matimba ku tlula vamakwavo, naswona hi vona va ka Yuda lava nga veleka hosi ya Vaisraele hinkwavo."
+      },
+      {
+        "number": "3",
+        "text": "Vana va Rhuveni mativula ya Israele hi lava: Hanoko, na Palu, na Hesironi, na Karimi."
+      },
+      {
+        "number": "4",
+        "text": "Va ka Yuwele hi lava: N'wana wa yena i Xemaya, n'wana Xemaya i Gogo, n'wana Gogo i Ximeyi,"
+      },
+      {
+        "number": "5",
+        "text": "n'wana Ximeyi i Mika, n'wana Mika i Reyaya, n'wana Reyaya i Baali,"
+      },
+      {
+        "number": "6",
+        "text": "n'wana Baali i Bera, yena murhangeri wa va ka Rhuveni; hi yena loyi Tiglata-Pilezere hosi ya Asiriya a nga n'wi khoma a n'wi yisa evukhumbini."
+      },
+      {
+        "number": "7",
+        "text": "Vamakwavo wa Bera hi ku ya hi mindyangu ya vona, loko ku hlayiwa xivongo xa ka vona, hi lava: Murhangeri i Yehiele, lavan'wana i Zakariya,"
+      },
+      {
+        "number": "8",
+        "text": "na Bela n'wana Azaza, wa Xema, wa Yuwele; a va tshama le Arowere, ni le Nebo, ni le Baala-Mewoni;"
+      },
+      {
+        "number": "9",
+        "text": "a va tshama ni le vuxeni bya Yordani ku ya fika laha mananga ma sungulaka kona, ku langutana ni nambu wa Yufrata, hikuva swifuwo swa vona a swi engetelekile ku tlula mpimo etikweni ra Giliyadi."
+      },
+      {
+        "number": "10",
+        "text": "Enkarhini wa ku fuma ka Sawulo, va hlasele va ka Hagara va va hlula, va va tekela mintsonga ya vona etindhawini hinkwato leti nga vuxeni bya Giliyadi, va tshama eka yona."
+      },
+      {
+        "title": "Va ka Gadi"
+      },
+      {
+        "number": "11",
+        "text": "Va ka Gadi a va vandzakanile ni va ka Rhuveni, va ri etikweni ra Baxani ku ya fika le Saleka."
+      },
+      {
+        "number": "12",
+        "text": "Varhangeri va vona le Baxani, hi ku landzelelana ka vona, hi lava: Yuwele, na Xafami, na Yanayi, na Xafati."
+      },
+      {
+        "number": "13",
+        "text": "Mavito ya varikwavo hi ku ya hi mindyangu ya ka vona, hi lawa: Mikaele, na Mexulama, na Xeba, na Yorayi, na Yakani, na Ziya, na Ebere; hinkwavo i 7."
+      },
+      {
+        "number": "14",
+        "text": "Vanhu lava hi vona va ka Abihayili n'wana Huri, wa Yarowa, wa Giliyadi, wa Mikaele, wa Yexixayi, wa Yahado, wa Buzu."
+      },
+      {
+        "number": "15",
+        "text": "Murhangeri un'wana wa mindyangu leyi a a ri Ahi n'wana Abidiele wa Guni."
+      },
+      {
+        "number": "16",
+        "text": "A va tshama le Giliyadi, ni le Baxani, ni le mitini ya kona, ni le tikweni hinkwaro ra Xaroni, laha ku nga ni madyelo layo tala ya swifuwo."
+      },
+      {
+        "number": "17",
+        "text": "Enkarhini wa Yotamu hosi ya Yuda na Yerobuwamu hosi ya Israele, mavito ya vanhu lava hinkwavo ma nghenisiwile ematsalweni ya xivongo xa ka vona."
+      },
+      {
+        "title": "Ta ku lwa ka Vaisraele ni va ka Hagara"
+      },
+      {
+        "number": "18",
+        "text": "Exikarhi ka va ka Rhuveni, ni va ka Gadi, ni va ka Manase lava akeke entsungeni wa Yordani, a ku ri ni tinhenha ta 44 760; a va ri vavanuna lava tivaka swinene ku lwa nyimpi; a va tshama va hlomile matlhari, va ri ni switlhangu ni mafumu ni vurha."
+      },
+      {
+        "number": "19",
+        "text": "Siku rin'wana va huma nyimpi va ya lwa ni va ka Hagara, ni va ka Yeturu, ni va ka Nafixi, ni va ka Nodaba."
+      },
+      {
+        "number": "20",
+        "text": "Vaisraele a va tshemba Xikwembu; kutani hi siku ra nyimpi, va huwelela eka xona, kutani xi amukela xirilo xa vona, xi va pfuna ku hlula va ka Hagara ni vaseketeri va vona."
+      },
+      {
+        "number": "21",
+        "text": "Kutani Vaisraele va phangha swifuwo swa va ka Hagara, swi nga leswi: Tikamela ta 50 000, ni tinyimpfu ta 250 000, ni timbhongolo ta 2 000. Va khoma vavanuna vo ringana 100 000,"
+      },
+      {
+        "number": "22",
+        "text": "va dlaya van'wana lavo tala, hikuva Xikwembu a xi yima na vona. Kutani Vaisraele va tshama ematikweni lawa ku kondza va yisiwa evukhumbini."
+      },
+      {
+        "title": "Ta va ka Manase lava nga vuxeni bya Yordani"
+      },
+      {
+        "number": "23",
+        "text": "Va ka Manase lava nga vuxeni bya Yordani, a va tshamisekile etikweni ra vona, leri sukaka eBaxani, ri ya fika eBaala-Hermoni ni le Seniri entshaveni ya Hermoni; vanhu lava a va tele swinene."
+      },
+      {
+        "number": "24",
+        "text": "Varhangeri va mindyangu ya va ka Manase hi lava: Efere, na Yixi, na Eliele, na Azariele, na Yeremiya, na Hodavhiya, na Yahadiele. Hinkwavo a va ri tinhenha ta matimba; a va tiveka swinene, va rhangela mindyangu ya ka vona."
+      },
+      {
+        "number": "25",
+        "text": "Kambe va sungula ku dyohela Xikwembu xa vatata wa vona, va tinyiketa eka swikwembu swa vanhu lava khale a va akile etikweni, lava Xikwembu a xi va hlongorile va suka emahlweni ka Vaisraele."
+      },
+      {
+        "number": "26",
+        "text": "Kutani Xikwembu xa Israele xi rhuma Pulu hosi ya Asiriya a nga yena Tiglata-Pilezere, a ta a ta hlasela va ka Rhuveni, ni va ka Gadi, ni va ka Manase lava nga vuxeni bya Yordani, a va yisa evukhumbini le Hala, ni le Habori, ni le Hara, ni le nambyeni wa Gozana, laha ni namuntlha va ha tshamaka kona."
+      }
+    ]
+  },
+  {
+    "number": 6,
+    "sections": [
+      {
+        "title": "Vaprista va ka Levhi"
+      },
+      {
+        "number": "1",
+        "text": "Vana va Levhi i Gerixomu, na Kohata, na Merari."
+      },
+      {
+        "number": "2",
+        "text": "Vana va Kohata i Amirama, na Yisihara, na Hebroni, na Uziele."
+      },
+      {
+        "number": "3",
+        "text": "Vana va Amirama i Aroni, na Muxe, na Meriyamu. Vana va Aroni i Nadabu, na Abihu, na Eliyazara, na Itamara."
+      },
+      {
+        "number": "4",
+        "text": "Eliyazara a veleka Finiyasi, Finiyasi a veleka Abixuwa,"
+      },
+      {
+        "number": "5",
+        "text": "Abixuwa a veleka Buki, Buki a veleka Uzi,"
+      },
+      {
+        "number": "6",
+        "text": "Uzi a veleka Zerahiya, Zerahiya a veleka Merayoto,"
+      },
+      {
+        "number": "7",
+        "text": "Merayoto a veleka Amariya, Amariya a veleka Ahituba,"
+      },
+      {
+        "number": "8",
+        "text": "Ahituba a veleka Sadoki, Sadoki a veleka Ahimaasi,"
+      },
+      {
+        "number": "9",
+        "text": "Ahimaasi a veleka Azariya, Azariya a veleka Yohanani,"
+      },
+      {
+        "number": "10",
+        "text": "Yohanani a veleka Azariya; Azariya loyi ú tirhile swa vuprista eTempeleni leyi hosi Solomoni a yi akeke le Yerusalema."
+      },
+      {
+        "number": "11",
+        "text": "Azariya a veleka Amariya, Amariya a veleka Ahituba,"
+      },
+      {
+        "number": "12",
+        "text": "Ahituba a veleka Sadoki, Sadoki a veleka Xalumi,"
+      },
+      {
+        "number": "13",
+        "text": "Xalumi a veleka Hilkiya, Hilkiya a veleka Azariya,"
+      },
+      {
+        "number": "14",
+        "text": "Azariya a veleka Seraya, Seraya a veleka Yosadaki."
+      },
+      {
+        "number": "15",
+        "text": "Kutani enkarhini lowu HOSI Xikwembu xi rhumaka Nebukadnetsara ku khoma va ka Yuda ni va le Yerusalema a va yisa evukhumbini, na yena Yosadaki a yisiwa evukhumbini."
+      },
+      {
+        "title": "Va ka Levhi"
+      },
+      {
+        "number": "16",
+        "text": "Vana va Levhi i Gerixomu, na Kohata, na Merari."
+      },
+      {
+        "number": "17",
+        "text": "Vana va Gerixomu i Libini na Ximeyi."
+      },
+      {
+        "number": "18",
+        "text": "Vana va Kohata i Amirama, na Yisirhara, na Hebroni, na Uziele."
+      },
+      {
+        "number": "19",
+        "text": "Vana va Merari i Maheli na Muxi. Vanhu lava hinkwavo hi vona va ka Levhi hi ku ya hi mindyangu ya vona."
+      },
+      {
+        "number": "20",
+        "text": "Va ka Gerixomu hi lava: N'wana Gerixomu i Libini; n'wana Libini i Yahata; n'wana Yahata i Zima;"
+      },
+      {
+        "number": "21",
+        "text": "n'wana Zima i Yowa; n'wana Yowa i Ido; n'wana Ido i Zera; n'wana Zera i Yeyaterayi."
+      },
+      {
+        "number": "22",
+        "text": "Va ka Kohata hi lava: N'wana Kohata i Aminadaba; n'wana Aminadaba i Kora; n'wana Kora i Asiri;"
+      },
+      {
+        "number": "23",
+        "text": "n'wana Asiri i Elikana; n'wana Elikana i Ebiyasafa; n'wana Ebiyasafa i Asiri;"
+      },
+      {
+        "number": "24",
+        "text": "n'wana Asiri i Tahata; n'wana Tahata i Uriele; n'wana Uriele i Uziya; n'wana Uziya i Xawulu."
+      },
+      {
+        "number": "25",
+        "text": "Vana va Elikana i Amasiya na Ahimoto;"
+      },
+      {
+        "number": "26",
+        "text": "n'wana Ahimoto i Elikana; n'wana Elikana i Sofayi; n'wana Sofayi i Nahata;"
+      },
+      {
+        "number": "27",
+        "text": "n'wana Nahata i Eliyabu; n'wana Eliyabu i Yerohama; n'wana Yerohama i Elikana."
+      },
+      {
+        "number": "28",
+        "text": "Va ka Samiele hi lava: Mativula ya Samiele i Yuwele, a tlhandlamiwa hi Abiya."
+      },
+      {
+        "number": "29",
+        "text": "Va ka Merari hi lava: N'wana Merari i Maheli; n'wana Maheli i Libini; n'wana Libini i Ximeyi, n'wana Ximeyi i Uza;"
+      },
+      {
+        "number": "30",
+        "text": "n'wana Uza i Ximeya; n'wana Ximeya i Hagiya; n'wana Hagiya i Asaya."
+      },
+      {
+        "title": "Ta ku hlawuriwa ka vayimbeleri"
+      },
+      {
+        "number": "31",
+        "text": "Kutani Davhida a veka vanhu entirhweni wo yimbelela tinsimu endlwini ya HOSI Xikwembu, laha Areka yi nga kona."
+      },
+      {
+        "number": "32",
+        "text": "A va hamba va yimbelela emahlweni ka Ntsonga lowo Hlawuleka, ku kondza Solomoni a aka Tempele le Yerusalema; a va endla ntirho wa vona hi nawu wa kona."
+      },
+      {
+        "number": "33",
+        "text": "Vavanuna lava hlawuriweke kun'we ni vana va vona, hi lava: Va ka Kohata a va yimbelerisiwa hi Hemani. Hemani i n'wana Yuwele, wa Samiele,"
+      },
+      {
+        "number": "34",
+        "text": "wa Elikana, wa Yerohama, wa Eliele, wa Towa,"
+      },
+      {
+        "number": "35",
+        "text": "wa Sufu, wa Elikana, wa Mahata, wa Amasayi,"
+      },
+      {
+        "number": "36",
+        "text": "wa Elikana, wa Yuwele, wa Azariya, wa Sofoniya,"
+      },
+      {
+        "number": "37",
+        "text": "wa Tahata, wa Asiri, wa Abiyasafa, wa Kora,"
+      },
+      {
+        "number": "38",
+        "text": "wa Yisihara, wa Kohata, wa Levhi, wa Israele."
+      },
+      {
+        "number": "39",
+        "text": "Evokweni ra xinene ra Hemani a ku yima muyimbelerisi wa vumbirhi, a nga Asafa. Asafa i n'wana Berekiya, wa Ximeya,"
+      },
+      {
+        "number": "40",
+        "text": "wa Mikaele, wa Baaseya, wa Malikiya,"
+      },
+      {
+        "number": "41",
+        "text": "wa Etini, wa Zera, wa Adaya,"
+      },
+      {
+        "number": "42",
+        "text": "wa Etani, wa Zima, wa Ximeyi,"
+      },
+      {
+        "number": "43",
+        "text": "wa Yahata, wa Gerixomu, wa Levhi."
+      },
+      {
+        "number": "44",
+        "text": "Evokweni ra ximatsi ra Hemani a ku yima muyimbelerisi wa va ka Merari, a nga Etani. Etani i n'wana Kixi, wa Abidi, wa Maluka,"
+      },
+      {
+        "number": "45",
+        "text": "wa Haxabiya, wa Amasiya, wa Hilkiya,"
+      },
+      {
+        "number": "46",
+        "text": "wa Amisi, wa Bani, wa Xemere,"
+      },
+      {
+        "number": "47",
+        "text": "wa Maheli, wa Muxi, wa Merari, wa Levhi."
+      },
+      {
+        "number": "48",
+        "text": "Va ka Levhi lavan'wana a va vekiwile ku tirha mintirho leyin'wana hinkwayo ya Ntsonga lowo Hlawuleka wa Xikwembu."
+      },
+      {
+        "title": "Va ka Aroni"
+      },
+      {
+        "number": "49",
+        "text": "Va ka Aroni a va ri ni ntirho wa ku humesa magandzelo lama hisiwaka ni wa ku hisa mirhi ya risuna etialitarini ta kona; naswona a va tirha mintirho hinkwayo ya le xivandleni lexo hlawuleka ngopfu, va endlela ku susa swidyoho swa Vaisraele, hilaha Muxe nandza wa Xikwembu a va leriseke hakona."
+      },
+      {
+        "number": "50",
+        "text": "Va ka Aroni hi lava: N'wana Aroni i Eliyazara; n'wana Eliyazara i Finiyasi; n'wana Finiyasi i Abixuwa;"
+      },
+      {
+        "number": "51",
+        "text": "n'wana Abixuwa i Buki; n'wana Buki i Uzi; n'wana Uzi i Zerahiya;"
+      },
+      {
+        "number": "52",
+        "text": "n'wana Zerahiya i Merayoto; n'wana Merayoto i Amariya; n'wana Amariya i Ahituba;"
+      },
+      {
+        "number": "53",
+        "text": "n'wana Ahituba i Sadoki; n'wana Sadoki i Ahimaasi."
+      },
+      {
+        "title": "Miti ya va ka Levhi"
+      },
+      {
+        "number": "54",
+        "text": "Vatukulu va Aroni, va nga va ka Kohata ni mindyangu ya vona, hi vona va nga sungula ku averiwa miti hi vuhlolotwana, laha a va ri kona; miti ya kona hi leyi landzelaka:"
+      },
+      {
+        "number": "55",
+        "text": "Exikarhi ka vanhu va nyimba ya ka Yuda, va nyikiwile muti wa Hebroni, ni madyelo ya wona ya swifuwo ku rhendzeleka na wona;"
+      },
+      {
+        "number": "56",
+        "text": "kambe masimu ni swimitana swa muti lowu swona swi nyikiwile Kalebe n'wana Yefune."
+      },
+      {
+        "number": "57",
+        "text": "Va ka Aroni va nyikiwile miti leyi vadlayi va nga tumbelaka eka yona; miti ya kona ni madyelo ya yona ya swifuwo hi leyi: Hebroni, na Libina, na Yatira, na Exitemoka,"
+      },
+      {
+        "number": "58",
+        "text": "na Hileni, na Debiri,"
+      },
+      {
+        "number": "59",
+        "text": "na Axani, na Beta-Xemexe."
+      },
+      {
+        "number": "60",
+        "text": "Exikarhi ka vanhu va nyimba ya ka Benjamini, ku humile miti leyi ni madyelo ya yona ya swifuwo: Geba, na Alemete, na Anatoto. Miti hinkwayo leyi yi nyikiweke mindyangu ya va ka Kohata i 13."
+      },
+      {
+        "number": "61",
+        "text": "Exikarhi ka vanhu va nyimba ya ka Manase lava nga vuxeni bya Yordani, mindyangu yin'wana ya va ka Kohata yi averiwile miti ya khume hi vuhlolotwana."
+      },
+      {
+        "number": "62",
+        "text": "Va ka Gerixomu ni mindyangu ya vona va averiwile miti ya 13 exikarhi ka vanhu va tinyimba ta Isakara, na Asere, na Neftali, ni le xikarhi ka va ka Manase va le Baxani."
+      },
+      {
+        "number": "63",
+        "text": "Va ka Merari va averiwile miti ya 12 hi vuhlolotwana, exikarhi ka vanhu va tinyimba ta Rhuveni, na Gadi, na Zebuloni."
+      },
+      {
+        "number": "64",
+        "text": "Hi mukhuva lowu, Vaisraele va nyikile va ka Levhi emiti ni madyelo ya swifuwo swa yona;"
+      },
+      {
+        "number": "65",
+        "text": "naswona miti yin'wana leyi nga vuriwa laha henhla, yi averiwile va ka Levhi hi vuhlolotwana exikarhi ka vanhu va tinyimba ta Yuda, na Simiyoni, na Benjamini."
+      },
+      {
+        "number": "66",
+        "text": "Mindyangu yin'wana ya va ka Kohata yi kumile miti exikarhi ka vanhu va nyimba ya ka Efrayimi;"
+      },
+      {
+        "number": "67",
+        "text": "miti leyi va nyikiweke yona a yi ri leyi vadlayi va nga tumbelaka eka yona, naswona a yi ri ni madyelo ya yona ya swifuwo. Mavito ya yona hi lawa: Xikeme emagangeni ya Efrayimi, na Gati-Rimoni,"
+      },
+      {
+        "number": "68",
+        "text": "na Yokimeyama, na Beta-Horoni,"
+      },
+      {
+        "number": "69",
+        "text": "na Ayaloni, na Gati-Rimoni."
+      },
+      {
+        "number": "70",
+        "text": "Kutani mindyangu leyin'wana ya va ka Kohata yi nyikiwile miti mimbirhi ni madyelo ya yona ya swifuwo exikarhi ka vanhu va nyimba ya ka Manase lava nga vuxeni bya Yordani; miti ya kona i Anere, na Bileyama."
+      },
+      {
+        "number": "71",
+        "text": "Exikarhi ka vanhu va nyimba ya ka Manase lava nga vuxeni bya Yordani, va ka Gerixomu va kumile miti mimbirhi ni madyelo ya yona ya swifuwo, yi nga leyi: Golani eBaxani, na Axitaroto."
+      },
+      {
+        "number": "72",
+        "text": "Exikarhi ka vanhu va nyimba ya ka Isakara, va kumile miti leyi: Kedexe, na Daberata,"
+      },
+      {
+        "number": "73",
+        "text": "na Ramoto, na Aneme."
+      },
+      {
+        "number": "74",
+        "text": "Exikarhi ka vanhu va nyimba ya ka Asere, va kumile miti leyi: Maxale, na Abidoni,"
+      },
+      {
+        "number": "75",
+        "text": "na Hukoko, na Rehobo."
+      },
+      {
+        "number": "76",
+        "text": "Exikarhi ka vanhu va nyimba ya ka Neftali, va kumile miti leyi: Kedexe eGaleliya, na Hamoni, na Kiriyatayimi. Miti ya kona hinkwayo a yi ri ni madyelo ya yona ya swifuwo."
+      },
+      {
+        "number": "77",
+        "text": "Va ka Merari lavan'wana va kumile miti ni madyelo ya yona ya swifuwo exikarhi ka vanhu va nyimba ya ka Zebuloni, yi nga leyi: Rimoni, na Taboro."
+      },
+      {
+        "number": "78",
+        "text": "Entsungeni wa Yordani hi tlhelo ra le vuxeni, va kumile miti exikarhi ka vanhu va nyimba ya ka Rhuveni, yi nga leyi: Beseri, na Yahasa,"
+      },
+      {
+        "number": "79",
+        "text": "na Kedemoto, na Mefata."
+      },
+      {
+        "number": "80",
+        "text": "Exikarhi ka vanhu va nyimba ya ka Gadi, va kumile miti leyi: Ramoto le Giliyadi, na Mahanayimi,"
+      },
+      {
+        "number": "81",
+        "text": "na Hexiboni, na Yazere. Miti ya kona hinkwayo a yi ri ni madyelo ya yona ya swifuwo."
+      }
+    ]
+  },
+  {
+    "number": 7,
+    "sections": [
+      {
+        "title": "Va ka Isakara"
+      },
+      {
+        "number": "1",
+        "text": "Isakara a veleka vana va mune, va nga lava: Tola, na Puwa, na Yaxubu na Ximroni."
+      },
+      {
+        "number": "2",
+        "text": "Vana va Tola i Uzi, na Refaya, na Yeriele, na Yahamayi, na Ibisamu, na Xemuwele; hi vona varhangeri va mindyangu ya ka Tola. A va ri tinhenha ta matimba. Enkarhini wa Davhida a va ringana 22 600."
+      },
+      {
+        "number": "3",
+        "text": "N'wana Uzi i Yizirahiya; vana va Yizirahiya i Mikaele, na Obadiya, na Yuwele, na Yixiya. Va ka Uzi lava va ntlhanu a va ri varhangeri exikarhi ka va ka vona."
+      },
+      {
+        "number": "4",
+        "text": "Ehansi ka vona a ku ri ni masocha layo tala yo ringana 36 000, hikuva va ka Uzi a va ri ni vasati lavo tala ni vana lavo tala."
+      },
+      {
+        "number": "5",
+        "text": "Va ka Isakara hinkwavo hi ku ya hi mindyangu ya vona, a va ri 87 000; a va ri tinhenha ta matimba, va longoloka enyimpini hi ku tlhandlamana ka vona."
+      },
+      {
+        "title": "Va ka Benjamini ni va ka Dani"
+      },
+      {
+        "number": "6",
+        "text": "Vana va Benjamini i Bela, na Bekere, na Yediyaele; hinkwavo i vanharhu."
+      },
+      {
+        "number": "7",
+        "text": "Vana va Bela i Esiboni, na Uzi, na Uziele, na Yerimoto, na Iri; hinkwavo i ntlhanu, naswona a va ri varhangeri va mindyangu ya ka vona; a va ri tinhenha ta matimba, kutani loko va longoloka enyimpini hi ku tlhandlamana ka vona, a va ringana 22 034."
+      },
+      {
+        "number": "8",
+        "text": "Vana va Bekere i Zemira, na Yowasi, na Eliezere, na Eli-Howenayi, na Omri, na Yeremoto, na Abiya, na Anatoto, na Alemete; lava hinkwavo i vana va Bekere."
+      },
+      {
+        "number": "9",
+        "text": "A va ri varhangeri va mindyangu ya ka vona, naswona a va ri tinhenha ta matimba; loko va longoloka enyimpini hi ku tlhandlamana ka vona, a va ringana 20 200."
+      },
+      {
+        "number": "10",
+        "text": "Va ka Yediyaele hi lava: N'wana Yediyaele i Bilihani; vana va Bilihani i Yewuxi, na Benjamini, na Ehudi, na Kenaana, na Zetana, na Tarxixi, na Ahixakara."
+      },
+      {
+        "number": "11",
+        "text": "Hinkwavo lava i va ka Yediyaele, hi ku ya hi mindyangu ya ka vona; a va ri tinhenha to ringana 17 200, va tshama va hlomile matlhari."
+      },
+      {
+        "number": "12",
+        "text": "Van'wana i Xupama na Hupama. N'wana un'we wa Dani i Huximi."
+      },
+      {
+        "title": "Va ka Neftali"
+      },
+      {
+        "number": "13",
+        "text": "Vana va Neftali i Yahasiele, na Guni, na Yesere, na Xalumi, kokwa wa vona a ri Biliha."
+      },
+      {
+        "title": "Va ka Manase"
+      },
+      {
+        "number": "14",
+        "text": "Vana va Manase i Asiriele na Makiri; mana wa vona a a ri Muaramu, nsati lontsongo wa Manase; n'wana Makiri i Giliyadi."
+      },
+      {
+        "number": "15",
+        "text": "Makiri a teka nsati loyi va nge i Maaka, makwavo wa va ka Hupa ni va ka Xupa. N'wana wa vumbirhi wa Makiri a a ri Selofihada, kutani Selofihada a veleka vana va xisati ntsena."
+      },
+      {
+        "number": "16",
+        "text": "Maaka a velekela Makiri vana vambirhi va xinuna, lowo sungula a n'wi thya vito ra Perexe, lowa vumbirhi a n'wi thya vito ra Xerexe. Vana va Xerexe i Ulamu na Rakeme."
+      },
+      {
+        "number": "17",
+        "text": "N'wana Ulamu i Dedani. Vanhu lava hinkwavo i va ka Giliyadi n'wana Makiri wa Manase."
+      },
+      {
+        "number": "18",
+        "text": "Makwavo wa Giliyadi wa xisati i Hamoleketa, mana wa Ixihodo, na Abiezere, na Mahela."
+      },
+      {
+        "number": "19",
+        "text": "Vana va Xemida i Ahiyana, na Xikeme, na Liki, na Aniyama."
+      },
+      {
+        "title": "Va ka Efrayimi"
+      },
+      {
+        "number": "20",
+        "text": "Va ka Efrayimi hi lava: N'wana Efrayimi i Xutela; n'wana Xutela i Berede; n'wana Berede i Tahata; n'wana Tahata i Eleyada; N'wana Eleyada i Tahata;"
+      },
+      {
+        "number": "21",
+        "text": "n'wana Tahata i Zabada; n'wana Zabada i Xutela. Vana van'wana va Efrayimi i Ezere na Eleyada. Kutani siku rin'wana va ya phangha swifuwo etikweni ra Gati, kambe vini va tiko rero va va dlaya."
+      },
+      {
+        "number": "22",
+        "text": "Tata wa vona Efrayimi a va rila masiku layo tala, hiloko vamakwavo va ya va ya n'wi chavelela."
+      },
+      {
+        "number": "23",
+        "text": "Kutani Efrayimi a tlhela a ya hlangana ni nsati wakwe, yena a tika a veleka n'wana wa xinuna; kutani Efrayimi a n'wi thya vito ra Beriya (hileswaku “ekhombyeni”), hikuva muti wa yena a wu wele hi khombo lerikulu."
+      },
+      {
+        "number": "24",
+        "text": "Efrayimi a a ri ni n'wana wa xisati loyi a va ku i Xera; hi yena la nga aka muti wa Beta-Horoni etlhelweni ra le magangeni ni le tlhelweni ra le nkoveni; a aka ni muti wa Uzeni-Xera."
+      },
+      {
+        "number": "25",
+        "text": "N'wana Beriya i Refa; n'wana Refa i Rexefi; n'wana Rexefi i Tela; n'wana Tela i Tahani;"
+      },
+      {
+        "number": "26",
+        "text": "n'wana Tahani i Ladani; n'wana Ladani i Amihudi; n'wana Amihudi i Elixama;"
+      },
+      {
+        "number": "27",
+        "text": "n'wana Elixama i Nuni; n'wana Nuni i Yoxuwa."
+      },
+      {
+        "number": "28",
+        "text": "Emugangeni lowu va ka Efrayimi va averiweke wona, a ku ri ni muti wa Betele ni swimitana swa wona; evuxeni bya wona a ku ri ni muti wa Naarani, kasi hi tlhelo ra vupeladyambu, a ku ri ni muti wa Gezere ni wa Xikeme ni swimitana swa yona, swi nava swi ya fika ni le mutini wa Ayiya ni swimitana swa wona."
+      },
+      {
+        "number": "29",
+        "text": "Endzilekaneni wa va ka Efrayimi ni va ka Manase, a ku ri ni miti leyi, ni swimitana swa yona: Beta-Xeyani, na Taanaka, na Megido, na Dori. Leyi hi yona miti ya va ka Yosefa n'wana Israele."
+      },
+      {
+        "title": "Va ka Asere"
+      },
+      {
+        "number": "30",
+        "text": "Va ka Asere hi lava: Vana va Asere i Yimna, na Yixivha, na Yixivhi, na Beriya; makwavo wa vona wa xisati a a ri Seraka."
+      },
+      {
+        "number": "31",
+        "text": "Vana va Beriya i Hebere, na Malikiele tata wa Birizayiti."
+      },
+      {
+        "number": "32",
+        "text": "Hebere a a ri tata wa Yafelete, na Xomere, na Hotamu; makwavo wa vona wa xisati a a ri Xuwa."
+      },
+      {
+        "number": "33",
+        "text": "Vana va Yafelete i Pasaka, na Bimihala, na Axivata; lava hi vona va ka Yafelete."
+      },
+      {
+        "number": "34",
+        "text": "Vana va Xomere makwavo wa Yafelete i Rohoga, na Yehuba, na Aramu."
+      },
+      {
+        "number": "35",
+        "text": "Vana va Hotamu makwavo wa Yafelete i Sofa, na Yimna, na Xelexi, na Amali."
+      },
+      {
+        "number": "36",
+        "text": "Vana va Sofa i Suwaka, na Harinefere, na Xuwala, na Beri, na Imra,"
+      },
+      {
+        "number": "37",
+        "text": "na Beseri, na Hodi, na Xama, na Xilixa, na Yitirani, na Bera."
+      },
+      {
+        "number": "38",
+        "text": "Vana va Yetere i Yefune, na Pisipa, na Ara."
+      },
+      {
+        "number": "39",
+        "text": "Vana va Ula i Ara, na Haniele, na Risiya."
+      },
+      {
+        "number": "40",
+        "text": "Vanhu lava hinkwavo, hi vona va ka Asere; a va ri varhangeri va mindyangu ya ka vona, ni tinhenha ta matimba, va tiva ku fambisa mavuthu; loko va hloma matlhari va longoloka enyimpini hi ku tlhandlamana ka vona, a va ringana 26 000."
+      }
+    ]
+  },
+  {
+    "number": 8,
+    "sections": [
+      {
+        "title": "Va ka Benjamini"
+      },
+      {
+        "number": "1",
+        "text": "Benjamini a veleka vana lava hi ku tlhandlamana ka vona: Bela, na Axibele, na Ahara,"
+      },
+      {
+        "number": "2",
+        "text": "na Noha, na Rafa."
+      },
+      {
+        "number": "3",
+        "text": "Vana va Bela i Adara, na Gera tata wa Ehudi,"
+      },
+      {
+        "number": "4",
+        "text": "na Abixuwa, na Naamani, na Ahowaka,"
+      },
+      {
+        "number": "5",
+        "text": "na Gera, na Xefufana, na Huramu."
+      },
+      {
+        "number": "6",
+        "text": "Vana va Ehudi a va ri varhangeri va mindyangu le Geba; hi vona va yiseke va le Geba evukhumbini le Manahate; mavito ya vona hi lawa:"
+      },
+      {
+        "number": "7",
+        "text": "Naamani, na Ahiya, na Gera loyi va nge i Hegilamu, tata wa Uza na Ahihudu."
+      },
+      {
+        "number": "8",
+        "text": "Wanuna loyi va nge i Xaharayimi a a ri ni vasati vambirhi, Huximi na Baara, kutani a va hlongola, a ya teka nsati etikweni ra Mowabu;"
+      },
+      {
+        "number": "9",
+        "text": "vito ra yena a a ri Hodexe, a n'wi velekela vana lava: Yobabu, na Sibiya, na Mexa, na Malikamu,"
+      },
+      {
+        "number": "10",
+        "text": "na Yewusi, na Sakiya, na Mirima. Lava hi vona vana va Xaharayimi; a va ri varhangeri va mindyangu ya ka vona."
+      },
+      {
+        "number": "11",
+        "text": "Xaharayimi a a ri ni vana van'wana vambirhi, Abitubi na Elifali, mana wa vona a ri Huximi."
+      },
+      {
+        "number": "12",
+        "text": "Vana va Elifali i Ebere, na Mixamu, na Xemeda loyi a akeke muti wa Ono ni wa Lodo ni swimitana swa yona."
+      },
+      {
+        "number": "13",
+        "text": "Vana van'wana va Elifali i Beriya, na Xema. A va ri varhangeri va mindyangu ya ka vona, emutini wa Ayaloni. Hi vona va hlongoleke vanhu va le Gati."
+      },
+      {
+        "number": "14",
+        "text": "Va ka Beriya i Ahiyo, na Xadaka, na Yeremoto,"
+      },
+      {
+        "number": "15",
+        "text": "na Zebadiya, na Aradi, na Edere,"
+      },
+      {
+        "number": "16",
+        "text": "na Mikaele, na Yixipa, na Yoha."
+      },
+      {
+        "number": "17",
+        "text": "Va ka Elifali van'wana hi lava: Zebadiya, na Mexulama, na Hiziki, na Hebere,"
+      },
+      {
+        "number": "18",
+        "text": "na Yiximerayi, na Yiziliya, na Yobabu."
+      },
+      {
+        "number": "19",
+        "text": "Va ka Ximeyi i Yakimi, na Zikri, na Zabidi,"
+      },
+      {
+        "number": "20",
+        "text": "na Eliyenayi, na Ziletayi, na Eliele,"
+      },
+      {
+        "number": "21",
+        "text": "na Adaya, na Beraya, na Ximrata."
+      },
+      {
+        "number": "22",
+        "text": "Va ka Xaxaka i Yixipana, na Ebere, na Eliele,"
+      },
+      {
+        "number": "23",
+        "text": "na Abidoni, na Zikri, na Hanana,"
+      },
+      {
+        "number": "24",
+        "text": "na Hananiya, na Elamu, na Anatotiya,"
+      },
+      {
+        "number": "25",
+        "text": "na Yifedeya, na Penuwele."
+      },
+      {
+        "number": "26",
+        "text": "Va ka Yerohama i Xama, na Xamaxerayi, na Xehariya, na Ataliya,"
+      },
+      {
+        "number": "27",
+        "text": "na Yarexiya, na Eliya, na Zikri."
+      },
+      {
+        "number": "28",
+        "text": "Lava hinkwavo a va ri vakulukumba, va rhangela mindyangu ya ka vona. A va tshama eYerusalema."
+      },
+      {
+        "title": "Va ka hosi Sawulo"
+      },
+      {
+        "number": "29",
+        "text": "Emutini wa Gibiyoni, a ku tshama Yehiele tata wa va le Gibiyoni; nsati wa yena a a ri Maaka."
+      },
+      {
+        "number": "30",
+        "text": "Vana va yena hi ku tlhandlamana ka vona hi lava: Abidoni, na Suru, na Kixi, na Baali, na Neri, na Nadabu,"
+      },
+      {
+        "number": "31",
+        "text": "na Gedori, na Ahiyo, na Zakere,"
+      },
+      {
+        "number": "32",
+        "text": "na Mikiloto tata wa Ximeya. Mikiloto ni n'wana wa yena a va tshama eYerusalema kun'we ni van'wana va ka vona."
+      },
+      {
+        "number": "33",
+        "text": "Neri hi yena tata wa Kixi; n'wana Kixi i Sawulo. Vana va Sawulo i Yonatani, na Maliki-Xuwaka, na Abinadaba, na Exi-Baali."
+      },
+      {
+        "number": "34",
+        "text": "N'wana Yonatani i Meriba-Baali; n'wana Meriba-Baali i Mika."
+      },
+      {
+        "number": "35",
+        "text": "Vana va Mika i Pitoni, na Meleki, na Tareya, na Ahazi."
+      },
+      {
+        "number": "36",
+        "text": "N'wana Ahazi i Yoyada. Vana va Yoyada i Alemete, na Azimavhete, na Zimri, n'wana Zimri i Mosa."
+      },
+      {
+        "number": "37",
+        "text": "N'wana Mosa i Bineya; n'wana Bineya i Rafa; n'wana Rafa i Eliyasa; n'wana Eliyasa i Asele."
+      },
+      {
+        "number": "38",
+        "text": "Asele a a ri ni vana va 6 va xinuna; mavito ya vona hi lawa: Azirikama, na Bokeru, na Aximaele, na Xeyariya, na Obadiya, na Hanana. Hinkwavo lava hi vona va ka Asele."
+      },
+      {
+        "number": "39",
+        "text": "Vana va Exeke makwavo wa Asele hi ku tlhandlamana ka vona hi lava: Ulamu, na Yewuxi, na Elifelete."
+      },
+      {
+        "number": "40",
+        "text": "Vana va Ulamu a ti ri tinhenha ta matimba, va tiva ku copa hi miseve. Va kumile vana ni vatukulu lavo tala, vo ringana 150. Vanhu lava hinkwavo, hi vona va ka Benjamini."
+      }
+    ]
+  },
+  {
+    "number": 9,
+    "sections": [
+      {
+        "title": "Ta lava humeke eBabilona, va vuyela eYerusalema"
+      },
+      {
+        "number": "1",
+        "text": "Hi mukhuva lowu, Vaisraele hinkwavo va tsariwa ebukwini ya “Matimu ya tihosi ta Israele”, hi ku ya hi tinyimba ta ka vona. Va ka Yuda a va yisiwile evukhumbini le Babilona, hikuva a va nga tshembekanga eka Xikwembu."
+      },
+      {
+        "number": "2",
+        "text": "Loko va huma eBabilona, lava nga rhanga va tlhelela etindhawini ta vona ni le mitini ya vona i vanhu ntsena, va landziwa hi vaprista, ni Valevhi, ni vatirhi va le Tempeleni."
+      },
+      {
+        "number": "3",
+        "text": "Van'wana va tinyimba ta Yuda, na Benjamini, na Efrayimi, na Manase va yile va ya tshama eYerusalema."
+      },
+      {
+        "number": "4",
+        "text": "Eka nyimba ya Yuda, a ku ri na Utayi n'wana Amihudi, wa Omri, wa Imri, wa Bani, munhu wa ndyangu wa ka Perese."
+      },
+      {
+        "number": "5",
+        "text": "Va ndyangu wa ka Xiloni, a ku ri na Asaya hosi ya vona, swin'we ni vana va yena."
+      },
+      {
+        "number": "6",
+        "text": "Naswona a ku ri na Yuwele wa ndyangu wa ka Zera. Kutani va ka Yuda hinkwavo lava a va ri eYerusalema, a va ringana 690."
+      },
+      {
+        "number": "7",
+        "text": "Eka nyimba ya Benjamini, a ku ri na lava: Salu n'wana Mexulama, wa Hodavhiya, wa Hasenuwa;"
+      },
+      {
+        "number": "8",
+        "text": "na Yibineya n'wana Yerobama; na Ela n'wana Uzi, wa Mikri; na Mexulama n'wana Xefatiya, wa Ruwele, wa Yibiniya."
+      },
+      {
+        "number": "9",
+        "text": "Vanhu lava hinkwavo a va ri varhangeri emindyangwini ya ka vona. Kutani va ka Benjamini hinkwavo lava a va ri eYerusalema, a va ringana 956."
+      },
+      {
+        "number": "10",
+        "text": "Eka ntlawa wa vaprista, a ku ri na lava: Yedaya, na Yoyaribi, na Yakini."
+      },
+      {
+        "number": "11",
+        "text": "A ku ri na Azariya n'wana Hilkiya, wa Mexulama, wa Sadoki, na Merayoto, wa Ahituba; a a ri yena mufambisi wa mintirho ya le Tempeleni."
+      },
+      {
+        "number": "12",
+        "text": "Naswona a ku ri na Adaya n'wana Yerohama, wa Paxahuru, wa Malikiya; na Maasayi n'wana Adiele, wa Yahazera, wa Mexulama, wa Mexilemi, wa Imere."
+      },
+      {
+        "number": "13",
+        "text": "Vaprista lava a va rhangela mindyangu ya ka vona; a va ri vanhu va ndzhuti, va fambisa mintirho hinkwayo ya le Tempeleni. Loko va katsiwa ni vaprista lavan'wana, ntlawa wa vona a wu ri vanhu va 1 760."
+      },
+      {
+        "number": "14",
+        "text": "Eka ntlawa wa Valevhi, a ku ri na Xemaya n'wana Haxuba, wa Azirikama, wa Haxabiya, un'wana wa va ka Merari."
+      },
+      {
+        "number": "15",
+        "text": "Naswona a ku ri na Bakabakara, na Herexe, na Galali, na Mataniya n'wana Mika, wa Zikri, wa Asafa;"
+      },
+      {
+        "number": "16",
+        "text": "a ku ri na Obadiya n'wana Xemaya, wa Galali, wa Yedutuni; na Berekiya n'wana Asa, wa Elkana. Berekiya ni va ka vona a va tshama eswimitaneni swa le Netofa."
+      },
+      {
+        "number": "17",
+        "text": "Eka ntlawa wa varindzi va le nyangweni, a ku ri na lava: Xalumi, na Akubu, na Talimoni, na Ahimani, ni va ka vona hinkwavo, Xalumi a ri yena murhangeri;"
+      },
+      {
+        "number": "18",
+        "text": "ni namuntlha va ha ri vona lava rindzaka Nyangwa-ya-Hosi, yi nga nyangwa ya Tempele leyi langutaka evuxeni; naswona khale loko Valevhi va ha ri emixaxeni ya vona, vanhu lava va mune a va ri varindzi va nyangwa ya kona."
+      },
+      {
+        "number": "19",
+        "text": "Xalumi n'wana Kore, wa Ebiyasafa, wa Kora, swin'we ni va ka Kora hinkwavo, a va ri ni ntirho wa ku rindza etinyangweni ta Tempele, hilaha vatata wa vona va rindzeke hakona enyangweni ya Ntsonga lowo Hlawuleka, loko vanhu va HOSI Xikwembu va ha tshama emixaxeni."
+      },
+      {
+        "number": "20",
+        "text": "Eminkarhini ya khale, Finiyasi n'wana Eliyazara a a ri mufambisi wa vona, hikuva HOSI Xikwembu a xi ri na yena."
+      },
+      {
+        "number": "21",
+        "text": "Un'wana wa varindzi enyangweni ya Ntsonga lowo Hlawuleka, a a ri Zakariya n'wana Mexelemiya."
+      },
+      {
+        "number": "22",
+        "text": "Vanhu lava hinkwavo lava vekiweke ku rindza etinyangweni ta Ntsonga lowo Hlawuleka, a va ringana 212, va tsariwile eswimitaneni swa vona hi ku ya hi mindyangu ya ka vona; a va ri entirhweni wa masiku hinkwawo lowu wu sunguriweke hi Davhida na Samiele mavonakule."
+      },
+      {
+        "number": "23",
+        "text": "Vona ni varikwavo a va ri entirhweni wa ku rindza tinyangwa ta Ntsonga lowo Hlawuleka, yi nga yona yindlu ya HOSI Xikwembu."
+      },
+      {
+        "number": "24",
+        "text": "A ku ri ni varindzi va tinyangwa ematlhelweni ya mune ya Tempele, van'wana a va ri evuxeni, van'wana evupeladyambu, van'wana en'walungwini, van'wana edzongeni."
+      },
+      {
+        "number": "25",
+        "text": "Va ka vona lava a va tshama eswimitaneni, a va hamba va ta ku ta va pfuna entirhweni, va heta masiku ya 7 va ri na vona."
+      },
+      {
+        "number": "26",
+        "text": "Varindzi va mune lavakulu va nga va ka Levhi, a va rindza ni makamari ya Tempele ni yindlu ya yona ya vuhlayiselo."
+      },
+      {
+        "number": "27",
+        "text": "A va boheka ku etlela exivaveni xa Tempele, hikuva a va rhwexiwile ntirho wa ku yi rindza, ni wa ku pfula tinyangwa ta yona mixo wun'wana ni wun'wana."
+      },
+      {
+        "number": "28",
+        "text": "Van'wana va ka Levhi a va hlayisa swibya swa magandzelo, va swi hlaya loko swi humesiwa ni loko swi vuyisiwa."
+      },
+      {
+        "number": "29",
+        "text": "Van'wana a va rhwexiwile ntirho wa ku hlayisa swingolongondzwana leswo hlawuleka hinkwaswo, va hlayisa ni swa magandzelo ku nga vhinyo, ni mafurha, ni mirhi ya risuna, ni swinun'hweriso."
+      },
+      {
+        "number": "30",
+        "text": "Van'wana exikarhi ka vaprista a va tirha ku hlanganisela swinun'hweriso sweswo."
+      },
+      {
+        "number": "31",
+        "text": "Mulevhi un'wana loyi va nge i Matitiya mativula ya Xalumi wa ka Kora, a a rhwexiwile ntirho wa ku sweka swimbhundzwa swa magandzelo."
+      },
+      {
+        "number": "32",
+        "text": "Van'wana varikwavo, va ndyangu wa ka Kohata, a va fanele ku vona leswaku xinkwa xa magandzelo xi va kona vhiki rin'wana ni rin'wana hi siku ra Savata."
+      },
+      {
+        "number": "33",
+        "text": "Van'wana va ka Levhi lava a va ri varhangeri emindyangwini ya ka vona, a va vona swa vuyimbeleri, va nga tirhi swin'wana, va tshama emakamarini ya vona eTempeleni, hikuva ntirho wa vona a wu tirhiwa vusiku ni nhlekanhi."
+      },
+      {
+        "number": "34",
+        "text": "Hinkwavo lava a va ri vakulukumba; a va rhangela mindyangu ya ka Levhi, va tshama eYerusalema."
+      },
+      {
+        "number": "35",
+        "text": "Emutini wa Gibiyoni, a ku tshama Yehiele tata wa va le Gibiyoni; nsati wa yena a a ri Maaka."
+      },
+      {
+        "number": "36",
+        "text": "Vana va yena hi ku tlhandlamana ka vona hi lava: Abidoni, na Suru, na Kixi, na Baali, na Neri, na Nadabu, 37-38na Gedori, na Ahiyo, na Zakariya, na Mikiloto tata wa Ximeya; Mikiloto ni n'wana wa yena a va tshama eYerusalema kun'we ni van'wana va ka vona. 39Neri hi yena tata wa Kixi; n'wana Kixi i Sawulo; vana va Sawulo i Yonatani, na Maliki-Xuwaka, na Abinadaba, na Exi-Baali. 40N'wana Yonatani i Meriba-Baali; n'wana Meriba-Baali i Mika; 41vana va Mika i Pitoni, na Meleki, na Tareya, na Ahazi. 42Ahazi i tata wa Yara, Yara i tata wa Alemete na Azimavhete na Zimri; Zimri i tata wa Mosa. 43Mosa i tata wa Bineya; n'wana Bineya i Refaya; n'wana Refaya i Eliyasa; n'wana Eliyasa i Asele. 44Asele a a ri ni vana va 6 va xinuna; mavito ya vona hi lawa: Azirikama, na Bokeru, na Iximaele, na Xeyariya, na Obadiya, na Hanana. Hinkwavo lava hi vona va ka Asele."
+      }
+    ]
+  },
+  {
+    "number": 10,
+    "sections": [
+      {
+        "title": "Ta ku dlayiwa ka Sawulo ni vana va yena"
+      },
+      {
+        "number": "1",
+        "text": "Siku rin'wana, loko Vafilista va ri karhi va lwa ni Vaisraele entshaveni ya Gilibowa, masocha ya Israele ma tsutsuma ma siya mintsumbu ya lava dlayiweke entshaveni."
+      },
+      {
+        "number": "2",
+        "text": "Vafilista va hlongorisa Sawulo ni vana va yena, kutani va dlaya vana vanharhu va Sawulo, va nga lava: Yonatani, na Abinadaba, na Maliki-Xuwaka."
+      },
+      {
+        "number": "3",
+        "text": "Kuteloko nyimpi yi ya yi hisa laha Sawulo a a ri kona, Vafilista lava a va lwa hi miseve va n'wi kuma, kutani a rhurhumela ngopfu hi ku va chava."
+      },
+      {
+        "number": "4",
+        "text": "Hiloko a lerisa mutameri wa matlhari ya yena a ku: “Hlomula fumu ra wena u ndzi tlhava ha rona, hikuva ndzi chava leswaku lava nga yimbangiki lava, va nga ndzi dlaya, va tlhela va tlanga hi ntsumbu wa mina.” Kambe mutameri wa matlhari a ala ku endla sweswo, hikuva a a chava ngopfu. Kavaloko Sawulo a hlomula fumu ra yena a titlhava ha rona."
+      },
+      {
+        "number": "5",
+        "text": "Loko mutameri wa matlhari a vona leswaku Sawulo ú file, na yena a titlhava hi fumu ra yena, a fela kwalaho."
+      },
+      {
+        "number": "6",
+        "text": "Sawulo a fisa sweswo, a fa siku rin'we ni vana va yena vanharhu ni vanhu va yena hinkwavo."
+      },
+      {
+        "number": "7",
+        "text": "Vavanuna hinkwavo va Israele lava a va ri erivaleni, loko va vona leswaku mavuthu ma tsutsumile ni leswaku Sawulo ni vana va yena va file, va baleka va sukela miti ya vona; kutani Vafilista va ta va ta tshama emitini ya kona."
+      },
+      {
+        "number": "8",
+        "text": "Hi siku leri tlhandlamaka, loko Vafilista va ya phangha swiambalo swa lava dlayiweke, va ya kuma Sawulo ni vana va yena vanharhu va fele entshaveni ya Gilibowa."
+      },
+      {
+        "number": "9",
+        "text": "Hiloko va n'wi hluvula swiambalo, va n'wi tsema nhloko, va rhwala ni matlhari ya yena, kutani va rhumela vanhu ku ya twarisa mahungu ya ku hlula ka vona etikweni hinkwaro ra Vafilista, va tivisa swikwembu swa vona ni vaaki va tiko."
+      },
+      {
+        "number": "10",
+        "text": "Va veka matlhari ya Sawulo endlwini ya swikwembu swa vona, nhloko ya yena yona va yi belela ekhumbini ra tempele ya xikwembu lexi va nge i Dagona."
+      },
+      {
+        "number": "11",
+        "text": "Loko vaaki va muti va Yabexe-Giliyadi va twa leswi Vafilista va swi endleke Sawulo,"
+      },
+      {
+        "number": "12",
+        "text": "va rhumela tinhenha hinkwato ta ka vona ku ya teka ntsumbu wa yena ni mintsumbu ya vana va yena, kutani va vuya na yona eYabexe, va yi lahla ehansi ka nkuhlu, kutani va titsona swakudya masiku ya 7."
+      },
+      {
+        "number": "13",
+        "text": "Sawulo ú file hi ndlela leyi hikuva a nga vanga munhu wo tshembeka eka HOSI Xikwembu; a nga hlayisanga swileriso swa xona, ú yile a ya kombela ni ku leteriwa hi munhu la nga ni swikwembu."
+      },
+      {
+        "number": "14",
+        "text": "A nga kombelanga ku leteriwa hi HOSI Xikwembu; hikokwalaho Xikwembu xi n'wi tshika a dlawa, vuhosi bya yena xi byi nyika Davhida n'wana Yese."
+      }
+    ]
+  },
+  {
+    "number": 11,
+    "sections": [
+      {
+        "title": "Davhida a vekiwa ku va hosi ya Israele"
+      },
+      {
+        "number": "1",
+        "text": "Vaisraele hinkwavo va ya eka Davhida eHebroni, va fika va ku ka yena: “Vona, hina na wena hi nyama yin'we ni ngati yin'we."
+      },
+      {
+        "number": "2",
+        "text": "Khale loko Sawulo a ha ri hosi ya hina, hi wena a wu fambisa mavuthu ya Israele enyimpini; naswona HOSI Xikwembu xa wena xi ku tshembisile xi ku: ‘Hi wena loyi u nga ta va murisi ni mufambisi wa tiko ra mina ra Israele!’ ”"
+      },
+      {
+        "number": "3",
+        "text": "Kutani vakulukumba hinkwavo va Israele va hlengeletana entsindza eHebroni; kutani Davhida a endla ntwanano na vona kwale Hebroni emahlweni ka HOSI Xikwembu. Kavaloko va n'wi veka ku va hosi ya Israele hi ku n'wi chela mafurha enhlokweni, hilaha HOSI Xikwembu xi vuleke hakona hi nomo wa muprofeta Samiele."
+      },
+      {
+        "title": "Ta Davhida loko a teka muti wa Yerusalema"
+      },
+      {
+        "number": "4",
+        "text": "Kutani Davhida ni masocha ya yena hinkwawo va ya eYerusalema (hileswaku eYebusi), laha khale a ku tshama Vayebusi kona."
+      },
+      {
+        "number": "5",
+        "text": "Vaaki va Yebusi va ku ka Davhida: “Laha kona, u nga ka u nga ku ngheni!” Hambiswiritano, Davhida ú swi kotile ku hlasela khokholo ra Siyoni a ri teka, kutani sweswi ri vuriwa “Muti wa Davhida”."
+      },
+      {
+        "number": "6",
+        "text": "Davhida a a byerile masocha ya yena a ku: “Munhu loyi a nga ta va wo sungula ku dlaya Muyebusi, hi yena loyi a nga ta va murhangeri lonkulu wa mavuthu.” Kutani wanuna loyi a nga sungula ku ya hlasela muti, hi yena Yowabu n'wana Seruya, kutani a va yena murhangeri wa mavuthu."
+      },
+      {
+        "number": "7",
+        "text": "Kutani Davhida a tshama ekhokholweni, hikokwalaho vanhu va ri thya vito ra “Muti wa Davhida”."
+      },
+      {
+        "number": "8",
+        "text": "Davhida a kurisa muti wa Yerusalema matlhelo hinkwawo, ku sukela laha va nge hi le “Milo”, Yowabu yena a lulamisa lomu a ku sele."
+      },
+      {
+        "number": "9",
+        "text": "Matimba ya Davhida a ma ya ma engeteleleka, hikuva HOSI ya matimba hinkwawo a yi ri na yena."
+      },
+      {
+        "title": "Tinhenha ta Davhida"
+      },
+      {
+        "number": "10",
+        "text": "Davhida a a ri ni tinhenha tinharhu letikulu, leti a ti n'wi seketela eku fumeni ka yena; hi tona ti nga n'wi veka ku va hosi, ti ri ni Vaisraele hinkwavo, hilaha HOSI Xikwembu xi boheke hakona ehenhla ka tiko ra vona."
+      },
+      {
+        "number": "11",
+        "text": "Timhaka ta tinhenha ta Davhida hi leti: Yaxobuwama lowa Muhakimoni a a ri yena murhangeri exikarhi ka tinhenha tinharhu letikulu. Siku rin'wana a khoma tlhari ra yena a ya lwa ni vanhu vo ringana 300, a va dlaya xikan'we hinkwavo."
+      },
+      {
+        "number": "12",
+        "text": "Nhenha ya vumbirhi exikarhi ka tinhenha tinharhu letikulu a a ri Eliyazara n'wana Dodo wa le Ahohi."
+      },
+      {
+        "number": "13",
+        "text": "Siku rin'wana yena na Davhida va ya pfuka Vafilista lava a va hlengeletanile le Pasa- Damini, va tilulamisela ku lwa. Kona a ku ri ni nsimu ya maxalana. Vaisraele va tsutsuma hi ku chava Vafilista,"
+      },
+      {
+        "number": "14",
+        "text": "kambe tinhenha letikulu tinharhu ti yima exikarhi ka nsimu ti yi lwela, ti dlaya Vafilista. Hi siku rero HOSI Xikwembu xi nyika Vaisraele matimba yo hlula valala va va heta."
+      },
+      {
+        "number": "15",
+        "text": "Tinhenha letikulu tinharhu, leti humaka eka vuthu ra tinhenha tin'wana ta 30, ti rhelela ti ya eka Davhida ebakweni ra Adulama; ntlawa wa Vafilista a wu govile enkoveni wa Refayimi."
+      },
+      {
+        "number": "16",
+        "text": "Enkarhini wolowo Davhida a a tala ku tshama ekhokholweni ra le Yerusalema, kasi mixaxa ya Vafilista a yi ri eBetlehema."
+      },
+      {
+        "number": "17",
+        "text": "Kutani Davhida a vula hi ku navela a ku: “Mawaku loko un'wana a nga ndzi tisela mati yo nwa yo huma exihlobyeni lexi nga kusuhi ni nyangwa ya Betlehema!”"
+      },
+      {
+        "number": "18",
+        "text": "Hiloko tinhenha letinharhu ti hundza hi ku sindzisa emixaxeni ya Vafilista, ti ya ka mati exihlobyeni lexi nga kusuhi ni nyangwa ya Betlehema, ti vuya na wona ti ta nyika Davhida; kambe Davhida a ala ku nwa mati ya kona, a ma halata a ri karhi a khongela HOSI Xikwembu,"
+      },
+      {
+        "number": "19",
+        "text": "a ku: “Ndzi hlambanya emahlweni ka wena, we Xikwembu xanga, leswaku ndzi nga ka ndzi nga nwi mati lawa, hikuva a swi to fana ni loko ndzi nwa ngati ya vavanuna lava va nga tsetselelangiki vutomi bya vona, va ya eBetlehema!” Davhida a arisa sweswo ku nwa. Leswi, hi swona swi endliweke hi tinhenha letinharhu."
+      },
+      {
+        "number": "20",
+        "text": "Abixayi makwavo wa Yowabu a a ri un'wana wa vafambisi va tinhenha ta 30; siku rin'wana a teka tlhari ra yena, a ya lwa ni vavanuna va 300, a va dlaya. Hi ndlela leyi a va un'wana wa lava dumeke, ehandle ka tinhenha letikulu tinharhu."
+      },
+      {
+        "number": "21",
+        "text": "Abixayi a a dumile ngopfu ku tlula tinhenha ta 30, kutani a vekiwa ku va mufambisi wa tona, kambe ndhuma ya yena, a yi nga fiki eka leya tinhenha letikulu letinharhu."
+      },
+      {
+        "number": "22",
+        "text": "Benaya n'wana Yehoyada wa le Kabisele a a ri un'wana wa tinhenha, munhu wa migingiriko. Hi yena loyi a dlayeke tinhenha timbirhi ta Mowabu to tiveka swinene. Naswona, siku rin'wana loko ku ri ni gamboko, hi yena a nga rhelela a ya exihlobyeni a ya dlaya nghala."
+      },
+      {
+        "number": "23",
+        "text": "Hi yena kambe la dlayeke Muegipta un'wana wo leha 2,5 m. Muegipta loyi a a tamerile tlhari lerikulu, kutani Benaya a rhelela a n'wi yela ni nhonga, a vutla tlhari evokweni ra Muegipta, a n'wi tlhava ha rona."
+      },
+      {
+        "number": "24",
+        "text": "Leswi hi swona swi endliweke hi Benaya n'wana Yehoyada, kutani a va un'wana wa lava dumeke ehandle ka tinhenha letikulu tinharhu."
+      },
+      {
+        "number": "25",
+        "text": "A a dumile ku tlula tinhenha ta 30, kambe ndhuma ya yena a yi nga fiki eka leya tinhenha letikulu tinharhu; kutani Davhida a n'wi veka ku va mufambisi wa varindzi va yena."
+      },
+      {
+        "number": "26",
+        "text": "Asahele makwavo wa Yowabu a a ri un'wana wa tinhenha ta 30; van'wana hi lava: Elihanani n'wana Dodo wa le Betlehema;"
+      },
+      {
+        "number": "27",
+        "text": "Xama na Elika va le Haroda; Helebe wa le Peloni;"
+      },
+      {
+        "number": "28",
+        "text": "Ira n'wana wa Ikexe wa le Tekowa; Abiezere wa le Anatoto;"
+      },
+      {
+        "number": "29",
+        "text": "Sibekayi wa le Huxa; Ilayi wa le Ahohi;"
+      },
+      {
+        "number": "30",
+        "text": "Maharayi wa le Netofa; Helede n'wana Baana wa le Netofa;"
+      },
+      {
+        "number": "31",
+        "text": "Itayi n'wana Ribayi wa le Gibeya, etikweni ra Benjamini; Benaya wa le Piratoni;"
+      },
+      {
+        "number": "32",
+        "text": "Hurayi wa le swinkobyaneni swa Gaaxi; Abiele wa le Araba;"
+      },
+      {
+        "number": "33",
+        "text": "Azimavhete wa le Baharumi; Eliyahaba wa le Xaaliboni;"
+      },
+      {
+        "number": "34",
+        "text": "Haxeme wa le Gizoni; Yonatani n'wana Xage wa le Harari;"
+      },
+      {
+        "number": "35",
+        "text": "Ahiyama n'wana Sakari wa le Harari; Elifala n'wana Uri;"
+      },
+      {
+        "number": "36",
+        "text": "Hefere wa le Mekera; Ahiya wa le Peloni;"
+      },
+      {
+        "number": "37",
+        "text": "Hesiro wa le Karmele; Naarayi n'wana Ezibayi;"
+      },
+      {
+        "number": "38",
+        "text": "Yuwele makwavo wa Natani; Mibihara n'wana Hageri;"
+      },
+      {
+        "number": "39",
+        "text": "Seleke wa le Amoni; Naharayi wa le Beroto, mutameri wa matlhari ya Yowabu n'wana Seruya;"
+      },
+      {
+        "number": "40",
+        "text": "Ira na Garebe va le Yitira;"
+      },
+      {
+        "number": "41",
+        "text": "Uriya lowa Muhiti; Zabada n'wana Ahilayi;"
+      },
+      {
+        "number": "42",
+        "text": "Adina n'wana Xiza, un'wana wa varhangeri va ka Rhuveni, ni masocha ya yena ya 30;"
+      },
+      {
+        "number": "43",
+        "text": "Hanani n'wana Maaka; Yoxafati wa le Mitina;"
+      },
+      {
+        "number": "44",
+        "text": "Uziya wa le Axitaroto; Xama na Yeyiele, vana va Hotamu wa le Arowere;"
+      },
+      {
+        "number": "45",
+        "text": "Yediele n'wana Ximri, ni makwavo wa yena Yoha wa le Tisi;"
+      },
+      {
+        "number": "46",
+        "text": "Eliele wa le Mahavha; Yeribayi na Yoxavhiya vana va Elinaama, na Yitima wa le Mowabu;"
+      },
+      {
+        "number": "47",
+        "text": "Eliele na Obede, na Yaasiele wa le Soba."
+      }
+    ]
+  },
+  {
+    "number": 12,
+    "sections": [
+      {
+        "title": "Vaseketeri va Davhida loko a ri eSikilaga"
+      },
+      {
+        "number": "1",
+        "text": "Enkarhini lowu Davhida a nga koti ku famba-famba hi ku chava Sawulo n'wana Kixi, ku vile ni tinhenha leti ti nga ya eka yena loko a ri eSikilaga, ku ya n'wi pfuna ku lwa nyimpi."
+      },
+      {
+        "number": "2",
+        "text": "Vavanuna lava a va ri va ka Benjamini, maxaka ya Sawulo; a va tiva ku copa hi miseve ni ku hoxa maribye hi swipelupelu, va tirhisa voko ra xinene kumbe ra ximatsi."
+      },
+      {
+        "number": "3",
+        "text": "Vanhu va kona hi lava: Murhangeri a a ri Ahiezere n'wana Xema wa le Gibeya; ku landza makwavo wa yena Yowasi; na Yeziele na Pelete vana va Azimavhete; na Beraka, na Yehu wa le Anatoto;"
+      },
+      {
+        "number": "4",
+        "text": "na Iximaya wa le Gibiyoni, un'wana wa varhangeri va tinhenha ta 30; na Yeremiya, na Yahaziele, na Yohanani, na Yozabada wa le Gedera;"
+      },
+      {
+        "number": "5",
+        "text": "na Eluzayi, na Yerimoto, na Beyaliya, na Xemariya, na Xefatiya wa le Harufi;"
+      },
+      {
+        "number": "6",
+        "text": "na Elikana, na Yixiya, na Azarele, na Yowezere, na Yaxobuwama, va nga vona va ka Kora;"
+      },
+      {
+        "number": "7",
+        "text": "na Yowela na Zebadiya vana va Yerohama wa le Gedori."
+      },
+      {
+        "number": "8",
+        "text": "Loko Davhida a a ri ekhokholweni ra le mananga, van'wana va ka Gadi va tihlanganisile na yena; a va ri tinhenha leti tivaka ku lwa nyimpi, va tamerile switlhangu ni matlhari, va chavisa kukota tinghala, va ri ni rivilo ku fana ni timbavala ta le tintshaveni. 9-13Hinkwavo a va ri 11; mavito ya vona hi lawa: Ezere a a ri murhangeri, a landziwa hi Obadiya, na Eliyabu, na Miximana, na Yeremiya, na Atayi, na Eliele, na Yohanani, na Elizabada, na Yeremiya lon'wana, na Maki- Banayi. 14Va ka Gadi lava a va ri vafambisi va mavuthu, van'wana va rhangela masocha ya 100, van'wana va rhangela masocha ya 1 000. 15Vavanuna lava hi vona va nga pela nambu wa Yordani loko wu tele ngopfu enkarhini wa timpfula, va ya hlasela valala etimbaleni, va va hangalasela evuxeni ni le vupeladyambu. 16Van'wana va ka Benjamini ni va ka Yuda, na vona va yile eka Davhida loko a ri ekhokholweni. 17Kutani Davhida a va hlanganisa a ku: “Loko mi ri ni moya lowunene mi tela ku ta ndzi pfuna, hi ta twanana swinene. Kambe loko mi tile ku ta ndzi xenga, mi ndzi nyiketa eka valala va mina hambiloko ndzi nga onhanga nchumu, Xikwembu xa vatata wa hina xi ta mi vona, xi mi ba!” 18Hiloko Amasayi, un'wana wa varhangeri va tinhenha ta 30, a ngheniwa hi Moya, kutani a ku: “We Davhida, hi vanhu va wena, hi yima na wena, we n'wana Yese. Ku rhula a ku ve etikweni ra wena, ni ka hinkwavo lava va ku seketelaka, hikuva Xikwembu xa wena xa ku pfuna!” Kutani Davhida a va amukela, a va endla varhangeri va mavuthu ya yena. 19Van'wana va ka Manase va tinyiketile eka Davhida loko a ta ni Vafilista ku ta lwa na Sawulo. (Ntiyiso wa kona hileswaku Davhida a nga va pfunanga Vafilista, hikuva tihosi ta vona a ti nga n'wi tshembi, ti hatla ti n'wi hlongola, ti vula leswaku a nga va dlayisa hi ku tlhelela eka n'wini wa yena Sawulo.) 20Enkarhini lowu Davhida a yeke le Sikilaga, va ka Manase lava nga tinyiketa eka yena hi lava: Adina, na Yozabada, na Yediele, na Mikaele, na Yozabada lon'wana, na Elihu, na Silitayi; un'wana ni un'wana wa vona a a ri murhangeri wa mavuthu ya ka Manase, vuthu rin'we ri ri ni masocha ya 1 000. 21Leswi a va ri tinhenha letikulu ni varhangeri va mavuthu, va pfunile Davhida, kutani yena a va veka ku va tindhuna ta masocha ya yena. 22Siku rin'wana ni rin'wana, a ku ri ni vavanuna lava yaka eka Davhida ku ya n'wi pfuna, ku kondza a va ni masocha layo tala ngopfu."
+      },
+      {
+        "title": "Vaseketeri va Davhida loko a ri le Hebroni"
+      }
+    ]
+  },
+  {
+    "number": 13,
+    "sections": [
+      {
+        "title": "Ta Davhida loko a ya teka Areka"
+      },
+      {
+        "number": "1",
+        "text": "Davhida a vitana vafambisi hinkwavo va mavuthu, ti nga tindhuna ta masocha ya 1 000 ni ta masocha ya 100, a tsundzuxana na vona."
+      },
+      {
+        "number": "2",
+        "text": "Kutani a hlengeleta Vaisraele hinkwavo, a ku ka vona: “Loko mi nkhensa ni loko HOSI Xikwembu xi nga hi pfulela tindlela, a hi ta vitana va ka hina hinkwavo lava nga sala etindhawini tin'wana ta tiko ra Israele, hi vitana ni vaprista ni Valevhi lava akeke emitini leyi nga ni madyelo ya swifuwo, kutani hinkwavo va ta, va ta hlangana na hina haleno."
+      },
+      {
+        "number": "3",
+        "text": "Hi ni makungu ya ku landza Areka ya Xikwembu xa hina hi vuya na yona, hikuva enkarhini wa ku fuma ka Sawulo hi yi tshikile hi nga yi hlayisi.”"
+      },
+      {
+        "number": "4",
+        "text": "Nhlengeletano yi nkhensa mhaka yoleyo, hikuva vanhu hinkwavo a va yi vona yi twala swinene."
+      },
+      {
+        "number": "5",
+        "text": "Hiloko Davhida a hlengeleta Vaisraele hinkwavo, ku sukela endzilekaneni wa Egipta edzongeni ku ya fika exiphandzeni xa Hamata en'walungwini, leswaku va ya teka Areka ya Xikwembu eKiriyata-Yeyarimi."
+      },
+      {
+        "number": "6",
+        "text": "Kutani Davhida ni vavanuna hinkwavo va Israele va tlhandlukela eBaala, wu nga muti wa Kiriyata-Yeyarimi etikweni ra va ka Yuda, va ya teka Areka ya Xikwembu va vuya na yona. Hi yona Areka leyi thyiweke vito ra HOSI, Xikwembu lexi tshamaka exiluvelweni ehenhla ka tikerubu."
+      },
+      {
+        "number": "7",
+        "text": "Kutani va tlakula Areka leyi ya Xikwembu, va huma na yona endlwini ya Abinadaba va yi veka ehenhla ka golonyi leyintshwa, Uza na Ahiyo va va vona lava fambisaka golonyi ya kona."
+      },
+      {
+        "number": "8",
+        "text": "Davhida ni Vaisraele hinkwavo va cina hi ku tsaka emahlweni ka Xikwembu va nga titsetseleri, va ri karhi va yimbelela, va chaya switende ni tiharipa ni swingomana, va bananisa swiphambati swa nsimbhi, va chaya ni tinanga."
+      },
+      {
+        "number": "9",
+        "text": "Kambe loko va fika exivuyeni xa Kidoni, tihavi ti khuguka ti lava ku wisa Areka, kutani Uza a hatla a yi khoma."
+      },
+      {
+        "number": "10",
+        "text": "Hiloko HOSI Xikwembu xi hlundzukela Uza xi n'wi ba a wela hansi, hikuva a a khomile Areka, kutani a fela kwalaho emahlweni ka Xikwembu."
+      },
+      {
+        "number": "11",
+        "text": "Davhida a khunguvanyeka ngopfu loko a vona hilaha HOSI Xikwembu xi hlundzukeleke Uza hakona, xi n'wi ba. Kutani ndhawu ya kona ni namuntlha ya ha vuriwa Perese-Uza (hileswaku: “Ku-hlundzukeriwa-ka- Uza”)."
+      },
+      {
+        "number": "12",
+        "text": "Kutani hi siku rero Davhida a khomiwa hi ku chava, a chava Xikwembu a ku: “Xana ndzi nga swi kotisa ku yini ku amukela Areka ya Xikwembu ekaya ka mina?”"
+      },
+      {
+        "number": "13",
+        "text": "Kutani Davhida a tshika makungu ya ku nghenisa Areka emutini wa yena. A yi hambukisa a ya yi veka emutini wa Obede-Edomu wa le Gati,"
+      },
+      {
+        "number": "14",
+        "text": "kutani Areka ya Xikwembu yi tshama emutini wa Obede-Edomu tin'hweti tinharhu; kutani HOSI Xikwembu xi katekisa Obede-Edomu ni va ndyangu wa yena, kun'we ni hinkwaswo leswi a a ri na swona."
+      }
+    ]
+  },
+  {
+    "number": 14,
+    "sections": [
+      {
+        "title": "Ta Davhida eYerusalema"
+      },
+      {
+        "number": "1",
+        "text": "Hiramu hosi ya le Tiri a rhumela vayimeri va yena eka Davhida, va ri ni timhandze ta murhi wa kedari; a rhuma ni vatirhi lava tivaka ku vatla maribye ni timhandze leswaku va ta akela Davhida eyindlu ha swona."
+      },
+      {
+        "number": "2",
+        "text": "Kutani Davhida a swi vona leswaku HOSI Xikwembu xi tiyisile vuhosi bya yena ehenhla ka Vaisraele, ni leswaku xi kurisile mfumo wa yena hikwalaho ka vona Vaisraele vanhu va xona."
+      },
+      {
+        "number": "3",
+        "text": "Loko a fikile eYerusalema, Davhida a teka vasati van'wana, kutani a veleka vana van'wana va xinuna ni va xisati."
+      },
+      {
+        "number": "4",
+        "text": "Vana va Davhida lava nga velekiwa eYerusalema hi lava: Xamuwa, na Xobabu, na Natani, na Solomoni,"
+      },
+      {
+        "number": "5",
+        "text": "na Yibehari, na Elixuwa, na Elipalete,"
+      },
+      {
+        "number": "6",
+        "text": "na Noga, na Nefege, na Yafiya,"
+      },
+      {
+        "number": "7",
+        "text": "na Elixama, na Beliyada, na Elifalete."
+      },
+      {
+        "title": "Ta Davhida loko a hlula Vafilista"
+      },
+      {
+        "number": "8",
+        "text": "Vafilista va twa leswaku Davhida ú cheriwile mafurha enhlokweni leswaku a va hosi ya Israele; hiloko va huma nyimpi hinkwavo, va famba va n'wi hlota. Loko Davhida a twa mhaka leyi, a huma a ya lwa na vona."
+      },
+      {
+        "number": "9",
+        "text": "Vafilista a va fikile va hlasela Vaisraele enkoveni wa Refayimi."
+      },
+      {
+        "number": "10",
+        "text": "Kutani Davhida a vutisa timhaka eka Xikwembu, a ku: “Leswi ndzi humaka ndzi ya lwa ni Vafilista, xana u ta va nyiketa emavokweni ya mina xana?” HOSI Xikwembu xi hlamula xi ku: “Yana, hikuva ndzi ta va nyiketa emavokweni ya wena.”"
+      },
+      {
+        "number": "11",
+        "text": "Hiloko Davhida a famba a ya lwa ni Vafilista eBaala- Perasini, a va hlulela kona, kutani a ku: “Xikwembu xi fayile valala emahlweni ka mina, xi va hangalasa tanihi ndhambi ya mati!” Hikokwalaho ndhawu yoleyo yi thyiwa vito ra Baala-Perasini (hileswaku “N'wini-wa-ku-faya”)."
+      },
+      {
+        "number": "12",
+        "text": "Vafilista va tsutsuma va siya swikwembu swa vona leswi vatliweke, kutani Davhida a lerisa leswaku swikwembu leswi swi hisiwa."
+      },
+      {
+        "number": "13",
+        "text": "Vafilista va tlhela va huma nyimpi va hlasela Vaisraele enkoveni wa Refayimi."
+      },
+      {
+        "number": "14",
+        "text": "Davhida a engeta a vutisa timhaka eka Xikwembu, kambe xona xi hlamula xi ku: “U nga va kongomi kunene, kambe keketlela u ya ta hi le ndzhaku ka vona, laha ku langutanaka ni mirhi ya ‘mabaka’."
+      },
+      {
+        "number": "15",
+        "text": "Kutani loko u twa mpfumawulo wo fana ni swigingi swa vanhu ehenhla ka mirhi leyi ya ‘mabaka’, tilulamise, hikuva mina Xikwembu ndzi ta va ndzi ku rhangele emahlweni ku ya hlasela mavuthu ya Vafilista.”"
+      },
+      {
+        "number": "16",
+        "text": "Davhida a endla hilaha Xikwembu xi n'wi leriseke hakona, kutani Vaisraele va hlula Vafilista, ku sukela eGibiyoni ku ya fika eGezere."
+      },
+      {
+        "number": "17",
+        "text": "Ndhuma ya Davhida yi twala hinkwako, kutani HOSI Xikwembu xi endla leswaku matiko hinkwawo ma n'wi chava."
+      }
+    ]
+  },
+  {
+    "number": 15,
+    "sections": [
+      {
+        "title": "Ta Areka loko yi tisiwa eYerusalema"
+      },
+      {
+        "number": "1",
+        "text": "Davhida a tiakela tindlu emutini lowu thyiweke vito ra yena, a lulamisa ni ndhawu ya ku veka eka yona Areka ya Xikwembu, a yi dzimela ni ntsonga."
+      },
+      {
+        "number": "2",
+        "text": "Kutani Davhida a ku: “Areka ya Xikwembu a yi nga rhwariwi hi vanhu van'wana loko va nga ri Valevhi ntsena, hikuva HOSI Xikwembu xi hlawurile vona ku rhwala Areka ya xona, va tlhela va xi tirhela hilaha ku nga heriki.”"
+      },
+      {
+        "number": "3",
+        "text": "Kutani Davhida a hlengeleta Vaisraele hinkwavo eYerusalema leswaku va heleketa Areka ya HOSI endhawini leyi yi nga lunghiseriwa yona."
+      },
+      {
+        "number": "4",
+        "text": "Davhida a hlengeleta vaprista va ka Aroni, a vitana ni Valevhi lava:"
+      },
+      {
+        "number": "5",
+        "text": "Exikarhi ka va ka Kohata, ku huma Yuriele murhangeri, a ta ni varikwavo va 120."
+      },
+      {
+        "number": "6",
+        "text": "Exikarhi ka va ka Merari, ku huma Asaya murhangeri, a ta ni varikwavo va 220."
+      },
+      {
+        "number": "7",
+        "text": "Exikarhi ka va ka Gerixomu, ku huma Yuwele murhangeri, a ta ni varikwavo va 130."
+      },
+      {
+        "number": "8",
+        "text": "Exikarhi ka va ka Elisafani, ku huma Xemaya murhangeri, a ta ni varikwavo va 200."
+      },
+      {
+        "number": "9",
+        "text": "Exikarhi ka va ka Hebroni, ku huma Eliele, a ta ni varikwavo va 80."
+      },
+      {
+        "number": "10",
+        "text": "Exikarhi ka va ka Uziele, ku huma Aminadaba murhangeri, a ta ni varikwavo va 112."
+      },
+      {
+        "number": "11",
+        "text": "Kutani Davhida a vitana vaprista Sadoki na Abiyatara, a vitana ni Valevhi lava: Yuriele, na Asaya, na Yuwele, na Xemaya, na Eliele, na Aminadaba."
+      },
+      {
+        "number": "12",
+        "text": "Kutani a ku ka vona: “Hi n'wina tinhloko ta miti ya va ka Levhi: Tibasiseni n'wina ni varikwenu, leswaku mi ta kota ku tisa Areka ya HOSI Xikwembu xa Israele endhawini ya yona leyi ndzi yi lungiseke."
+      },
+      {
+        "number": "13",
+        "text": "Enkarhini lowu hundzeke a yi rhwariwanga hi n'wina, hikokwalaho HOSI Xikwembu xa hina xi hi hlundzukerile xi hi ba, hikuva a yi hlayisiwanga hi ndlela leyi xi hi leriseke ku yi hlayisa ha yona.”"
+      },
+      {
+        "number": "14",
+        "text": "Kutani vaprista ni Valevhi va tibasisa, leswaku va ta kota ku ya teka Areka ya HOSI Xikwembu xa Israele."
+      },
+      {
+        "number": "15",
+        "text": "Kutani Valevhi va rhwala Areka ya Xikwembu hi timhandze, va ti tlhandleka emakatleni, va endla leswi HOSI Xikwembu xi va leriseke swona hi nomo wa Muxe."
+      },
+      {
+        "number": "16",
+        "text": "Davhida a lerisa lava fambisaka Valevhi leswaku va hlawula van'wana exikarhi ka vona va va vayimbeleri, va ri karhi va chaya swichaya-chayani swo fana ni tiharipa, ni switende, ni swiphambati swa nsimbhi, va ba huwa ya ntsako."
+      },
+      {
+        "number": "17",
+        "text": "Kutani Valevhi va hlawula Hemani n'wana Yuwele, ni warikwavo Asafa n'wana Berekiya. Exikarhi ka va ka Merari, va hlawula warikwavo Etani n'wana Kuxaya."
+      },
+      {
+        "number": "18",
+        "text": "Va hlawula ni van'wana ku va seketela, va nga lava: Zakariya, na Yaaziele, na Xemiramoto, na Yeyiele, na Uni, na Eliyabu, na Benaya, na Maaseya, na Matitiya, na Elifale, na Mikineya, ni varindzi va tinyangwa va nga va Obede-Edomu na Yeyiele."
+      },
+      {
+        "number": "19",
+        "text": "Hemani, na Asafa, na Etani a va yimbelela va ri karhi va bananisa swiphambati swa nsimbhi."
+      },
+      {
+        "number": "20",
+        "text": "Zakariya, na Yaaziele, na Xemiramoto, na Yeyiele, na Uni, na Eliyabu, na Maaseya, na Benaya, a va chaya tiharipa, va yimbelelela ehenhla."
+      },
+      {
+        "number": "21",
+        "text": "Kasi Matitiya, na Elifala, na Mikineya, na Obede-Edomu, na Yeyiele, na Azaziya, a va yimbelelela ehansi va ri karhi va chaya tiharipa ta tingoti ta 8."
+      },
+      {
+        "number": "22",
+        "text": "Muyimbelerisi wa Valevhi a a ri Kenayiya, hikuva a a ri nsini a twisisa swa vuyimbeleri."
+      },
+      {
+        "number": "23",
+        "text": "Berekiya na Elikana a va rindza laha Areka yi vekiweke kona."
+      },
+      {
+        "number": "24",
+        "text": "Lava a va ba tinanga emahlweni ka Areka ya Xikwembu a va ri vaprista lava: Xebaniya, na Yoxafati, na Netanele, na Amasayi, na Zakariya, na Benaya, na Eliezere; Obede-Edomu na Yehiya vona a va rindza laha Areka yi vekiweke kona."
+      },
+      {
+        "number": "25",
+        "text": "Kutani Davhida ni vakulukumba va Israele ni tindhuna ta mavuthu ya masocha ya 1 000, va ya ku ya rhwala Areka ya Ntwanano wa HOSI, va yi humesa endlwini ya Obede-Edomu va tsakile."
+      },
+      {
+        "number": "26",
+        "text": "Kutani va humesa magandzelo hi tinkuzi ta 7 ni tinyimpfu ta makhuna ta 7, va kombela leswaku HOSI Xikwembu xi pfuna Valevhi eku rhwaleni ra Areka ya Ntwanano."
+      },
+      {
+        "number": "27",
+        "text": "Davhida ni Valevhi hinkwavo lava a va rhwala Areka, ni vayimbeleri, ni muyimbelerisi Kenaniya, a va ambarile swiambalo swa ntsembyani lowo saseka, Davhida yena a tlhandlekile nceka wa ntsembyani lowu vuriwaka “efodi”."
+      },
+      {
+        "number": "28",
+        "text": "Kutani Vaisraele hinkwavo va heleketa Areka ya Ntwanano va ri karhi va yimbelela, va ba timhalamhala ni tinanga, va bananisa swiphambati swa nsimbhi, va chaya tiharipa ni switende."
+      },
+      {
+        "number": "29",
+        "text": "Loko Areka ya Ntwanano ya HOSI Xikwembu yi nghena emutini wa Davhida, Mikala N'wa- Sawulo a hlometela hi le fasitereni, a vona hosi Davhida ehansi a ri karhi a tlula-tlula a cina, kutani Mikala a n'wi sola hi mbilu."
+      }
+    ]
+  },
+  {
+    "number": 16,
+    "sections": [
+      {
+        "number": "1",
+        "text": "Va fika ni Areka ya Xikwembu, va yi tikirheta entsongeni lowu Davhida a a wu dzimele ku yi veka kona, kutani va humesela Xikwembu emagandzelo lama hisiwaka ni ya xinakulobye."
+      },
+      {
+        "number": "2",
+        "text": "Loko Davhida a hetile ku humesa magandzelo lawa, a kombelela tiko hinkwaro eminkateko ya HOSI Xikwembu."
+      },
+      {
+        "number": "3",
+        "text": "Kutani a phamela nhlengeletano hinkwayo ya Vaisraele, va ri vavanuna ni vavasati, un'wana ni un'wana a kuma xinkwa xin'we, a tsemeriwa nyama, a kuma ni ximbhundzwa xa mihandzu ya vhinya leyi omisiweke."
+      },
+      {
+        "number": "4",
+        "text": "Kutani Davhida a hlawula van'wana exikarhi ka Valevhi leswaku va tirhela HOSI Xikwembu xa Israele, hi ku xi khongela ni ku xi tlangela ni ku xi twarisa, va ri emahlweni ka Areka ya xona."
+      },
+      {
+        "number": "5",
+        "text": "Murhangeri wa vona a a ri Asafa, a seketeriwa hi Zakariya; lavan'wana a va ri Yaaziele, na Xemiramoto, na Yehiele, na Matitiya, na Eliyabu, na Benaya, na Obede-Edomu, na Yeyiele; a va chaya tiharipa ni switende, Asafa yena a ri karhi a bananisa swiphambati swa nsimbhi."
+      },
+      {
+        "number": "6",
+        "text": "Davhida a veka ni vaprista vambirhi Benaya na Yahaziele, lava ntirho wa vona a wu ri wa ku ba mhalamhala masiku hinkwawo emahlweni ka Areka ya Ntwanano wa Xikwembu."
+      },
+      {
+        "number": "7",
+        "text": "Siku leri Davhida a tiseke Areka eYerusalema, hi rona leri Asafa ni vanakulobye va sunguleke ha rona ntirho wa vona wa ku tlangela HOSI Xikwembu hi tinsimu."
+      },
+      {
+        "title": "Risimu ra ku tlangela Xikwembu"
+      },
+      {
+        "number": "8",
+        "text": "Tlangelani HOSI, mi khongela yona, byelani matiko leswi yi swi endleke."
+      },
+      {
+        "number": "9",
+        "text": "Yimbelelani risimu mi dzunisa yona, twarisani mintirho ya yona hinkwayo leyo hlamarisa."
+      },
+      {
+        "number": "10",
+        "text": "Vito ra yona lero hlawuleka, ri dzuniseni; n'wina mi tsakelaka HOSI, tsakani hi mbilu hinkwayo."
+      },
+      {
+        "number": "11",
+        "text": "Lavani HOSI ni matimba ya yona, minkarhi hinkwayo, tsakelani vukona bya yona."
+      },
+      {
+        "number": "12",
+        "text": "Anakanyani mintirho ya yona leyo hlamarisa, ni hilaha ku lerisa ka yona ku mi lamuleleke hakona."
+      },
+      {
+        "number": "13",
+        "text": "Ndzi vula n'wina vatukulu va Abrahama nandza wa HOSI, n'wina va ka Yakobo mi hlawuriweke hi yona."
+      },
+      {
+        "number": "14",
+        "text": "HOSI hi yona yi nga Xikwembu xa hina, ku fuma ka xona ku eneta misava hinkwayo."
+      },
+      {
+        "number": "15",
+        "text": "Minkarhi hinkwayo xi hlayisa ntwanano wa xona, A xi rivali marito lawa xi ma vuleke, lama nga ta tirha malembe ya madzana-dzana."
+      },
+      {
+        "number": "16",
+        "text": "Xi anakanya hilaha xi tiboheke hakona eka Abrahama, ni leswi xi swi tshembiseke Isaka."
+      },
+      {
+        "number": "17",
+        "text": "Xi swi tiyisile swi va nawu eka va ka Yakobo, ni ntwanano lowu nga heriki eka vona Vaisraele."
+      },
+      {
+        "number": "18",
+        "text": "Kutani xi tibohile xi ku: “Ndzi ta mi nyika tiko ra Kanana, ndzi mi avela rona ri va ra n'wina.”"
+      },
+      {
+        "number": "19",
+        "text": "Enkarhini lowu, Vaisraele a va ha ri vatsongo, a va nga tivikani, naswona a va ha ri valuveri,"
+      },
+      {
+        "number": "20",
+        "text": "va ha tsendzeleka ematikweni, va suka eka mfumo wun'wana, va ya eka wun'wana."
+      },
+      {
+        "number": "21",
+        "text": "Kambe Xikwembu a xi pfumelelanga munhu ni un'we ku va xanisa, xi tshinyile ni tihosi hikwalaho ka vona,"
+      },
+      {
+        "number": "22",
+        "text": "xi ku: “Mi nga tshuki mi khumba vahlawuriwa va mina, vaprofeta va mina, mi nga tshuki mi va karhata!”"
+      },
+      {
+        "number": "23",
+        "text": "Yimbelelani mi dzunisa HOSI Xikwembu, n'wina vanhu va misava hinkwayo siku rin'wana ni rin'wana, vulani leswaku Xikwembu i muponisi."
+      },
+      {
+        "number": "24",
+        "text": "Hlayelani vanhu hinkwavo ku dzuneka ka HOSI, matiko hinkwawo a ma tivisiwe mintirho ya yona leyo hlamarisa."
+      },
+      {
+        "number": "25",
+        "text": "HOSI Xikwembu i xikulu, xi dzuneka ngopfu, xi fanele ku chaviwa ku tlula swikwembu swin'wana hinkwaswo."
+      },
+      {
+        "number": "26",
+        "text": "Swikwembu hinkwaswo swa vamatiko swo va swifaniso ntsena, kasi HOSI Xikwembu hi xona xi tumbuluxeke matilo."
+      },
+      {
+        "number": "27",
+        "text": "Ku dzuneka ni vukulukumba swi le ka xona, laha xi nga kona, ku ni ntamu ni ku tsaka."
+      },
+      {
+        "number": "28",
+        "text": "N'wina vamatiko, dzunisani HOSI Xikwembu, tlangelani matimba ya xona."
+      },
+      {
+        "number": "29",
+        "text": "Xi twariseni mi dzunisa vito ra xona, tanani emahlweni ka xona mi ri ni swa magandzelo. Korhamani emahlweni ka xona loko xi humelela eku kwetsimeni ka xona."
+      },
+      {
+        "number": "30",
+        "text": "N'wina vanhu va misava hinkwayo, xi kombeni xichavo, hikuva misava yi tiyile, a yi ninginiki."
+      },
+      {
+        "number": "31",
+        "text": "Matilo a ma tsake, misava a yi be nkulungwana, a ku vuriwe ematikweni leswaku HOSI Xikwembu xa fuma."
+      },
+      {
+        "number": "32",
+        "text": "Lwandle a ri pfume ni hinkwaswo leswi nga ka rona; masimu ni hinkwaswo leswi milaka eka wona, a swi tsake;"
+      },
+      {
+        "number": "33",
+        "text": "mirhi hinkwayo a yi yimbelele hi ku tsaka, yi twarisa HOSI Xikwembu, hikuva xa ta ku ta avanyisa misava."
+      },
+      {
+        "number": "34",
+        "text": "Tlangelani HOSI, hikuva yi ni vunene, rirhandzu ra yona hi leri nga heriki."
+      },
+      {
+        "number": "35",
+        "text": "Vulani mi ku: “Hi ponise, wena Xikwembu muponisi wa hina; hi kutsule, u hi hlengeleta hi huma exikarhi ka vamatiko, kutani hi ta tlangela vito ra wena lero hlawuleka, hi tsaka hi ri karhi hi ku dzunisa."
+      },
+      {
+        "number": "36",
+        "text": "A ku nkhensiwe HOSI Xikwembu xa Israele, sweswi ni hilaha ku nga heriki!” Kutani Vaisraele hinkwavo va hlamula va ku: “Amen, a ku dzunisiwe HOSI!”"
+      },
+      {
+        "title": "Magandzelelo eYerusalema ni le Gibiyoni"
+      },
+      {
+        "number": "37",
+        "text": "Kutani Davhida a veka Asafa ni Valevhi-kulobye entirhweni wa ku hlayisa Areka ya Ntwanano wa HOSI Xikwembu, a va lerisa ku tirhela Xikwembu kona, va hetisa tifanelo ta vona ta siku rin'wana ni rin'wana."
+      },
+      {
+        "number": "38",
+        "text": "Davhida a veka na Obede-Edomu ni varikwavo va 68 entirhweni wolowo, kutani a veka Obede-Edomu lon'wana, yena n'wana Yedutuni, swin'we na Hosa, leswaku va va varindzi va tinyangwa."
+      },
+      {
+        "number": "39",
+        "text": "Kutani Davhida a veka muprista Sadoki ni vaprista-kulobye, leswaku va hlayisa Ntsonga wa HOSI Xikwembu exitsungeni lexo hlawuleka xa le Gibiyoni,"
+      },
+      {
+        "number": "40",
+        "text": "a va lerisa ku humesa alitarini magandzelo ya siku rin'wana ni rin'wana loko ri xa ni loko ri pela, va humesela HOSI Xikwembu hilaha xi leriseke Vaisraele hakona ebukwini ya Nawu."
+      },
+      {
+        "number": "41",
+        "text": "Vaseketeri va vona a va ri Hemani na Yedutuni, ni vayimbeleri van'wana lava a va hlawuriwile ku twarisa HOSI Xikwembu hi tinsimu, hikwalaho ka rirhandzu ra xona leri nga heriki."
+      },
+      {
+        "number": "42",
+        "text": "Ntirho wa Hemani na Yedutuni a wu ri wa ku hlayisa swichaya-chayani swo kota timhalamhala ni swiphambati, leswi a swi tirhisiwa loko ku yimbeleriwa tinsimu to dzunisa Xikwembu. Naswona va ka Yedutuni a va ri varindzi va tinyangwa."
+      },
+      {
+        "number": "43",
+        "text": "Kutani Vaisraele va hangalaka hinkwavo va ya emakaya. Davhida na yena a muka, a ya pfuxela ni vandyangu wa yena."
+      }
+    ]
+  },
+  {
+    "number": 17,
+    "sections": [
+      {
+        "title": "Muprofeta Natani a tivisa Davhida makungu ya Xikwembu"
+      },
+      {
+        "number": "1",
+        "text": "Loko Davhida a tshamisekile emutini wa yena, a byela muprofeta Natani, a ku: “Vona, sweswi ndzi tshama endlwini yo akiwa hi timhandze to saseka ta kedari, kasi Areka ya Ntwanano wa HOSI yona yo va entsongeni!”"
+      },
+      {
+        "number": "2",
+        "text": "Kutani Natani a hlamula Davhida a ku: “Hiswona, endla hinkwaswo leswi mbilu ya wena yi ku byelaka swona, hikuva Xikwembu xi na wena.”"
+      },
+      {
+        "number": "3",
+        "text": "Kambe hi vusiku byebyo, HOSI Xikwembu xi vulavula na Natani, xi ku:"
+      },
+      {
+        "number": "4",
+        "text": "“Famba u ya byela nandza wa mina Davhida leswaku mina HOSI Xikwembu ndzi ri, a hi yena loyi a nga ta ndzi akela yindlu yo tshama eka yona."
+      },
+      {
+        "number": "5",
+        "text": "Hi mpfhuka ndzi humesa Vaisraele etikweni ra Egipta, a ndzi si tshama endlwini ku fikela namuntlha; ndzi rhendzelekile na vona etindhawini to hambana- hambana, ndzi ri karhi ndzi tshama entsongeni."
+      },
+      {
+        "number": "6",
+        "text": "Hinkwako lomu ndzi famba-fambeke kona ni Vaisraele hinkwavo, a ndzi vutisanga ni un'we wa vafambisi lava a ndzi va vekile ku risa tiko ra mina, leswaku va endlele yini ku ka va nga ndzi akeli yindlu ya kedari."
+      },
+      {
+        "number": "7",
+        "text": "Sweswi u ta byela nandza wa mina Davhida leswaku mina HOSI ya matimba hinkwawo ndzi ri: ‘Ndzi ku hlawurile, ndzi ku susa eku riseni, u tshika ku landzelelana ni tinyimpfu leswaku u ta va mufambisi wa vanhu va mina va Israele."
+      },
+      {
+        "number": "8",
+        "text": "Hinkwako lomu u yeke kona, ndzi vile na wena; ndzi herisile valala va wena matlhelo hinkwawo. Kutani sweswi ndzi ta kurisa vito ra wena, ndzi ku endla un'wana wa vanhu lava dumeke emisaveni."
+      },
+      {
+        "number": "9",
+        "text": "Ndzi ta lavela vanhu va mina va Israele evutshamo, laha ndzi nga ta va simeka kona, leswaku va tshama endhawini leyi yi nga ya vona ya xiviri. Kona a va nga karhatiwi hi munhu, naswona a va nga ha hlaseriwi hi vanhu va nsele lava a va hamba va va xanisa,"
+      },
+      {
+        "number": "10",
+        "text": "ku sukela eminkarhini ya vaavanyisi lava a ndzi va vekile ku lamulela vanhu va mina va Israele. Wena Davhida, ndzi ta ku hlulela valala va wena hinkwavo. Tlhandlakambirhi, mina HOSI ndza ku tshembisa leswaku ndzi ta ku nyika vatukulu."
+      },
+      {
+        "number": "11",
+        "text": "Loko masiku ya wena ya ku hanya ma ta va ma herile, ni loko u ta va u tietlelele ni vakokwa wa wena, ndzi ta hlawula endyangwini wa wena n'wana wa wena wa xiviri a va hosi, ndzi katekisa mfumo wa yena."
+      },
+      {
+        "number": "12",
+        "text": "Hi yena loyi a nga ta ndzi akela yindlu, kutani ndzi ta katekisa mfumo wa yena hilaha ku nga heriki."
+      },
+      {
+        "number": "13",
+        "text": "Mina ndzi ta va tatana eka yena, yena a va n'wana eka mina; ndzi nga ka ndzi nga tshiki ku n'wi rhandza, ku fana ni leswi ndzi nga tshika ku rhandza loyi a nga ku rhangela evuhosini."
+      },
+      {
+        "number": "14",
+        "text": "Ndzi ta n'wi nyika vuhosi ehenhla ka vanhu va mina, a fuma tiko ra mina hilaha ku nga heriki; vuhosi bya yena a byi nga vi na makumu.’ ”"
+      },
+      {
+        "number": "15",
+        "text": "Kutani Natani a ya, a ya hlayela Davhida marito lawa hinkwawo, hilaha a hlavuteriweke wona hakona."
+      },
+      {
+        "title": "Xikhongelo xa Davhida xo nkhensa makungu ya Xikwembu"
+      },
+      {
+        "number": "16",
+        "text": "Kutani hosi Davhida a ya nghena entsongeni wa HOSI Xikwembu a tshama ehansi, a khongela a ku: “We HOSI Xikwembu, a ndzi munhu wa nchumu, naswona ndyangu wa mina a wu tivikani, kambe u ndzi fikisile eka xiyimo lexi ndzi nga eka xona sweswi."
+      },
+      {
+        "number": "17",
+        "text": "Hambiswiritano, we Xikwembu, mhaka leyi u yi vonile yi ri leyitsongo u tlhela u ndzi hlamusela ta vatukulu va mina nandza wa wena, va minkarhi leyi taka, kutani u ndzi vona ndzi ri munhu wa xiyimo xa le henhla, we HOSI Xikwembu."
+      },
+      {
+        "number": "18",
+        "text": "Xana mina Davhida ndzi nga vula yini hi mafundzha lawa u ndzi endleleke wona, hikuva wa ndzi tiva mina nandza wa wena."
+      },
+      {
+        "number": "19",
+        "text": "Hikwalaho ka makungu ya wena we HOSI, u ndzi nyikile vukulu lebyi, mina nandza wa wena, u tlhela u ndzi tivisa ni timhaka letikulukumba."
+      },
+      {
+        "number": "20",
+        "text": "Ku hava la fanaka na wena we HOSI, a ku na Xikwembu xin'wana. Hinkwaswo leswi hi swi tweke, swi seketela mhaka leyi."
+      },
+      {
+        "number": "21",
+        "text": "Xana ri kona rixaka rin'wana emisaveni, leri fanaka ni vanhu va wena va Israele xana? Rixaka leri, u yile u ya ri kutsula etikweni ra Egipta we Xikwembu, leswaku ri va ra wena, u tidzunisa ha rona. Loko u ri kutsula, u ri endlele swilo leswikulu leswi chavisaka hi ku hlongola valala emahlweni ka rona."
+      },
+      {
+        "number": "22",
+        "text": "We HOSI, u tihlawulele Vaisraele ku va vanhu va wena hilaha ku nga heriki, kutani u vile Xikwembu xa vona."
+      },
+      {
+        "number": "23",
+        "text": "Sweswi we HOSI, leswi u swi tshembiseke ehenhla ka mina nandza wa wena ni le henhla ka vatukulu va mina, a swi tiye hilaha ku nga heriki; endla hilaha u vuleke hakona,"
+      },
+      {
+        "number": "24",
+        "text": "kutani vito ra wena ri ta twala ri kurisiwa hilaha ku nga heriki; vanhu va ta ku: ‘HOSI ya matimba hinkwawo, hi yona yi nga Xikwembu xa Israele!’ Naswona rixaka ra mina Davhida nandza wa wena ri ta tiyisiwa emahlweni ka wena."
+      },
+      {
+        "number": "25",
+        "text": "We Xikwembu xa mina, ndzi kumile matimba ya ku fikisa xikhongelo xa mina eka wena, hikuva u ndzi tivisile makungu ya wena, u ku: ‘Ndzi ta ku nyika vatukulu!’"
+      },
+      {
+        "number": "26",
+        "text": "We HOSI, hi wena Xikwembu u ri wexe, kutani u nyikile mina nandza wa wena switshembiso leswi swa nkoka."
+      },
+      {
+        "number": "27",
+        "text": "Sweswi ke, ndzi kombela leswaku u katekisa rixaka ra mina nandza wa wena, ri ya emahlweni ri ku dzunisa hilaha ku nga heriki. Leswi u swi katekisaka we HOSI, swi tshama swi katekile!”"
+      }
+    ]
+  },
+  {
+    "number": 18,
+    "sections": [
+      {
+        "title": "Ta Davhida loko a kurisa mfumo wa yena"
+      },
+      {
+        "number": "1",
+        "text": "Endzhaku ka timhaka teto, Davhida a tlhela a lwa ni Vafilista a va hlula, a heta matimba ya mfumo wa vona, a va tekela muti wa Gati ni swimitana swa wona."
+      },
+      {
+        "number": "2",
+        "text": "Kutani a hlula Vamowabu, va va hansi ka yena, va humesa ndzuvo va n'wi luva."
+      },
+      {
+        "number": "3",
+        "text": "Loko Davhida a ri le Hamata, a hlula Hadadi-Ezere hosi ya le Soba loyi a a ringeta ku fikisa mfumo wa yena ematlhelweni ya nambu wa Yufrata."
+      },
+      {
+        "number": "4",
+        "text": "Davhida a khoma makalichi ya Hadadi- Ezere ya 1 000, ni vagadi va tihanci va 7 000, a khoma ni ntlawa wa masocha ya 20 000 lawa a ma famba hi milenge; naswona Davhida a lerisa leswaku tihanci hinkwato ta makalichi ti lamatiwa hi ku tsemiwa minsiha ya milenge, a siya leti ringanaka ku koka makalichi ya dzana ntsena."
+      },
+      {
+        "number": "5",
+        "text": "Loko Vasiriya va le Damaska va ya phalala Hadadi-Ezere hosi ya le Soba, Davhida a lwa na vona, a dlaya vavanuna va 22 000."
+      },
+      {
+        "number": "6",
+        "text": "Kutani Davhida a veka mintlawa ya varindzi leswaku va rindza Vasiriya va le Damaska, kwalaho Vasiriya va va ehansi ka mfumo wa Davhida, va humesa ndzuvo va n'wi luva. HOSI Xikwembu a xi nyika Davhida ntamu wa ku hlula valala va yena hinkwako lomu a a famba a ya lwa kona."
+      },
+      {
+        "number": "7",
+        "text": "Davhida a teka switlhangu swa nsuku leswi a swi tirhisiwa hi tinhenha ta Hadadi-Ezere, a ya na swona eYerusalema."
+      },
+      {
+        "number": "8",
+        "text": "Emitini ya Tibihata na Kuni leyi a yi ri hansi ka Hadadi-Ezere, Davhida a phangha koporo leyo tala, leyi Solomoni a nga vumba ha yona nhlambeto leyikulu leyi vuriwaka “lwandle”, leyi a nga yi tirhisa ni ku vumba tiphuphu ta koporo kun'we ni swingolongondzwana swin'wana."
+      },
+      {
+        "number": "9",
+        "text": "Loko Tohu hosi ya le Hamata a twa leswaku Davhida ú hlurile mavuthu hinkwawo ya Hadadi- Ezere hosi ya le Soba,"
+      },
+      {
+        "number": "10",
+        "text": "a rhumela n'wana wa yena Hadorama ku ya pfuxela Davhida, ni ku nkhensa leswi a hluleke Hadadi-Ezere enyimpini, hikuva Tohu na Hadadi-Ezere a va tshamela ku lwa. Hadorama a famba a tamele tinyiko ta nsuku, ni ta silivhere, ni ta koporo."
+      },
+      {
+        "number": "11",
+        "text": "Davhida a teka tinyiko leti, a ti veka etlhelo leswaku ti ta tirhiseriwa HOSI Xikwembu, a veka etlhelo ni swingolongondzwana hinkwaswo swa nsuku ni swa silivhere, leswi a swi phangheke etikweni ra Vaedomu, ni ra Vamowabu, ni ra Vaamoni, ni ra Vafilista, ni ra Vaamaleke."
+      },
+      {
+        "number": "12",
+        "text": "Abixayi n'wana Seruya ú dlayile Vaedomu va 18 000 eka “Nkova wa Munyu”,"
+      },
+      {
+        "number": "13",
+        "text": "kutani a veka varindzi etikweni ra Edomu. Hi mukhuva wolowo, Vaedomu hinkwavo va va ehansi ka mfumo wa Davhida. HOSI Xikwembu a xi nyika Davhida ntamu wa ku hlula valala va yena hinkwako lomu a a ya kona."
+      },
+      {
+        "title": "Valanguteri ni tindhuna ta Davhida"
+      },
+      {
+        "number": "14",
+        "text": "Kutani Davhida a fuma tiko hinkwaro ra Israele. A a fambisa vanhu va yena hinkwavo hi moya wo lulama, a nga yi hi nghohe."
+      },
+      {
+        "number": "15",
+        "text": "Ndhuna ya mavuthu ya yena a a ri Yowabu. Muhlayisi wa makanelwa a a ri Yoxafati n'wana Ahiludi."
+      },
+      {
+        "number": "16",
+        "text": "Vaprista a va ri Sadoki n'wana Ahituba, na Ahimeleke n'wana Abiyatara. Matsalani a a ri Xavixa."
+      },
+      {
+        "number": "17",
+        "text": "Mufambisi wa mavuthu ya Vakereti ni Vapeleti a a ri Benaya n'wana Yoyada. Vana va Davhida vona a va ri varhangeri emintirhweni hinkwayo ya le ntsindza."
+      }
+    ]
+  },
+  {
+    "number": 19,
+    "sections": [
+      {
+        "title": "Ta ku hluriwa ka Vaamoni ni Vasiriya"
+      },
+      {
+        "number": "1",
+        "text": "Endzhaku ka leswi, Nahaxi hosi ya Vaamoni a fa, kutani n'wana wa yena Hanunu a sala a fuma."
+      },
+      {
+        "number": "2",
+        "text": "Kutani Davhida a ku: “Ndzi ta va nakulobye wo tshembeka eka Hanunu n'wana Nahaxi, hilaha tata wa yena a nga va munhu wo tshembeka eka mina.” Kavaloko Davhida a rhuma malandza ya yena eka Hanunu ku ya n'wi chavelela eku feni ka tata wa yena. Loko varhumiwa va Davhida va fika etikweni ra Vaamoni,"
+      },
+      {
+        "number": "3",
+        "text": "vakulukumba va tiko va byela Hanunu n'wini wa vona, va ku: “U nga tshuki u anakanya leswaku Davhida ú xixima tata wa wena hi ku rhumela vachaveleri lava! Vanhu lava i tinhlori leti Davhida a ti rhumeke ku ta xiyaxiya tiko ra hina, va ta kota ku ta va ta ri herisa.”"
+      },
+      {
+        "number": "4",
+        "text": "Hiloko Hanunu a khoma varhumiwa va Davhida, a va byewula misisi, a tsema ni swiambalo swa vona hi le xisutini, va sala va nga ambalanga nchumu ku ya hansi, kutani a va hlongola,"
+      },
+      {
+        "number": "5",
+        "text": "va fambisa sweswo. Loko Davhida a byeriwa timhaka leti, a rhuma vanhu ku ya hlanganisa vavanuna lava, hikuva a va ri ni tingana letikulu. Kutani hosi Davhida a va lerisa a ku: “Tshamani eYeriko ku kondza malebvu ya n'wina ma hluka; hikona mi nga ta vuya haleno kaya.”"
+      },
+      {
+        "number": "6",
+        "text": "Vaamoni va swi vona leswaku va vangile rivengo lerikulu exikarhi ka vona na Davhida; kutani Hanunu ni Vaamoni va rhuma vanhu le Mesopotamiya, ni le Aramu-Maaka, ni le Soba, va famba va ri ni silivhere ya 41 000 kg, va ya lomba makalichi ni vagadi va tihanci."
+      },
+      {
+        "number": "7",
+        "text": "Va vuya na makalichi ya 32 000, ku ta ni hosi ya le Maaka ni mavuthu ya yona, ma ta ma ta gova eMedeba. Kutani na vona Vaamoni va huma emitini ya vona va hlomile matlhari."
+      },
+      {
+        "number": "8",
+        "text": "Loko Davhida a twa sweswo, a rhuma Yowabu ni mavuthu hinkwawo ya tinhenha ku ya eku lweni."
+      },
+      {
+        "number": "9",
+        "text": "Vaamoni lava humeke nyimpi va xaxamela enyangweni ya ntsindza wa vona, kasi tihosi leti ti yimaka na vona ti xaxameta vanhu va tona kulenyana erivaleni."
+      },
+      {
+        "number": "10",
+        "text": "Loko Yowabu a vona leswaku nyimpi yi ta hi le mahlweni ni le ndzhaku, a hlawula majaha lama tiyeke exikarhi ka Vaisraele hinkwavo, a ma xaxameta leswaku ma ta lwa ni Vasiriya."
+      },
+      {
+        "number": "11",
+        "text": "Kutani masocha laman'wana, a ma veka ehansi ka makwavo Abixayi, a ma xaxameta leswaku ma ta lwa ni Vaamoni."
+      },
+      {
+        "number": "12",
+        "text": "Kutani Yowabu a ku ka Abixayi: “Loko Vasiriya va ndzi tsandza, u ta u ta ndzi pfuna; na mina loko Vaamoni va ku tsandza, ndzi ta ku pfuna."
+      },
+      {
+        "number": "13",
+        "text": "Hikokwalaho, tiya swinene! A hi tikombeni leswaku hi vavanuna, hi lwela tiko ra hina ni miti ya Xikwembu xa hina. HOSI Xikwembu a xi endle ku rhandza ka xona.”"
+      },
+      {
+        "number": "14",
+        "text": "Kutani Yowabu ni masocha ya yena va tshinela kusuhi ni Vasiriya ku lwa na vona, kambe vona va suka va tsutsuma."
+      },
+      {
+        "number": "15",
+        "text": "Loko Vaamoni va vona leswaku Vasiriya va tsutsumile, na vona va tsutsuma Abixayi makwavo wa Yowabu, va ya nghena emutini wa vona. Hiloko Yowabu a tlhelela eYerusalema."
+      },
+      {
+        "number": "16",
+        "text": "Kambe loko Vasiriya va vona leswaku va hluriwile hi Vaisraele, va rhumela tintsumi ti ya vitana Vasiriya lava a va ri entsungeni wa nambu wa Yufrata, va fambisiwa hi Xopaki ndhunankulu ya mavuthu ya Hadadi-Ezere."
+      },
+      {
+        "number": "17",
+        "text": "Loko Davhida a tivisiwile timhaka leti, a hlengeleta Vaisraele hinkwavo; va pela nambu wa Yordani va ya hlangana ni Vasiriya. Davhida a xaxameta mavuthu ya yena a tilulamisela nyimpi, kutani Vasiriya va sungula ku lwa na yena,"
+      },
+      {
+        "number": "18",
+        "text": "kambe va hatla va tsutsuma va chava Vaisraele. Hiloko Davhida a dlaya vakhandziyi va makalichi ya Vasiriya va 7 000, ni masocha ya 40 000 yo famba hi milenge, a dlaya na Xobaki, ndhunankulu ya mavuthu ya Vasiriya."
+      },
+      {
+        "number": "19",
+        "text": "Loko vanhu hinkwavo lava a va seketela Hadadi-Ezere va vona leswaku va hluriwile hi Vaisraele, va kombela ku endla xinakulobye na Davhida, kutani va va hansi ka yena. Ku sukela siku rero, Vasiriya a va ha lavanga ku pfuna Vaamoni, ni siku ni rin'we."
+      }
+    ]
+  },
+  {
+    "number": 20,
+    "sections": [
+      {
+        "title": "Ta Davhida loko a teka muti wa Rhaba"
+      },
+      {
+        "number": "1",
+        "text": "Hi nguva ya ximun'wana, wu nga nkarhi lowu tihosi ti toloveleke ku huma nyimpi ha wona, Yowabu a rhangela mavuthu, va ya hlasela tiko ra Vaamoni, va rhendzela Rhaba ntsindza wa vona. Davhida yena a a sele eYerusalema. Kutani Yowabu a lwa ni va le Rhaba a va hlula."
+      },
+      {
+        "number": "2",
+        "text": "Kutani Davhida a susa harhi ya nsuku leyi a yi ri enhlokweni ya Milikomo, xikwembu xa Vaamoni xo vatliwa; harhi ya kona a yi tika ku tlulanyana 40 kg, yi ri ni ribye ra nkoka; kutani Davhida a teka ribye leri, a ri vekela eharhini ya yena, a phangha ni swilo swo tala emutini wa kona, a ya na swona ekaya."
+      },
+      {
+        "number": "3",
+        "text": "Tlhandlakambirhi, Davhida a khoma vaaki va muti wolowo, a va sindzisa ku tirha hi tisahu ni swikomu ni swihloka; a endlisa sweswo ni ka miti hinkwayo ya Vaamoni. Kutani Davhida ni vanhu va yena hinkwavo va tlhelela eYerusalema."
+      },
+      {
+        "title": "Ta Vaisraele loko va lwa ni swihontlovila swa Vafilista"
+      },
+      {
+        "number": "4",
+        "text": "Endzhaku ka sweswo, ku va ni nyimpi yin'wana ni Vafilista emutini wa Bezere, kutani Sibekayi wa le Huxa a dlaya Sipayi, un'wana wa rixaka ra swihontlovila; kutani Vafilista va hlurisiwa xisweswo."
+      },
+      {
+        "number": "5",
+        "text": "Ku tlhela ku va ni nyimpi ni Vafilista, kutani Elihanani n'wana Yayiro a dlaya Lahimi makwavo wa Goliyadi wa le Gati; mphiselo wa tlhari ra Lahimi a wu ringana ni musi hi ku bumbula."
+      },
+      {
+        "number": "6",
+        "text": "Enyimpini yin'wana leyi yi nga lwiwa le Gati, a ku ri ni xihontlovila xin'wana xo hlamarisa, wanuna wa tintiho ta 6 evokweni rin'wana ni rin'wana, ni wa swikunwana swa 6 enengeni wun'wana ni wun'wana; tintiho ta kona ni swikunwana swa kona a swi endla 24; wanuna loyi na yena a a ri wa rixaka ra swihontlovila;"
+      },
+      {
+        "number": "7",
+        "text": "loko a pfuka Vaisraele a va sandza, Yonatani n'wana Ximeya makwavo wa Davhida, a n'wi dlaya."
+      },
+      {
+        "number": "8",
+        "text": "Vanhu hinkwavo lava dlayiweke hi Davhida ni malandza ya yena a va huma erixakeni ra swihontlovila swa le Gati."
+      }
+    ]
+  },
+  {
+    "number": 21,
+    "sections": [
+      {
+        "title": "Ta Davhida loko a hlaya vanhu va yena"
+      },
+      {
+        "number": "1",
+        "text": "Sathana a pfilunganya makungu ya Vaisraele, kutani a kucetela Davhida ku hlaya ntsengo wa vona."
+      },
+      {
+        "number": "2",
+        "text": "Hiloko Davhida a lerisa Yowabu ni tindhuna ta mavuthu, a ku: “Rhendzelekani mi hlaya Vaisraele ku sukela eBerexeba ku ya fika eDani, mi vuya mi ta ndzi tivisa ntsengo wa vona.”"
+      },
+      {
+        "number": "3",
+        "text": "Kambe Yowabu a hlamula a ku: “Ingi HOSI Xikwembu xi nga andzisa ka dzana ntsengo wa vanhu va xona! We hosi n'wini wanga, xana vanhu lava hinkwavo a hi malandza ya wena xana? Hikwalaho ka yini u lava ku tiva nhlayo ya vona ke, we n'wini wanga? Xana mhaka leyi a yi nga dyohisi Vaisraele xana?”"
+      },
+      {
+        "number": "4",
+        "text": "Kambe hosi Davhida a hlula Yowabu hi ku vulavula, kutani Yowabu a suka a famba, a rhendzeleka etikweni hinkwaro ra Israele, a tlhela a vuya eYerusalema,"
+      },
+      {
+        "number": "5",
+        "text": "a ya vikela Davhida entsengo wa vavanuna lava va nga hlomaka matlhari: Etikweni ra Israele, a va ri 1 100 000, kasi etikweni ra Yuda a va ri 470 000."
+      },
+      {
+        "number": "6",
+        "text": "Kambe va ka Levhi ni va ka Benjamini a va nga hlayiwanga, hikuva Yowabu a a nga twanani na ku lerisa loku ka hosi Davhida."
+      },
+      {
+        "number": "7",
+        "text": "Xikwembu na xona a xi nga yi tsakeli mhaka leyi, kutani xi ba Vaisraele hikwalaho ka swona."
+      },
+      {
+        "number": "8",
+        "text": "Kutani Davhida a ku ka Xikwembu: “Ndzi dyohile ngopfu eka leswi ndzi swi endleke. Kambe sweswi, mina nandza wa wena, ndzi kombela leswaku u ndzi rivalela nandzu wa mina, hikuva leswi ndzi swi endleke i vuphukuphuku lebyikulu!”"
+      },
+      {
+        "number": "9",
+        "text": "Kavaloko HOSI Xikwembu xi vulavula na muprofeta Gadi, mavonakule wa Davhida, xi ku:"
+      },
+      {
+        "number": "10",
+        "text": "“Yana u ya byela Davhida leswaku mina HOSI ndzi lava ku n'wi vangela swilo swinharhu; a a hlawule xin'we eka swona, lexi ndzi nga ta n'wi ba ha xona!”"
+      },
+      {
+        "number": "11",
+        "text": "Hiloko Gadi a ya eka Davhida, a fika a n'wi vikela rito ra HOSI Xikwembu, a ku ka yena: “Hlawula eka leswi swinharhu:"
+      },
+      {
+        "number": "12",
+        "text": "Malembe manharhu ya ndlala; kumbe ku hlongoriwa hi valala va wena va ku hlasela tin'hweti tinharhu; kumbe ku wela hi ntungu wa masiku manharhu, wu va wona nkhavi lowu HOSI Xikwembu xi ku baka ha wona, ntsumi ya xona yi ri karhi yi herisa vanhu etikweni hinkwaro ra Israele. Sweswi, ndzi nyike nhlamulo leyi ndzi nga ta tlhela na yona eka loyi a ndzi rhumeke!”"
+      },
+      {
+        "number": "13",
+        "text": "Davhida a hlamula Gadi a ku: “Ndzi le khombyeni lerikulu! Swa antswa loko ndzi wela emavokweni ya HOSI Xikwembu, hikuva tintswalo ta xona i tikulu swinene; ndzi nga tshuki ndzi wela emavokweni ya vanhu!”"
+      },
+      {
+        "number": "14",
+        "text": "Kutani HOSI Xikwembu xi rhumela ntungu etikweni ra Israele, ku fa vavanuna va 70 000."
+      },
+      {
+        "number": "15",
+        "text": "HOSI Xikwembu xi tlhela xi rhumela ntsumi ku ya herisa muti wa Yerusalema. Kambe loko ntsumi yi ri karhi yi endlisa sweswo, HOSI Xikwembu xi swi vona, kutani xi yimisa ntungu lowu wo chavisa, xi byela ntsumi xi ku: “Yima, swi ringene!” Enkarhini lowu, ntsumi ya HOSI Xikwembu a yi yimile kusuhi ni xivuya xa muti wa Orinani lowa Muyebusi."
+      },
+      {
+        "number": "16",
+        "text": "Kuteloko Davhida a languta ehenhla, a vona ntsumi ya HOSI Xikwembu yi yimile exikarhi ka tilo ni misava, yi khomile fumu yi ri kongomisa eYerusalema. Hiloko Davhida ni vakulukumba va yena va ambala swiambalo swo khwaxa swa nkosi, va wela hansi hi mimombo."
+      },
+      {
+        "number": "17",
+        "text": "Kutani Davhida a ku ka Xikwembu: “Hi mina ndzi leriseke leswaku vanhu va hlayiwa; xidyoho lexi i xa mina, ndzi endlile leswo biha ngopfu. Kambe vambuyangwana lava, vona va onhile yini xana? We HOSI Xikwembu xanga, ndzi kombela leswaku u ba mina ni vandyangu wa mina, kutani u susa ntungu exikarhi ka vanhu va wena.”"
+      },
+      {
+        "number": "18",
+        "text": "Ntsumi ya HOSI Xikwembu yi vulavula hi nomo wa Gadi, yi lerisa Davhida ku ya akela Xikwembu alitari exivuyeni xa Orinani lowa Muyebusi."
+      },
+      {
+        "number": "19",
+        "text": "Davhida a tlhandluka hilaha Gadi a n'wi byeleke hakona hi ku lerisiwa hi HOSI Xikwembu."
+      },
+      {
+        "number": "20",
+        "text": "Enkarhini wolowo, Orinani ni vana va yena va mune a va ri eku huleni ka mavele; loko Orinani a hundzuluka, a vona ntsumi, vana va yena vona va tsutsuma va ya tumbela."
+      },
+      {
+        "number": "21",
+        "text": "Loko hosi Davhida a ri karhi a tlhandluka, Orinani a n'wi vona na yena, kutani a suka exivuyeni a ya hlanganisa Davhida, a n'wi nkhinsamela mombo wa yena wu ko wu khumba hansi."
+      },
+      {
+        "number": "22",
+        "text": "Davhida a ku ka Orinani: “Ndzi nyike ndhawu leyi yi nga ni xivuya xa wena, leswaku ndzi ta aka kona alitari ya HOSI Xikwembu; ndhawu ya kona, ndzi ta yi xava hi nxavo lowu heleleke, ndzi endlela ku yimisa ntungu lowu wu hetaka vanhu va mina.”"
+      },
+      {
+        "number": "23",
+        "text": "Orinani a ku ka Davhida: “We hosi n'wini wanga, xi teke xivuya lexi, u endla leswi u swi tsakelaka. Vona, tihomu to endla ha tona magandzelo lama hisiwaka, hi leti; swileyi swo hula ha swona swi ta endla tihunyi; ndzi humesa ni mapa ya magandzelo ya xinakulobye. Ndzi ku nyika leswi hinkwaswo.”"
+      },
+      {
+        "number": "24",
+        "text": "Kambe hosi Davhida a hlamula Orinani a ku: “E-e! Swilo leswi ndzi ta swi xava hi nxavo lowu heleleke. Ndzi nga ka ndzi nga ku tekeli leswi swi nga swa wena ndzi ya swi nyika HOSI Xikwembu. Naswona a ndzi nga xi humeseli magandzelo lama hisiwaka hi swilo leswi ndzi nga lo nyikiwa kunene.”"
+      },
+      {
+        "number": "25",
+        "text": "Kutani Davhida a hakela Orinani nsuku wa 7 200 kg, a xava ha wona ndhawu ya xivuya."
+      },
+      {
+        "number": "26",
+        "text": "Kutani a akela HOSI Xikwembu alitari kona, a xi humesela magandzelo lama hisiwaka ni ya xinakulobye, a khongela HOSI Xikwembu, xona xi n'wi hlamula hi ndzilo lowu humaka etilweni, wu wela ehenhla ka alitari wu hisa magandzelo ya kona."
+      },
+      {
+        "number": "27",
+        "text": "Kutani hi ku lerisiwa hi HOSI Xikwembu, ntsumi yi tlherisela fumu ra yona enkotlotweni."
+      },
+      {
+        "number": "28",
+        "text": "Loko Davhida a vona leswaku HOSI Xikwembu xi hlamurile xikhongelo xa yena exivuyeni xa Orinani lowa Muyebusi, a hamba a xi humesela magandzelo kona."
+      },
+      {
+        "number": "29",
+        "text": "Enkarhini wolowo, Ntsonga wa HOSI Xikwembu lowu endliweke hi Muxe le mananga, ni alitari ya magandzelo lama hisiwaka, a swi ri exitsungeni xa le Gibiyoni,"
+      },
+      {
+        "number": "30",
+        "text": "kambe Davhida a a nga ha swi koti ku ya kona a ya vutisa timhaka eka Xikwembu, hikuva a a chava fumu ra ntsumi ya HOSI Xikwembu."
+      }
+    ]
+  },
+  {
+    "number": 22,
+    "sections": [
+      {
+        "number": "1",
+        "text": "Hiloko Davhida a ku: “Yindlu ya HOSI Xikwembu yi ta va kwala; na yona alitari ya magandzelo lama hisiwaka, lama humesiwaka hi vito ra Vaisraele, yi ta va kwala.”"
+      },
+      {
+        "title": "Ta Davhida loko a hlengeleta swo aka Tempele"
+      },
+      {
+        "number": "2",
+        "text": "Davhida a lerisa leswaku valuveri lava nga tikweni ra Israele va hlengeletiwa, a hlawula lava tivaka ku vatla maribye, a va rhwexa ntirho wa ku lulamisa maribye lama nga ta aka Tempele."
+      },
+      {
+        "number": "3",
+        "text": "Davhida a hlengeleta nsimbhi leyo tala ya ku endla swipikiri swo belela timbanti, ni ya ku endla swo manyisa marimba ha swona; Davhida a hlengeleta ni koporo yo tala ku tlula mpimo,"
+      },
+      {
+        "number": "4",
+        "text": "ni timhandze ta kedari ta ntsandza-vahlayi, a hlawula eka timhandze leti va le Tiri ni va le Sidoni a va n'wi tiserile tona hi xitalo."
+      },
+      {
+        "number": "5",
+        "text": "Davhida a a ku: “N'wana wa mina Solomoni wa ha ri ntsongo, a nga si tiva swo tala. Kasi yindlu leyi yi nga ta akeriwa HOSI Xikwembu, yi fanele ku va leyikulu swinene, yi va ni ku twala, yi tiveka emisaveni hinkwayo; kutani mina ndzo fanela ku hlengeleta hi vutswatsi swilo leswi swi nga ta yi aka.” Hikokwalaho Davhida ú hlengeletile swilo leswo tala ngopfu swo aka ha swona, a nga si fa."
+      },
+      {
+        "number": "6",
+        "text": "Kutani Davhida a vitana Solomoni n'wana wa yena, a n'wi lerisa ku akela HOSI Xikwembu xa Israele eTempele,"
+      },
+      {
+        "number": "7",
+        "text": "a ku ka yena: “N'wananga, a ndzi ri ni makungu ya ku aka Tempele, ndzi dzunisa HOSI Xikwembu xa mina ha yona."
+      },
+      {
+        "number": "8",
+        "text": "Kambe HOSI Xikwembu xi vulavurile na mina xi ku: ‘U halatile ngati yo tala, u tlhela a lwa tinyimpi letikulu; hikokwalaho a hi wena loyi a nga ta ndzi akela Tempele ni ku ndzi dzunisa ha yona; ngati leyi u yi halateke laha misaveni, yi tele ngopfu."
+      },
+      {
+        "number": "9",
+        "text": "Kambe u ta kuma n'wana wa xinuna la nga ta va munhu wa ndzhuti, wa ku rhula. Vaaki va matiko lama vandzakaneke na yena a va nga ha n'wi pfuki; ú ta thyiwa vito ra Solomoni (hileswaku “la rhuleke”). Enkarhini wa ku fuma ka yena, ndzi ta nyika Vaisraele ku rhula ni ku tshamiseka."
+      },
+      {
+        "number": "10",
+        "text": "Hi yena loyi a nga ta ndzi akela Tempele. Ú ta va n'wana eka mina, na mina ndzi va tatana eka yena. Ndzi ta tiyisa vuhosi bya yena exikarhi ka Vaisraele hilaha ku nga heriki.’ ”"
+      },
+      {
+        "number": "11",
+        "text": "Davhida a engeta a ku ka Solomoni: “Sweswi we n'wananga, HOSI Xikwembu xa wena a xi ve na wena, leswaku u kateka entirhweni wa wena wa ku aka Tempele ya xona; minkateko ya kona, xi ku tshembisile yona."
+      },
+      {
+        "number": "12",
+        "text": "Kambe ngopfu ngopfu ndzi navela leswaku HOSI Xikwembu xa wena xi ku nyika miehleketo ni ku twisisa, leswaku loko xi ku veka ku fuma Vaisraele, u kota ku hlayisa Nawu wa xona."
+      },
+      {
+        "number": "13",
+        "text": "U ta humelela ntsena loko u hlayisa milawu ni swiletelo leswi HOSI Xikwembu xi swi leriseke Muxe, swi nga leswi yena a swi dyondziseke Vaisraele. Tiya, u komba vunhenha bya wena; u nga tshuki u hela mbilu, u nga chavi."
+      },
+      {
+        "number": "14",
+        "text": "Ndzi tikarhatile swinene ku hlengeleta swo aka Tempele ya HOSI Xikwembu ha swona, swi nga leswi: Nsuku wa tithani ta 4 100, ni silivhere ya tithani ta 41 000, ni koporo ni nsimbhi leyi nga pimekiki hi ku tala ka yona; timhandze ni maribye na swona ndzi swi hlengeletile, kambe wena wa ha ta engetela eka leswi hinkwaswo."
+      },
+      {
+        "number": "15",
+        "text": "“Naswona, u ni vavanuna lavo tala lava tivaka ntirho, va nga vaaki, ni vavatli va maribye, ni vavatli va timhandze, ni van'wana lavo tala lava kotaka ku tirha"
+      },
+      {
+        "number": "16",
+        "text": "hi nsuku, ni silivhere, ni koporo, ni nsimbhi. Sweswi famba u ya tirha. HOSI a yi ve na wena!”"
+      },
+      {
+        "number": "17",
+        "text": "Davhida a lerisa varhangeri hinkwavo va Israele ku pfuna Solomoni n'wana wa yena, a ku ka vona:"
+      },
+      {
+        "number": "18",
+        "text": "“Xana HOSI Xikwembu xa n'wina a xi yimi na n'wina ke? A xi mi nyikanga ku rhula hi matlhelo hinkwawo xana? Vanhu lava khale a va akile etikweni leri, xi va nyiketile emavokweni ya mina; kutani va le hansi ka HOSI Xikwembu ni vanhu va xona."
+      },
+      {
+        "number": "19",
+        "text": "Sweswi lavani HOSI Xikwembu xa n'wina hi mbilu ni moya; tinyiketeni mi aka Tempele leyo hlawuleka leyi yi nga ta dzunisa HOSI Xikwembu, mi nghenisa ka yona Areka ya Ntwanano wa xona, ni swibya swa xona leswo hlawuleka.”"
+      }
+    ]
+  },
+  {
+    "number": 23,
+    "sections": [
+      {
+        "number": "1",
+        "text": "Loko Davhida a dyuharile, ni loko masiku ya yena ma ri karhi ma hela, a veka Solomoni n'wana wa yena ku va hosi ya Israele."
+      },
+      {
+        "title": "Va ka Levhi ni mintirho ya vona"
+      },
+      {
+        "number": "2",
+        "text": "Davhida a hlengeleta varhangeri hinkwavo va Vaisraele, a rhamba ni vaprista ni Valevhi."
+      },
+      {
+        "number": "3",
+        "text": "A lerisa leswaku Valevhi hinkwavo va malembe ya 30 ni ku tlula, va hlayiwa; kutani ku kumeka vavanuna vo ringana 38 000."
+      },
+      {
+        "number": "4",
+        "text": "Exikarhi ka Valevhi lava, Davhida a hlawula vavanuna va 24 000, a va rhwexa yin'wana ya mintirho ya le Tempeleni, kutani a hlawula van'wana va 6 000, a va endla vamatsalani, ni vaavanyisi va timhaka ehubyeni;"
+      },
+      {
+        "number": "5",
+        "text": "van'wana va 4 000 va vekiwa ku va varindzi va le tinyangweni; lavo hetelela va 4 000 va rhwexiwa ntirho wo dzunisa HOSI Xikwembu hi swichaya-chayani leswi endleriweke ntirho wolowo."
+      },
+      {
+        "number": "6",
+        "text": "Kutani Davhida a veka Valevhi hi mintlawa minharhu, hi ku ya hi mindyangu ya ka vona, hi leswaku va ka Gerixomu, ni va ka Kohata, ni va ka Merari."
+      },
+      {
+        "number": "7",
+        "text": "Vana va Gerixomu i Ladani na Ximeyi."
+      },
+      {
+        "number": "8",
+        "text": "Vana va Ladani hi ku tlhandlamana ka vona i Yehiele, na Zetamu, na Yuwele; hinkwavo i vanharhu."
+      },
+      {
+        "number": "9",
+        "text": "Vana va Ximeyi i Xelomoto, na Haziele, na Harana; hinkwavo i vanharhu. Hi vona varhangeri va mindyangu ya va ka Ladani. 10-11Vana van'wana va Ximeyi hi ku tlhandlamana ka vona i Yohata, na Zina, na Yewuxi, na Beriya; hinkwavo i mune. Yewuxi na Beriya a va kumanga vana vo tala va xinuna, hikokwalaho va hlayiwa va ri ndyangu wun'we, va tirha swin'we. 12Vana va Kohata i Amirama, na Yisihara, na Hebroni, na Uziele; hinkwavo i mune. 13 Vana va Amirama i Aroni, na Muxe. Aroni a a hlawuriwile ku hlayisa xivandla lexo hlawuleka ngopfu; hikokwalaho, va ka Aroni hi vona va fanelaka ku hisa mirhi ya risuna emahlweni ka HOSI Xikwembu, va xi tirhela ni ku katekisa vanhu hi vito ra xona minkarhi hinkwayo. 14Vana va Muxe nandza xa Xikwembu, na vona i va ka Levhi; 15mavito ya vona i Gerixomu, na Eliezere. 16Mativula ya Gerixomu i Xebuwele. 17Mativula ya Eliezere i Rehabiya. Rehabiya loyi a a ri n'wana un'we wa xinuna eka tata wa yena, kambe yena ú kumile vana lavo tala va xinuna. 18N'wana wa mativula wa Yisihara i Xelomoto. 19Vana va Hebroni hi ku tlhandlamana ka vona i Yeriya, na Amariya, na Yahaziele, na Yekameyamu. 20Vana va Uziele hi ku tlhandlamana ka vona i Mika, na Yixiya. 21Vana va Merari i Maheli, na Muxi. Vana va Maheli i Eliyazara na Kixi. 22Eliyazara ú file a ri ni vana va xisati ntsena, kutani vona va tekiwa hi vamakwavo vana va Kixi. 23Vana va Muxi i Maheli, na Edere, na Yerimoto; hinkwavo i vanharhu. 24Lava hi vona va ka Levhi, hi ku ya hi mindyangu ya vona. A va ri varhangeri va mindyangu ya kona, mavito ya vona ma tsariwa loko va ri ni malembe ya 20 ni ku tlula; hi vona lava nga rhwexiwa mintirho ya le Tempeleni. 25Swi vile hi ndlela leyi, hikuva Davhida a a vurile a ku: “HOSI, Xikwembu xa Israele, xi nyikile vanhu va xona eku rhula, kutani xona xi ta hamba xi tshama eYerusalema. 26 Hikokwalaho Valevhi va ta wisa ku rhwala Ntsonga lowo Hlawuleka ni swibya leswi tirhisiwaka eka wona.” 27Hi ku landza xileriso lexi xa Davhida, Valevhi va tsarisiwa mavito loko va ri ni malembe ya 20 ni ku tlula; 28 mintirho ya vona i ku pfuna va ka Aroni ku tirha swa le Tempeleni, va kukula swivava ni makamari, va basisa swibya hinkwaswo leswo hlawuleka, va tirha ni yin'wana mintirho ya le Tempeleni; 29hi vona va vonaka swa xinkwa xa magandzelo, ni mapa ya kona lama pfanganyisiweke ni mafurha, ni xinkwa lexo-ke-comela, ni ximbhundzwa, leswaku hinkwaswo leswi swi humesiwa hi mimpimo leyi vekiweke. 30Mixo wun'wana ni wun'wana, hi vona Valevhi lava nkhensaka ni ku dzunisa HOSI Xikwembu, va engeta va endlisa sweswo nimadyambu. 31Va pfuna vaprista loko ku humeseriwa HOSI Xikwembu emagandzelo lama hisiwaka hi masiku ya Savata, ni ya ku tshama ka n'weti, ni ya minkhuvo yin'wana leyo hlawuleka, va endla hi ku landzelela milawu leyi fanelaka ku hlayisiwa minkarhi hinkwayo emahlweni ka HOSI Xikwembu. 32Va hlayisa Ntsonga lowo Hlawuleka ni swivandla swa yona leswo hlawuleka, va hlayisa ni Tempele, hi ku pfunana ni vamakwavo va ka Aroni."
+      }
+    ]
+  },
+  {
+    "number": 24,
+    "sections": [
+      {
+        "title": "Vaprista ni mintirho ya vona"
+      },
+      {
+        "number": "1",
+        "text": "Leyi hi yona mintlawa ya va ka Aroni, yi rhangeriwa hi vana va Aroni va mune, va nga lava: Nadabu, na Abihu, na Eliyazara, na Itamara."
+      },
+      {
+        "number": "2",
+        "text": "Nadabu na Abihu va file va nga si va ni vana, va fa tata wa vona a ha hanya; hiloko vamakwavo Eliyazara na Itamara va nyikiwa ntirho wa vuprista."
+      },
+      {
+        "number": "3",
+        "text": "Kutani Davhida a komba va ka Aroni etifanelo ta vona, a va avela mintirho a ri na Sadoki wa ndyangu wa ka Eliyazara, na Ahimeleke wa ndyangu wa ka Itamara."
+      },
+      {
+        "number": "4",
+        "text": "Loko swi vonakile leswaku va ka Eliyazara va ni varhangeri lavo tala ku tlula va ka Itamara, ku hlawuriwa mintlawa ya 16 ya vaprista exikarhi ka va ka Eliyazara, kasi exikarhi ka va Itamara, ku hlawuriwa mintlawa ya 8 ntsena."
+      },
+      {
+        "number": "5",
+        "text": "Mintlawa leyi yi hlawuriwile hi ku hoxa vuhlolotwana, leswaku exikarhi ka va ka Eliyazara ni le xikarhi ka va ka Itamara ku va ni varhangeri va mintirho ya le Tempeleni, yi nga mintirho ya Xikwembu."
+      },
+      {
+        "number": "6",
+        "text": "Va ka Eliyazara a va hlawula vambirhi hi vuhlolotwana, va ka Itamara vona va hlawula un'we, sweswo sweswo, mavito ya mintlawa ya kona ma ri karhi ma tsariwa hi matsalani Xemaya n'wana Netanele lowa Mulevhi; naswona ntirho lowu a wu endliwa emahlweni ka vanhu lava: Hosi ya tiko, ni tindhuna ta yona, ni muprista Sadoki, na Ahimeleke n'wana Abiyatara, ni varhangeri va mindyangu ya vaprista ni ya Valevhi. 7-18Lawa hi wona mavito ya varhangeri va mintlawa ya vaprista lava hlawuriweke hi vuhlolotwana: 1. Yoyaribi 13. Hupa 2. Yedaya 14. Yexebeyabu 3. Harimi 15. Biliga 4. Seyorimi 16. Imere 5. Malikiya 17. Heziri 6. Miyamini 18. Hapisesi 7. Hakosi 19. Petahiya 8. Abiya 20. Yehezekeli 9. Yexuwa 21. Yakini 10. Xekaniya 22. Gamuli 11. Eliyaxibi 23. Delaya 12. Yakimi 24. Maaziya 19Varhangeri lava ni vanhu va mintlawa ya vona a va nghena entirhweni wa Tempele ya HOSI Xikwembu hi ku landzelelana; hi mukhuva wolowo, a va hlayisa nawu lowu HOSI Xikwembu xa Israele xi wu nyikeke Aroni tata wa vona."
+      },
+      {
+        "title": "Mavito man'wana ya va ka Levhi"
+      }
+    ]
+  },
+  {
+    "number": 25,
+    "sections": [
+      {
+        "title": "Mintlawa ya vayimbeleri va le Tempeleni"
+      },
+      {
+        "number": "1",
+        "text": "Davhida ni varhangeri va va ka Levhi va hlawurile vavanuna van'wana exikarhi ka va ka Asafa, ni va ka Hemani, ni va ka Yedutuni, kutani va va rhwexa ntirho wa ku fambisa rito ni vuyimbeleri, va ri karhi va chaya switende ni haripa, va bananisa ni swiphambati swa nsimbhi. Mavito ya vanhu va kona hi lawa:"
+      },
+      {
+        "number": "2",
+        "text": "Va ka Asafa i Zakuru, na Yosefa, na Netaniya, na Asarela, mufambisi wa vona a ri yena Asafa loyi a a vula rito hi ku lerisiwa hi hosi ya tiko."
+      },
+      {
+        "number": "3",
+        "text": "Va ka Yedutuni i Gedaliya, na Seri, na Yexaya, na Ximeyi, na Haxabiya, na Matitiya; hinkwavo i 6; a va fambisiwa hi tata wa vona Yedutuni, loyi a a vula rito a ri karhi a nkhensa ni ku dzunisa HOSI Xikwembu hi ku chaya xitende."
+      },
+      {
+        "number": "4",
+        "text": "Va ka Hemani i Bukiya, na Mataniya, na Uziele, na Xebuwele, na Yerimoto, na Hananiya, na Hanani, na Eliyata, na Gidaliti, na Rhomamiti-Ezere, na Yoxibekaxa, na Maloti, na Hotiri, na Mahaziyoto."
+      },
+      {
+        "number": "5",
+        "text": "Hinkwavo lava i vana va Hemani muprofeta wa hosi ya tiko. Xikwembu a xi n'wi katekisile hi ku n'wi nyika vana lava va xinuna va 14, ni vanharhu va xisati, hilaha a xi n'wi tshembisile hakona."
+      },
+      {
+        "number": "6",
+        "text": "Vanhu lava hinkwavo a va yimbelela eTempeleni va ri karhi va bananisa swiphambati swa nsimbhi, ni tiharipa, ni switende, va fambisiwa hi tata wa vona. Loko a ri Asafa, na Yedutuni, na Hemani, vona a va fambisiwa hi hosi ya tiko."
+      },
+      {
+        "number": "7",
+        "text": "Ntsengo wa vanhu lava hinkwavo a wu ri 288, loko ku hlayiwa ni vamakwavo lava a va dzunisa HOSI Xikwembu hi ku yimbelela."
+      },
+      {
+        "number": "8",
+        "text": "Hinkwavo a va nghena entirhweni hi ku hlawuriwa hi vuhlolotwana, hambi lavakulu kumbe lavatsongo, lava tivaka ntirho kumbe lava va ha wu dyondzaka. 9-31Vanhu lava va 288 va avanyisiwile hi mintlawa ya 24 hi ku landza mindyangu ya vona, ntlawa wun'wana ni wun'wana wu ri ni vanhu va 12 ni murhangeri wa wona; mavito ya varhangeri va kona hi lawa: 1. Yosefa wa ka Asafa 13. Xubaele 2. Gedaliya 14. Matitiya 3. Zakuru 15. Yerimoto 4. Izri 16. Hananiya 5. Netaniya 17. Yoxibekaxa 6. Bukiya 18. Hanani 7. Yexarela 19. Maloti 8. Yexaya 20. Eliyata 9. Mataniya 21. Hotiri 10. Ximeyi 22. Gidaliti 11. Azarele 23. Mahaziyoto 12. Haxabiya 24. Rhomamiti-Ezere"
+      }
+    ]
+  },
+  {
+    "number": 26,
+    "sections": [
+      {
+        "title": "Varindzi va le tinyangweni"
+      },
+      {
+        "number": "1",
+        "text": "Varindzi va le tinyangweni a va avanyisiwile hi mintlawa. Endyangwini wa va ka Kora, a ku ri na Mexelemiya n'wana Kore, ntukulu wa Abiyasafa. 2-3Mexelemiya loyi a a ri ni vana va 7; mavito ya vona hi ku tlhandlamana ka vona, hi lawa: Zakariya, na Yediyaele, na Zebadiya, na Yatiniele, na Elamu, na Yohanani, na Eli-Howenayi. 4-5 Obede-Edomu a a ri ni vana va 8 hikuva Xikwembu a xi n'wi katekisile; mavito ya vona hi ku tlhandlamana ka vona, hi lawa: Xemaya, na Yozabadi, na Yowa, na Sakara, na Netanele, na Amiele, na Isakara, na Pewuletayi. 6Xemaya n'wana Obede-Edomu na yena ú kumile vana va xinuna lava nga hundzuka varhangeri endyangwini wa ka vona, hikuva a va ri tinhenha. 7Vana va kona hi lava: Otini, na Refaele, na Obede, na Elizabada, na Elihu, na Semakiya; lavambirhi vo hetelela a va tlula vamakwavo hi vunhenha. 8Vavanuna hinkwavo va ndyangu wa ka Obede- Edomu a va ri 62; hinkwavo a va ri tinhenha, va tiva ntirho wa vona. 9Ndyangu wa va ka Mexelemiya wona a wu ri ni vavanuna va 18 lava a va ri tinhenha. 10-11Hosa, wa ndyangu wa ka Merari, yena a a ri ni vana va mune va xinuna, va nga lava: Ximri, na Hilkiya, na Tebaliya, na Zakariya. Ximri a a nga ri mativula, kambe tata wa yena Hosa a a n'wi vekile ku va murhangeri exikarhi ka vamakwavo. Va ka Hosa hinkwavo a va ri 13. 12Varindzi lava va le tinyangweni, swin'we ni varhangeri va mindyangu ya ka vona, a va rhwexiwile mintirho eTempeleni, ku fana ni Valevhi lavan'wana. 13Mintirho leyi ya ku rindza etinyangweni ta Tempele, Valevhi lava a va phakelana yona hi ku hoxa vuhlolotwana, byi hoxiwa hi lavakulu ni lavatsongo hi ku ya hi mindyangu ya ka vona. 14Vuhlolotwana byi kombile Xelemiya ku rindza nyangwa ya le vuxeni; nyangwa ya le n'walungwini yi nyikiwa Zakariya n'wana Xelemiya, munhu wo tlhariha la xiximekaka. 15Obede-Edomu a nyikiwa nyangwa ya le dzongeni ku yi rindza, kutani vanhu va yena va nyikiwa ku rindza yindlu yo hlayisela swakudya eka yona. 16Kutani vuhlolotwana byi komba Xupimi na Hosa ku va varindzi va nyangwa ya le vupeladyambu ni va nyangwa leyi vuriwaka Xalekete, laha gondzo ri sungulaka kona ku tlhandluka. Varindzi a va nghena entirhweni wa vona hi ku landzelelana: 17Enyangweni ya le vuxeni, a ku rindza Valevhi va 6 hi siku, hi ku landzelelana ka vona; kasi enyangweni ya le n'walungwini ni ya le dzongeni, a ku rindza vanhu va mune hi siku; yindlu leyi swakudya a swi hlayisiwa eka yona a yi rindziwa hi mintlawa mimbirhi hi siku, ntlawa wun'we wu ri ni varindzi vambirhi. 18Xivava xa le vupeladyambu bya Tempele a xi rindziwa hi vanhu va mune hi tlhelo ra gondzo ehandle, kasi endzeni a xi rindziwa hi vanhu vambirhi. 19Leyi hi yona mintlawa ya va ka Kora ni va ka Merari lava a va rindza tinyangwa ta Tempele."
+      },
+      {
+        "title": "Varindzi va xuma xa Tempele"
+      },
+      {
+        "title": "Mintirho yin'wana ya Valevhi"
+      }
+    ]
+  },
+  {
+    "number": 27,
+    "sections": [
+      {
+        "title": "Varhangeri va mavuthu ni tiko"
+      },
+      {
+        "number": "1",
+        "text": "Lava hi vona vakulukumba lava a va tirhela hosi Davhida, va ri varhangeri va mindyangu, ni tindhuna ta masocha ya 1 000 ni ya 100, ni valanguteri va tiko. N'hweti yin'wana ni yin'wana, a ku huma mavuthu yo karhi, ya masocha ya 24 000, ma tirha n'hweti hinkwayo, kutani ma nyizela man'wana mavuthu, va endlisa sweswo lembe hinkwaro. Mavito ya vafambisi va mavuthu ya kona hi lawa: 2-15N'hweti Yaxobeyama, n'wana Zabadiele, wa va ka Perese, ndhunankulu ya varhangeri yo rhanga hinkwavo va mavuthu. N'hweti ya Dodayi wa le Ahohi, a seketeriwa hi ndhuna Mikiloto. vumbirhi Benaya, n'wana Yoyada muprista lonkulu. Benaya a a ri un'wana wa ntlawa N'hweti ya wa “tinhenha ta 30”, ni murhangeri wa wona; eku fambiseni ka mavuthu ya vunharhu yena, a a pfunana ni n'wana wa yena Amizabada. N'hweti ya Asahele, makwavo wa Yowabu; loko Asahele a lova, a siviwa hi n'wana wa vumune yena Zebadiya. N'hweti ya Xamihuti, wa va ka Yiziraha. vuntlhanu N'hweti ya vu- Ira, n'wana Ikexe wa le Tekowa. 6 N'hweti ya vu- Helese wa le Peloni, wa va ka Efrayimi. 7 N'hweti ya vu- Sibekayi wa le Huxa, un'wana wa va ka Zera. 8 N'hweti ya vu- Abiezere wa le Anatoto, wa va ka Benjamini. 9 N'hweti ya vu- Maharayi wa le Netofa, wa va ka Zera. 10 N'hweti ya vu- Benaya wa le Piratoni, un'wana wa ka Efrayimi. 11 N'hweti ya vu- Helidayi wa le Netofa, un'wana wa va ka Otiniele. 12"
+      },
+      {
+        "title": "Varhangeri va tinyimba ta Vaisraele"
+      },
+      {
+        "title": "Tinyimba Varhangeri"
+      },
+      {
+        "title": "Vahlayisi va rifuwo ra Davhida, ni mintirho ya vona"
+      },
+      {
+        "title": "Vatsundzuxi va hosi Davhida"
+      }
+    ]
+  },
+  {
+    "number": 28,
+    "sections": [
+      {
+        "title": "Davhida a lerisa ro hetelela ta maakelo ya Tempele"
+      },
+      {
+        "number": "1",
+        "text": "Davhida a hlengeleta varhangeri hinkwavo va Israele eYerusalema, va nga varhangeri va tinyimba ta ka vona, ni vafambisi va mavuthu lama sirhelelaka hosi, ni tindhuna ta mintlawa ya masocha ya 1 000 ni ya 100; naswona a ku ri ni vahlayisi va xuma xa hosi ni xa vana va yona, ni varisi va swifuwo swa le vuhosini, ni valanguteri va le ntsindza, ni tinhenha, ni vakulukumba lavan'wana hinkwavo."
+      },
+      {
+        "number": "2",
+        "text": "Hosi Davhida a suka a yima, kutani a ku: “Varikwerhu, n'wina vanhu va mina, ndzi yingiseni! Ndzi vile ni makungu ya ku aka yindlu leyi Areka ya Ntwanano wa HOSI Xikwembu yi nga ta vekiwa eka yona, yi nga yindlu leyi Xikwembu xa hina xi nga ta tikomba eka yona. A ndzi tilulamisele ku yi aka,"
+      },
+      {
+        "number": "3",
+        "text": "kambe Xikwembu xi ndzi hlamurile xi ku: ‘U vile munhu wa tinyimpi, u halatile ngati, hikokwalaho u nga ka u nga ndzi akeli yindlu.’"
+      },
+      {
+        "number": "4",
+        "text": "Hambiswiritano, HOSI Xikwembu xa Israele xi hlawurile mina exikarhi ka vamakwerhu ku va hosi ya Israele vutomi bya mina hinkwabyo. A xi hlawurile Yuda kokwa wa hina ku va murhangeri wa vamakwavo, kutani endyangwini wa tatana, Xikwembu xi ndzi tsakerile, xi ndzi hlawula ku va hosi ya Vaisraele hinkwavo."
+      },
+      {
+        "number": "5",
+        "text": "Kutani exikarhi ka vana lavo tala va xinuna lava HOSI Xikwembu xi ndzi nyikeke vona, xi hlawurile Solomoni ku va exiluvelweni xa vuhosi, a fuma tiko ra xona ra Israele."
+      },
+      {
+        "number": "6",
+        "text": "Kutani Xikwembu xi ndzi tivisile xi ku: ‘Loyi a nga ta aka Tempele ya mina ni swivava swa yona, i Solomoni n'wana wa wena, hikuva mina HOSI ndzi n'wi hlawurile leswaku a va n'wana wa mina, na mina ndzi va tata wa yena."
+      },
+      {
+        "number": "7",
+        "text": "Loko a ya emahlweni a hlayisa swileriso swa mina ni milawu ya mina ku fana ni namuntlha, ndzi ta tiyisa mfumo wa yena hilaha ku nga heriki.’"
+      },
+      {
+        "number": "8",
+        "text": "Hikokwalaho n'wina Vaisraele hinkwenu, nhlengeletano ya HOSI Xikwembu, ndzi vulavula na n'wina Xikwembu xa hina xi ri karhi xi swi twa, ndzi ri: Dyondzani milawu hinkwayo ya HOSI Xikwembu xa n'wina, mi yi hlayisa; loko mi endla sweswo, mi ta tshama etikweni leri ro saseka, mi tlhela mi ri siyela vana va n'wina, ri va ndzhaka ya vona hilaha ku nga heriki."
+      },
+      {
+        "number": "9",
+        "text": "“Na wena Solomoni n'wananga, amukela Xikwembu xa vatata wa wena, u xi tirhela hi mbilu ya wena hinkwayo, ni moya lowunene, hikuva HOSI Xikwembu xi kambela timbilu hinkwato, xi hatla xi vona makungu ni miehleketo ya munhu. Xi ta tsakela ku kumiwa hi wena loko u xi lava, kambe loko u xi fularhela, xi ta ku cukumetela makumu."
+      },
+      {
+        "number": "10",
+        "text": "Tsundzuka leswi: HOSI Xikwembu xi ku hlawurile leswaku u va wena loyi a nga ta aka Tempele ni xivandla xa yona lexo hlawuleka. Kutani sweswi tiya nhlana, u sungula ku tirha!”"
+      },
+      {
+        "number": "11",
+        "text": "Davhida a nyika Solomoni n'wana wa yena exifaniso xa Tempele lexi kombaka mimpimo ya rikupakupa, ni ya tindlu tin'wana ta Tempele; xifaniso a xi komba mimpimo ya vuhlayiselo bya xuma, ni ya vuako bya swithezi, ni ya makamari ya le ndzeni, ni ya xivandla lexo hlawuleka ngopfu xa le mpfungwe."
+      },
+      {
+        "number": "12",
+        "text": "Davhida a byela Solomoni mimpimo hinkwayo leyi a a yi ehleketa, ya swivava swa Tempele, ni ya makamari lama rhendzelaka swivava leswi, ni ya vuhlayiselo bya xuma xa Tempele, ni ya makamari yo hlayisela ka wona swilo leswi humeseriwaka Xikwembu."
+      },
+      {
+        "number": "13",
+        "text": "Davhida a nyika Solomoni mavito ya lava welaka emintlaweni ya vaprista ni ya Valevhi; a n'wi tivisa mintirho hinkwayo leyi faneleke ku tirhiwa eTempeleni, ni nongonoko wa swibya hinkwaswo leswi tirhisiwaka kona."
+      },
+      {
+        "number": "14",
+        "text": "A n'wi lerisa mpimo wa nsuku ni silivhere, lowu fanelaka ku tirhisiwa loko ku vumbiwa swibya leswi swa mintirho ya Tempele."
+      },
+      {
+        "number": "15",
+        "text": "A n'wi byela ni ntiko wa nsuku ni silivhere, lowu nga ta vumba switlhoma-timboni, ni timboni ta kona, hi ku ya hi matirhisele ya swona."
+      },
+      {
+        "number": "16",
+        "text": "Davhida a komba Solomoni mpimo wa nsuku ni silivhere, lowu nga ta tirhisiwa ku endla matafula ya xinkwa xa magandzelo."
+      },
+      {
+        "number": "17",
+        "text": "A n'wi lerisa ntiko wa nsuku lowo tenga, lowu nga ta endla tiforoko, ni minkambana, ni swikhuwana, ni tindyelo, a n'wi komba ni mpimo wa silivhere lowu nga ta endla minkambana yin'wana."
+      },
+      {
+        "number": "18",
+        "text": "A n'wi lerisa ni mpimo wa nsuku lowu tenga, lowu nga ta aka alitari ya mirhi ya risuna, ni golonyi ya Tempele, ni tikerubu leti tlharamulaka timpapa ti funengeta Areka ya Ntwanano wa HOSI Xikwembu."
+      },
+      {
+        "number": "19",
+        "text": "Kutani Davhida a ku: “Mimpimo leyi hinkwayo, leyi nga ta tirhisiwa eku akeni ta Tempele, HOSI Xikwembu xi ndzi tivisile yona, kutani mina ndzi yi hlayisile hi ku yi tsala.”"
+      },
+      {
+        "number": "20",
+        "text": "Davhida a engeta a byela Solomoni n'wana wa yena, a ku: “Tiya swinene n'wananga, u nga kanakani, u nghena entirhweni; naswona u nga chavi, u nga heli mbilu, hikuva HOSI Xikwembu, xona Xikwembu xa mina, xi ta va na wena. A xi nga ku tshiki, a xi nga ku rivali, u kondza u heta ntirho hinkwawo, u lulamisa hinkwaswo leswi nga ta tirhisiwa eTempeleni."
+      },
+      {
+        "number": "21",
+        "text": "Mintlawa ya vaprista ni ya Valevhi yi tilulamisele ku tirha mintirho hinkwayo ya le Tempeleni; naswona ku ni vanhu lava tivaka mintirho ya tinxaka-xaka, lava tiyimiseleke ku ku pfuna. Vanhu hinkwavo va tiko ni valanguteri va vona va le mavokweni ya wena.”"
+      }
+    ]
+  },
+  {
+    "number": 29,
+    "sections": [
+      {
+        "title": "Tinyiko ta Vaisraele to aka Tempele"
+      },
+      {
+        "number": "1",
+        "text": "Kutani Davhida a vulavula na nhlengeletano hinkwayo, a ku: “Solomoni n'wana wa mina, hi yena ntsena loyi a nga hlawuriwa hi Xikwembu, kambe wa ha ri lontshwa, a nga si tiva ntirho wa yena; naswona Tempele leyi nga ta akiwa, yi akeriwa HOSI Xikwembu, ku nga ri munhu wa nyama, kutani ntirho wa kona wu ta tika."
+      },
+      {
+        "number": "2",
+        "text": "Hikokwalaho ndzi tikarhatile ndzi hlengeleta swo aka ni ku sasekisa ha swona yindlu ya Xikwembu xanga, swi nga leswi: Nsuku, ni silivhere, ni koporo, ni nsimbhi, ni timhandze; ndzi lavile ni maribye layo tala ya nkoka ya ‘onikisi’, ni ya ntima, ni ya mavalavala, ni lama nga ta vekeriwa eswiambalweni swa vaprista, ni maribye yo rhetela yo nameketa emakhumbini."
+      },
+      {
+        "number": "3",
+        "text": "Ehandle ka swilo hinkwaswo leswi ndzi swi hlengeleteke, swo aka ha swona yindlu leyo hlawuleka, mina n'winyi ndzi humesa nyiko ya mina ya nsuku ni silivhere, ndzi humesela yindlu ya Xikwembu xanga hi ku tsaka."
+      },
+      {
+        "number": "4",
+        "text": "Nsuku lowu ndzi wu humesaka hi lowo tenga wa le Ofiri, wo tlulanyana tithani ta 120, ku tika ka wona; na yona silivhere ya kona hi leyo tenga, yo tika ku tlula tithani ta 280. Vatirhi va ta tirhisa nsuku lowu ni silivhere leyi ku sasekisa makhumbi ya Tempele,"
+      },
+      {
+        "number": "5",
+        "text": "ni ku endla swibya ni swingolongondzwana hinkwaswo leswi nga ta tirhisiwa eTempeleni. Hikokwalaho, na n'wina tinyiketeni mi humesa swilo swa n'wina hi ku tsaka, mi humesela HOSI Xikwembu!”"
+      },
+      {
+        "number": "6",
+        "text": "Kavaloko varhangeri va mindyangu, ni vafambisi va tinyimba ta Israele, ni tindhuna ta mintlawa ya masocha ya 1 000 ni ya 100, ni valanguteri va mintirho ya le ntsindza, hinkwavo va humesa tinyiko ta vona, va nga sindzisiwanga hi munhu."
+      },
+      {
+        "number": "7",
+        "text": "Leswi va swi humeseleke yindlu ya Xikwembu ni mintirho ya yona, hi leswi: Nsuku wo tika ku tlulanyana tithani ta 200, ni mali ya nsuku yo ringana swingwece swa 10 000, ni silivhere yo tika ku tlula tithani ta 400, ni koporo yo lava ku ringana tithani ta 740 hi ku tika, ni nsimbhi yo tika ku tlulanyana tithani ta 4 000."
+      },
+      {
+        "number": "8",
+        "text": "Naswona lava a va ri ni maribye ya nkoka, a va ma tisa evuhlayiselweni bya xuma xa HOSI Xikwembu, ma amukeriwa hi Yehiele wa le Gerixoni."
+      },
+      {
+        "number": "9",
+        "text": "Kavaloko Vaisraele va tsaka ku vona tinyiko leti vanhu va ti humeseke hi ku titwa, hikuva varhangeri a va humesile hi timbilu ta vona hinkwato, va humesela HOSI Xikwembu va tsakile. Na yena hosi Davhida a tsakisiwa swinene hi manyikele lawa."
+      },
+      {
+        "title": "Hosi Davhida a tlangela Xikwembu"
+      },
+      {
+        "number": "10",
+        "text": "Kutani Davhida a tlangela HOSI Xikwembu emahlweni ka nhlengeletano hinkwayo, a ku: “We HOSI, Xikwembu xa tata wa hina Yakobo, u fanele ku tlangeriwa minkarhi hinkwayo."
+      },
+      {
+        "number": "11",
+        "text": "Vukulu, ni matimba, ni ku twala, ni ku fuma, ni ku dzuneka, swi le ka wena we HOSI. Hinkwaswo leswi nga tilweni ni laha misaveni i swa wena. Hi wena la fumaka ni ku rhangela swilo hinkwaswo."
+      },
+      {
+        "number": "12",
+        "text": "Vanhu va nyikiwa vukosi ni vukulukumba hi wena, hi wena la fambisaka swilo hinkwaswo; ntamu ni vunhenha swi le ka wena, vanhu hinkwavo va kurisiwa ni ku tiyisiwa hi wena ntsena."
+      },
+      {
+        "number": "13",
+        "text": "Hikokwalaho ha ku tlangela we Xikwembu xa hina, hi twarisa vito ra wena lero saseka!”"
+      },
+      {
+        "number": "14",
+        "text": "Davhida a engeta a ku: “Mina a ndzi nchumu, ni vanhu va mina a hi nchumu! Xana hi nga ku humesela yini xana? Hinkwaswo leswi hi nga na swona swi huma eka wena, kutani ho ku tlherisela leswi nga swa wena!"
+      },
+      {
+        "number": "15",
+        "text": "Emahlweni ka wena, hi valuveri ntsena, a hi na rito, ho fana ni vatata wa hina. Masiku ya ku hanya ka hina ma hatla ma hundza, ma nyamalala kukotisa papa."
+      },
+      {
+        "number": "16",
+        "text": "We HOSI, Xikwembu xa hina, hi hlengeletile nhundzu ya ku ku akela yindlu leyo hlawuleka, kambe nhundzu ya kona hinkwayo hi nyikiwile hi wena, hikuva hinkwaswo i swa wena."
+      },
+      {
+        "number": "17",
+        "text": "Ndza swi tiva leswaku wena Xikwembu xanga, u kambela mbilu ya munhu, u lava leswaku a hanya hi ndlela leyi lulameke. Mina ndzi humesile tinyiko hi mbilu yo basa, kutani vanhu lava yimeke emahlweni ka wena va ndzi tsakisile loko na vona va ku humesela tinyiko va tsakile."
+      },
+      {
+        "number": "18",
+        "text": "We HOSI, Xikwembu xa vatata wa hina Abrahama na Isaka na Yakobo, minkarhi hinkwayo dyondzisa vanhu va wena ku va ni makungu layo tano etimbilwini ta vona, va anakanya wena ntsena."
+      },
+      {
+        "number": "19",
+        "text": "We HOSI, ndzi kombela leswaku u nyika Solomoni n'wana wa mina matimba ya ku hlayisa swileriso swa wena, ni switsundzuxo swa wena, ni milawu ya wena, leswaku a ta aka Tempele hi nhundzu leyi ndzi yi hlengeleteke.”"
+      },
+      {
+        "title": "Ta Solomoni loko a vekiwa ku va hosi"
+      },
+      {
+        "number": "20",
+        "text": "Kutani Davhida a vulavula ni nhlengeletano hinkwayo, a ku: “Tlangelani HOSI, Xikwembu xa n'wina!” Hiloko nhlengeletano hinkwayo yi tlangela HOSI, Xikwembu xa vatata wa vona, va korhamisa tinhloko va xi khongela, kutani va tiboha ku tirhela hosi ya tiko."
+      },
+      {
+        "number": "21",
+        "text": "Hi siku leri tlhandlamaka, va humesela HOSI Xikwembu magandzelo ya ku nkhensa ni magandzelo lama hisiwaka, va tlhava tinkuzi ta 1 000, ni tinyimpfu ta makhuna ta 1 000, ni swinyimpfana swa 1 000, va chela swakunwa swa kona swa magandzelo, va humesa ni man'wana magandzelo layo tala hi vito ra Vaisraele hinkwavo."
+      },
+      {
+        "number": "22",
+        "text": "Kutani va dya va tlhela va nwa, va cina emahlweni ka HOSI Xikwembu va tsakile swinene. Hiloko va engeta va veka Solomoni n'wana Davhida ku va hosi, va n'wi chela mafurha enhlokweni leswaku a fambisa vanhu va Xikwembu, va chela na Sadoki leswaku a va muprista."
+      },
+      {
+        "number": "23",
+        "text": "Kutani Solomoni a tshama exiluvelweni lexi nga vekiwa hi HOSI Xikwembu, a fuma ematshan'wini ya Davhida tata wa yena. Xikwembu xi n'wi katekisa, ni Vaisraele hinkwavo va n'wi yingisa."
+      },
+      {
+        "number": "24",
+        "text": "Varhangeri hinkwavo va Israele, ni tinhenha hinkwato, ni vana va hosi Davhida hinkwavo va hlambanya ku tirhela Solomoni."
+      },
+      {
+        "number": "25",
+        "text": "HOSI Xikwembu xi nyika Solomoni endzhuti emahlweni ka Vaisraele, xi tiyisa vuhosi bya yena ku tlula bya tihosi tin'wana leti nga tshama ti va kona exikarhi ka Vaisraele."
+      },
+      {
+        "title": "Ta ku fa ka hosi Davhida"
+      },
+      {
+        "number": "26",
+        "text": "Davhida n'wana Yese ú fumile tiko hinkwaro ra Israele"
+      },
+      {
+        "number": "27",
+        "text": "malembe yo ringana 40: Ú fumile malembe ya 7 a ri le Hebroni, a fuma malembe ya 33 a ri le Yerusalema."
+      },
+      {
+        "number": "28",
+        "text": "Loko Davhida a fa, a a kurile swinene, a ri ni malembe layo tala, a fuwile swinene, naswona vanhu a va ha n'wi komba xichavo. Kutani Solomoni n'wana wa yena a sala a fuma."
+      },
+      {
+        "number": "29",
+        "text": "Matimu hinkwawo ya hosi Davhida, ku sukela eku sunguleni ku ya fika emakumu, ma tsariwile etibukwini leti vuriwaka “Mintirho ya Samiele mavonakule”, ni “Mintirho ya muprofeta Natani”, ni “Mintirho ya Gadi munhu wa swivono”."
+      },
+      {
+        "number": "30",
+        "text": "Hinkwaswo leswi Davhida a a fumisa xiswona swi tsariwile etibukwini teto, naswona ku tsariwile ni ta vunhenha bya yena, ni ta hinkwaswo leswi humeleleke evutomini bya yena, exikarhi ka Vaisraele ni le matikweni lama vandzakaneke na vona."
+      }
+    ]
+  }
+]

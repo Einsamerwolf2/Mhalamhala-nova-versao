@@ -87,6 +87,44 @@ describe('texto bíblico', () => {
     expect(isBibleChapterPartial('II Samiele', 1)).toBe(false)
   })
 
+  it('integra os 13 livros novos e mantém indisponíveis os capítulos sem texto', () => {
+    const newBooks = [
+      ['Esaya', 66],
+      ['Estere', 10],
+      ['Ezra', 10],
+      ['I Tikronika', 29],
+      ['II Tikronika', 36],
+      ['Mudyondzisi', 12],
+      ['Nehemiya', 13],
+      ['Pisalema', 150],
+      ['Risimu ra Tinsimu', 8],
+      ['Swirilo', 5],
+      ['Swivuriso', 31],
+      ['Yeremiya', 52],
+      ['Yobo', 42],
+    ] as const
+    for (const [book, lastChapter] of newBooks) {
+      const sections = bibleChapter(book, 1)
+      expect(sections, `${book} 1`).toBeDefined()
+      expect(chapterVerses(sections!).length, `${book} 1 verses`).toBeGreaterThan(0)
+      expect(searchBibleText(chapterVerses(sections!)[0].text)).toEqual(expect.arrayContaining([
+        expect.objectContaining({ book, chapter: 1 }),
+      ]))
+      expect(bibleChapter(book, lastChapter), `${book} ${lastChapter}`).toBeDefined()
+    }
+    expect(bibleChapter('Yeremiya', 25)).toBeUndefined()
+    expect(bibleChapter('Yobo', 37)).toBeUndefined()
+  })
+
+  it('preserva traduções opcionais abaixo do texto do versículo', () => {
+    expect(chapterVerses([
+      { number: '1', text: 'Texto original.', translation: 'Texto traduzido.' },
+      { number: '1', text: 'Continuação.', continuation: true, translation: 'Continuação traduzida.', },
+    ])).toEqual([
+      { number: '1', text: 'Texto original. Continuação.', translation: 'Texto traduzido. Continuação traduzida.' },
+    ])
+  })
+
   it('preserva a continuação após um título e não confunde números no texto com versículos', () => {
     const sections = bibleChapter('Genesa', 2)!
     const index = sections.findIndex((section) => 'number' in section && section.number === '4')

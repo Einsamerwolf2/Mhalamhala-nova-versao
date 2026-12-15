@@ -7,6 +7,8 @@ describe('dados dos restantes livros bíblicos', () => {
     const separateFiles = [
       'Genesa', 'Eksoda', 'Levhitika', 'Tinhlayo', 'Duteronoma',
       'Yoxuwa', 'Vaavanyisi', 'Rhuti', 'I Samiele', 'II Samiele', 'I Tihosi', 'II Tihosi',
+      'Esaya', 'Estere', 'Ezra', 'I Tikronika', 'II Tikronika', 'Mudyondzisi', 'Nehemiya',
+      'Pisalema', 'Risimu ra Tinsimu', 'Swirilo', 'Swivuriso', 'Yeremiya', 'Yobo',
     ]
     const expected = [...oldTestamentBooks, ...newTestamentBooks]
       .map(({ name }) => name)

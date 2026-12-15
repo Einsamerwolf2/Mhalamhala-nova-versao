@@ -1,11 +1,11 @@
 import { Stack, useLocalSearchParams, useRouter } from 'expo-router'
 import * as Clipboard from 'expo-clipboard'
 import { useRef, useState } from 'react'
-import { Modal, Pressable, ScrollView, Share, Text, View } from 'react-native'
+import { Image, Modal, Pressable, ScrollView, Share, Text, View } from 'react-native'
 import type { ScrollViewInstance } from 'react-native'
 import { useSafeAreaInsets } from 'react-native-safe-area-context'
-import Svg, { Path, Rect } from 'react-native-svg'
 import { newTestamentBooks, oldTestamentBooks } from '../../src/data/bibleBooks'
+import { SelectionActionPanel } from '../../src/components/SelectionActionPanel'
 import { bibleChapter, bibleSelectionText, chapterVerses, isBibleChapterPartial } from '../../src/lib/bibleText'
 import { highlightColors, type HighlightColor } from '../../src/lib/lyricHighlights'
 import { lyricShareMessage } from '../../src/lib/lyricSelection'
@@ -21,6 +21,7 @@ export default function BibleChapter() {
   const scroll = useRef<ScrollViewInstance>(null)
   const [picker, setPicker] = useState<'book' | 'chapter' | null>(null)
   const [selected, setSelected] = useState<string[]>([])
+  const [showTranslation, setShowTranslation] = useState(false)
   const [actionMessage, setActionMessage] = useState('')
   const [selectionChapter, setSelectionChapter] = useState({ bookName, chapterParam })
   const book = books.find((item) => item.name === bookName)
@@ -29,6 +30,7 @@ export default function BibleChapter() {
   if (selectionChapter.bookName !== bookName || selectionChapter.chapterParam !== chapterParam) {
     setSelectionChapter({ bookName, chapterParam })
     setSelected([])
+    setShowTranslation(false)
     setActionMessage('')
   }
 
@@ -43,6 +45,7 @@ export default function BibleChapter() {
   const control = { minHeight: 48, paddingHorizontal: 12, borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface, borderRadius: 10, flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between' } as const
   const sections = bibleChapter(book.name, chapter)
   const verses = sections ? chapterVerses(sections) : []
+  const hasTranslation = sections?.some((section) => 'number' in section && Boolean(section.translation?.trim())) ?? false
   const chapterId = `${book.name}:${chapter}`
   const chosen = verses.filter((verse) => selected.includes(verse.number))
   const selectionText = bibleSelectionText(book.name, chapter, verses, selected)
@@ -86,9 +89,23 @@ export default function BibleChapter() {
           <Text style={{ color: colors.text, fontSize: 16 }}>{chapter}</Text>
           <Text style={{ color: colors.muted }}> ▼</Text>
         </Pressable>
+        <Pressable
+          accessibilityRole="button"
+          accessibilityLabel="Tradução para português"
+          accessibilityState={{ expanded: showTranslation }}
+          onPress={() => setShowTranslation((visible) => !visible)}
+          style={{ width: 48, minHeight: 48, alignItems: 'center', justifyContent: 'center', borderWidth: 1, borderColor: colors.border, backgroundColor: colors.surface, borderRadius: 10 }}
+        >
+          <Image source={require('../../assets/translation.png')} style={{ width: 28, height: 28 }} />
+        </Pressable>
       </View>
+      {showTranslation && !hasTranslation ? (
+        <Text style={{ color: colors.muted, fontStyle: 'italic', textAlign: 'right' }}>
+          Tradução ainda não disponível. Será adicionada numa versão futura.
+        </Text>
+      ) : null}
       {sections ? (
-        <ScrollView key={`${chapterId}:${targetVerse ?? ''}`} ref={scroll} style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: 24 }}>
+        <ScrollView key={`${chapterId}:${targetVerse ?? ''}`} ref={scroll} style={{ flex: 1 }} contentContainerStyle={{ paddingBottom: 24 + insets.bottom }}>
           {isBibleChapterPartial(book.name, chapter) ? (
             <Text accessibilityRole="alert" style={{ color: colors.accent, marginBottom: 12, fontWeight: '600' }}>
               Este capítulo está incompleto e ainda em revisão.
@@ -117,6 +134,11 @@ export default function BibleChapter() {
                 <Text style={{ color: highlight?.text ?? colors.text, fontSize: settings.fontSize, lineHeight: Math.round(settings.fontSize * 1.55) }}>
                   {!section.continuation && <Text style={{ color: highlight?.text ?? colors.primary, fontWeight: '700' }}>{section.number} </Text>}{section.text}
                 </Text>
+                {showTranslation && section.translation?.trim() ? (
+                  <Text style={{ color: colors.muted, fontSize: settings.fontSize, lineHeight: Math.round(settings.fontSize * 1.55), fontStyle: 'italic', marginTop: 4 }}>
+                    {section.translation}
+                  </Text>
+                ) : null}
               </Pressable>
             )
           })}
@@ -130,50 +152,20 @@ export default function BibleChapter() {
         </Text>
       )}
       {chosen.length > 0 && (
-        <View style={{ padding: 12, marginBottom: insets.bottom, gap: 10, borderWidth: 1, borderColor: colors.border, borderTopWidth: 3, borderTopColor: colors.accent, borderRadius: 16, backgroundColor: colors.surface }}>
-          <View style={{ flexDirection: 'row', alignItems: 'center', justifyContent: 'space-between', gap: 8 }}>
-            <View style={{ flex: 1 }}>
-              <Text numberOfLines={2} style={{ color: colors.text, fontSize: 16, fontWeight: '700' }}>{selectionReference}</Text>
-              <Text style={{ color: colors.muted, fontSize: 12 }}>{chosen.length} {chosen.length === 1 ? 'versículo selecionado' : 'versículos selecionados'}</Text>
-            </View>
-            <Pressable accessibilityRole="button" accessibilityLabel="Limpar seleção" onPress={() => { setSelected([]); setActionMessage('') }}
-              style={{ width: 44, height: 44, alignItems: 'center', justifyContent: 'center', borderRadius: 12, backgroundColor: colors.background }}>
-              <Text style={{ color: colors.text, fontSize: 24 }}>×</Text>
-            </Pressable>
-          </View>
-          <View style={{ flexDirection: 'row', justifyContent: 'space-around', alignItems: 'center', borderRadius: 12, backgroundColor: colors.background }}>
-            {(Object.keys(highlightColors) as HighlightColor[]).map((color) => {
-              const active = chosen.every((verse) => {
-                const saved = bibleHighlights[chapterId]?.[verse.number]
-                return saved?.text === verse.text && saved.color === color
-              })
-              return (
-                <Pressable key={color} accessibilityRole="button" accessibilityLabel={`Marcar em ${color}`} accessibilityState={{ selected: active }} onPress={() => void mark(color)}
-                  style={{ minWidth: 44, minHeight: 48, alignItems: 'center', justifyContent: 'center' }}>
-                  <View style={{ width: 32, height: 32, borderRadius: 16, backgroundColor: highlightColors[color].background, borderWidth: active ? 3 : 1, borderColor: active ? colors.primary : colors.border }} />
-                </Pressable>
-              )
-            })}
-          </View>
-          <View style={{ flexDirection: 'row', gap: 8 }}>
-            {([
-              { label: 'Copiar', action: copy, icon: 'copy' },
-              { label: 'Partilhar', action: share, icon: 'share' },
-              { label: 'Remover marcação', action: () => mark(null), icon: 'remove' },
-            ] as const).map(({ label, action, icon }) => (
-              <Pressable key={label} accessibilityRole="button" accessibilityLabel={label} onPress={() => void action()}
-                style={{ flex: 1, minHeight: 64, padding: 6, alignItems: 'center', justifyContent: 'center', gap: 4, borderRadius: 12, backgroundColor: colors.background }}>
-                <Svg width={21} height={21} viewBox="0 0 24 24" fill="none" stroke={colors.primary} strokeWidth={1.8} strokeLinecap="round" strokeLinejoin="round">
-                  {icon === 'copy' ? <><Rect x={8} y={7} width={11} height={14} rx={2} /><Path d="M16 7V5a2 2 0 0 0-2-2H7a2 2 0 0 0-2 2v11a2 2 0 0 0 2 2h1" /></>
-                    : icon === 'share' ? <><Path d="M12 15V3m-4 4 4-4 4 4" /><Path d="M5 12v6a3 3 0 0 0 3 3h8a3 3 0 0 0 3-3v-6" /></>
-                      : <><Path d="m4 15 8-8 7 7-6 6H8l-4-4a1 1 0 0 1 0-1Z" /><Path d="m9 10 7 7M13 20h7" /></>}
-                </Svg>
-                <Text numberOfLines={2} style={{ color: colors.text, fontSize: 12, fontWeight: '600', textAlign: 'center' }}>{label}</Text>
-              </Pressable>
-            ))}
-          </View>
-          {actionMessage ? <Text accessibilityLiveRegion="polite" style={{ color: colors.text, textAlign: 'center' }}>{actionMessage}</Text> : null}
-        </View>
+        <SelectionActionPanel
+          heading={selectionReference}
+          selectionLabel={`${chosen.length} ${chosen.length === 1 ? 'versículo selecionado' : 'versículos selecionados'}`}
+          activeColors={(Object.keys(highlightColors) as HighlightColor[]).filter((color) => chosen.every((verse) => {
+            const saved = bibleHighlights[chapterId]?.[verse.number]
+            return saved?.text === verse.text && saved.color === color
+          }))}
+          actionMessage={actionMessage}
+          bottomInset={insets.bottom}
+          onClear={() => { setSelected([]); setActionMessage('') }}
+          onMark={(color) => void mark(color)}
+          onCopy={() => void copy()}
+          onShare={() => void share()}
+        />
       )}
       <Modal visible={picker !== null} transparent animationType="fade" onRequestClose={() => setPicker(null)}>
         <View style={{ flex: 1, backgroundColor: '#0009', justifyContent: 'center', padding: 24 }}>

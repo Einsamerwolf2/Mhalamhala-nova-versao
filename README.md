@@ -45,7 +45,7 @@ Para adicionar texto autorizado, usa o mesmo formato JSON em todos os livros. Os
 }
 ```
 
-Cada capítulo usa `number` e `sections`; cada secção é um título (`{ "title": "..." }`) ou um versículo (`{ "number": "1", "text": "..." }`). `continuation: true` é opcional quando o texto de um versículo continua depois de um título ou de uma quebra. Repete a estrutura para os capítulos seguintes, mantendo os números como texto nos versículos. Os capítulos que ainda não forem adicionados continuarão indicados como indisponíveis. O texto adicionado será incluído automaticamente na leitura, partilha e pesquisa global. Confirma os capítulos, versículos e pontuação com a tua fonte.
+Cada capítulo usa `number` e `sections`; cada secção é um título (`{ "title": "..." }`) ou um versículo (`{ "number": "1", "text": "..." }`). `continuation: true` é opcional quando o texto de um versículo continua depois de um título ou de uma quebra. Uma tradução portuguesa revista pode ser guardada no campo opcional `translation` do versículo; o botão de tradução mostra esse texto por baixo do original, em itálico. Se ainda não houver traduções, a app informa que não estão disponíveis. Repete a estrutura para os capítulos seguintes, mantendo os números como texto nos versículos. Os capítulos que ainda não forem adicionados continuarão indicados como indisponíveis. O texto adicionado será incluído automaticamente na leitura, partilha e pesquisa global. Confirma os capítulos, versículos e pontuação com a tua fonte.
 
 ### Cifras (acordes)
 - **Dois modos**, à escolha em cada cântico e por defeito nas Definições:

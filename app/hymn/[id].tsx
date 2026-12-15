@@ -8,6 +8,7 @@ import { GuitarChordDiagram } from '../../src/components/GuitarChordDiagram'
 import { HymnFooter } from '../../src/components/HymnFooter'
 import { KeyboardNoteDiagram } from '../../src/components/KeyboardNoteDiagram'
 import { LyricSelection } from '../../src/components/LyricSelection'
+import { SelectionActionPanel } from '../../src/components/SelectionActionPanel'
 import { displayChord, parseChordLine, resolveStanzaChords, type ChordMode } from '../../src/lib/chords'
 import { hymnById, neighbours } from '../../src/lib/catalogue'
 import { isDesktop } from '../../src/lib/desktop'
@@ -286,26 +287,21 @@ export default function HymnScreen() {
       <HymnFooter hymnNumber={hymn.number} />
     </ScrollView>
     {tab === 'lyrics' && chosenBlocks.length > 0 && (
-      <View style={{ padding: 10, paddingBottom: 10 + insets.bottom, gap: 8, borderTopWidth: 1, borderTopColor: colors.border, backgroundColor: colors.surface }}>
-        <Text style={{ color: colors.text, textAlign: 'center' }}>{chosenBlocks.length} {chosenBlocks.length === 1 ? 'trecho selecionado' : 'trechos selecionados'}</Text>
-        <View style={{ flexDirection: 'row', justifyContent: 'center', flexWrap: 'wrap', gap: 6 }}>
-          <Btn label="Copiar" onPress={() => void copy()} />
-          <Btn label="Partilhar" onPress={() => void share()} />
-          {chosenBlocks.length === 1 && <Btn label="Selecionar parte" onPress={() => setPartial(true)} />}
-          <Btn label="Limpar seleção" onPress={() => { setSelected([]); setActionMessage('') }} />
-        </View>
-        <View style={{ flexDirection: 'row', justifyContent: 'center', flexWrap: 'wrap', gap: 6 }}>
-          <Pressable accessibilityRole="button" accessibilityLabel="Remover marcação" onPress={() => void mark(null)}
-            style={[styles.swatch, { borderColor: colors.border, backgroundColor: colors.background }]}>
-            <Text style={{ color: colors.text, fontSize: 20 }}>×</Text>
-          </Pressable>
-          {(Object.keys(highlightColors) as HighlightColor[]).map((color) => (
-            <Pressable key={color} accessibilityRole="button" accessibilityLabel={`Marcar em ${color}`} onPress={() => void mark(color)}
-              style={[styles.swatch, { backgroundColor: highlightColors[color].background, borderColor: colors.border }]} />
-          ))}
-        </View>
-        {actionMessage ? <Text accessibilityLiveRegion="polite" style={{ color: colors.text, textAlign: 'center' }}>{actionMessage}</Text> : null}
-      </View>
+      <SelectionActionPanel
+        heading={`${hymn.number} · ${hymn.title}`}
+        selectionLabel={`${chosenBlocks.length} ${chosenBlocks.length === 1 ? 'trecho selecionado' : 'trechos selecionados'}`}
+        activeColors={(Object.keys(highlightColors) as HighlightColor[]).filter((color) => chosenBlocks.every((block) => {
+          const saved = lyricHighlights[hymn.id]?.[block.key]
+          return saved?.text === block.text && saved.color === color
+        }))}
+        actionMessage={actionMessage}
+        bottomInset={insets.bottom}
+        onClear={() => { setSelected([]); setActionMessage('') }}
+        onMark={(color) => void mark(color)}
+        onCopy={() => void copy()}
+        onShare={() => void share()}
+        onSelectPart={chosenBlocks.length === 1 ? () => setPartial(true) : undefined}
+      />
     )}
     <Modal visible={partial && chosenBlocks.length === 1} transparent animationType="fade" onRequestClose={() => setPartial(false)}>
       <View style={{ flex: 1, justifyContent: 'center', padding: 20, backgroundColor: '#0009' }}>
@@ -330,7 +326,6 @@ const styles = StyleSheet.create({
   stanza: { marginBottom: 24 },
   fav: { minWidth: 44, minHeight: 44, alignItems: 'center', justifyContent: 'center' },
   translation: { width: 44, height: 44, marginLeft: 'auto', alignItems: 'center', justifyContent: 'center' },
-  swatch: { width: 44, height: 44, borderWidth: 1, borderRadius: 8, alignItems: 'center', justifyContent: 'center' },
   h: { fontSize: 18, fontWeight: '600', marginTop: 12 },
   diagrams: { flexDirection: 'row', flexWrap: 'wrap', gap: 12 },
 })
