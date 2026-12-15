@@ -1,5 +1,11 @@
 # Changelog
 
+## 2.0.0 (teste)
+- Atualização da aplicação para a versão 2.0.0.
+- Remove o campo adicional de acesso direto pelo número e o cartão “Continuar” da página inicial.
+- Mantém a pesquisa rápida pelo número ou início do título.
+- Mantém favoritos, listas, cifras pessoais e dados bíblicos totalmente locais.
+
 ## 1.0.2 (em preparação)
 - Adiciona textos de Eksoda, Levhitika, Tinhlayo e Duteronoma, sujeitos a revisão.
 - Atualiza o painel de seleção de versículos e o favicon da aplicação web.

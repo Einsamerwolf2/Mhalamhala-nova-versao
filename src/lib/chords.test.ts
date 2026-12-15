@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { displayChord, parseChord, parseChordLine, preparePersonalChords, resolveStanzaChords, simplifyChord, stripChords, transposeChord } from './chords'
 import { guitarShape } from './guitar'
 import { chordNotes } from './keyboard'
+import { createChordProposal, hymnSourceHash, parseChordProposal, serializeChordProposal } from './chordProposal'
 
 describe('simplifyChord', () => {
   it('reduces to root and major/minor', () => {
@@ -54,6 +55,37 @@ describe('personal chords', () => {
   it('prefers personal chords and falls back to the catalogue', () => {
     expect(resolveStanzaChords(stanza, '[D]Example')).toBe('[D]Example')
     expect(resolveStanzaChords(stanza)).toBe('[C]Example')
+  })
+
+  describe('community chord proposals', () => {
+    const hymn = {
+      id: 'hymn-001',
+      number: 1,
+      title: 'Example',
+      reviewStatus: 'needs_review' as const,
+      references: [],
+      stanzas: [{ number: 1, lyrics: 'Example', isRefrain: false }],
+    }
+
+    it('creates and validates a proposal against the official lyric', () => {
+      const proposal = createChordProposal(hymn, { '1': '[G]Example' }, 'Revisor')
+      expect(parseChordProposal(serializeChordProposal(proposal), hymn)).toEqual(proposal)
+    })
+
+    it('rejects altered lyrics and invalid chords', () => {
+      const proposal = createChordProposal(hymn, { '1': '[G]Changed' })
+      expect(() => parseChordProposal(serializeChordProposal(proposal), hymn)).toThrow('Letra ou estrofe inválida')
+
+      const invalid = createChordProposal(hymn, { '1': '[H7]Example' })
+      expect(() => parseChordProposal(serializeChordProposal(invalid), hymn)).toThrow('Cifra inválida')
+    })
+
+    it('detects a catalogue lyric change', () => {
+      const proposal = createChordProposal(hymn, { '1': '[C]Example' })
+      const changed = { ...hymn, stanzas: [{ number: 1, lyrics: 'Different', isRefrain: false }] }
+      expect(proposal.sourceHash).toBe(hymnSourceHash(hymn))
+      expect(() => parseChordProposal(serializeChordProposal(proposal), changed)).toThrow('letra do cântico foi alterada')
+    })
   })
 
   it('preserves a personal choice to remove catalogue chords', () => {
